@@ -1,0 +1,1521 @@
+Employee_ID,Name,Department,Salary,Joining_Date,Performance_Score,Attrition,Hiring_Source,Gender,Experience_Years,Training_Hours,Work_Location,Overtime,Job_Satisfaction
+EMP1462,Anthony Welch,Marketing,85374,2018-06-12,Good,Yes,Referral,Female,10.1,10,Delhi,No,3
+EMP2315,Stephen Castro,Customer Support,25235,2021-03-10,Good,No,Indeed,Other,12.1,70,Remote,No,3
+EMP2473,Rebecca Reid,Customer Support,34144,2022-07-26,Average,No,Indeed,Female,10.6,115,Mumbai,No,4
+EMP1745,Brian Anderson,Admin,39335,2020-06-09,Good,No,LinkedIn,Female,1.7,40,Hyderabad,No,1
+EMP1248,Jonathan Stewart,Customer Support,59257,2019-12-13,Average,Yes,LinkedIn,Male,8.8,39,Mumbai,No,3
+EMP1431,Scott Jones,Finance,67253,2025-10-07,Good,No,LinkedIn,Other,13.1,65,Hyderabad,Yes,3
+EMP1940,Elizabeth Murray,IT,90841,2021-05-16,Low,No,Recruitment Agency,Other,13.1,27,Bangalore,No,4
+EMP2491,Brenda Smith,Sales,43294,2023-04-20,Good,No,Recruitment Agency,Other,2.3,14,Delhi,No,5
+EMP1359,Dennis Clark,Finance,59253,2023-11-04,Good,Yes,Referral,Male,14.4,118,Hyderabad,Yes,2
+EMP1428,Heather Harrington,Marketing,43813,2023-08-10,Average,No,Company Website,Other,10.1,92,Hyderabad,No,4
+EMP1052,Christopher Thompson,,78082,2021-04-25,Excellent,No,LinkedIn,Male,1.0,71,Bangalore,No,4
+EMP1655,George Lloyd,Legal,86610,2018-03-19,Good,No,Indeed,Female,10.0,26,Bangalore,Yes,2
+EMP1480,Veronica Butler,HR,64697,2022-08-18,Good,No,,Other,7.0,105,Hyderabad,Yes,4
+EMP2411,Melanie Mendoza,Legal,82736,2026-05-15,Average,No,Campus Placement,Female,4.6,89,Mumbai,Yes,1
+EMP2236,Philip Graves,Finance,119843,2016-06-26,Good,Yes,Indeed,Female,4.1,120,Hyderabad,No,2
+EMP1077,Charles Roberson,Legal,106009,2022-06-20,Low,No,Walk-in,Other,14.6,56,Delhi,Yes,1
+EMP1811,James Johnson,Marketing,58958,2021-12-04,Good,No,Walk-in,Male,7.3,21,Mumbai,Yes,2
+EMP2266,Alyssa Wheeler,Admin,62527,2022-03-17,Good,No,Referral,Male,13.0,99,Hyderabad,Yes,1
+EMP1652,Kathy Evans,Customer Support,33276,2021-05-26,Average,No,Recruitment Agency,Female,4.3,86,Remote,Yes,5
+EMP2217,Kenneth Ramirez,Marketing,48127,2025-03-31,Average,No,Referral,Other,13.9,24,Mumbai,Yes,5
+EMP1142,Chase Brooks,Operations,62589,2021-06-24,Excellent,No,Recruitment Agency,Female,8.2,31,Bangalore,No,4
+EMP1050,Joshua Williams,HR,63313,2024-12-16,Good,No,LinkedIn,Male,1.7,65,Hyderabad,No,3
+EMP1728,Monique Fowler,Legal,118600,2025-04-13,Average,No,Company Website,Female,14.3,47,Mumbai,Yes,1
+EMP2461,Stephanie Wade,Sales,84725,2026-04-25,Excellent,No,Recruitment Agency,Male,10.8,69,Hyderabad,Yes,4
+EMP2186,Jennifer Rogers,Finance,86018,2017-08-15,Good,Yes,LinkedIn,Female,8.5,35,Remote,Yes,1
+EMP2038,Sarah Kelly,Operations,47501,2022-02-14,Average,No,Indeed,Other,5.0,39,Delhi,Yes,2
+EMP1708,Maria Carlson,Sales,51859,2019-09-27,Excellent,No,Referral,Male,7.7,111,Remote,Yes,2
+EMP2085,Jamie Baker,Operations,86858,2023-05-24,Average,No,Recruitment Agency,Other,7.2,80,Bangalore,Yes,1
+EMP1124,Savannah Nolan,IT,81779,2019-08-24,Average,Yes,Indeed,Other,10.6,65,Delhi,Yes,1
+EMP1909,Tyler Chapman,Operations,67815,2017-10-31,Good,Yes,Company Website,Other,5.2,63,Mumbai,Yes,1
+EMP1352,Kevin Cooper,Marketing,52868,2023-10-10,Low,No,Walk-in,Male,3.3,31,Hyderabad,No,5
+EMP2345,Walter Fernandez,Legal,69102,2022-02-23,Good,No,Indeed,Female,9.5,77,Delhi,No,4
+EMP2416,Christian Cook,Legal,174576,2023-09-15,Average,No,Company Website,Male,12.0,53,Mumbai,No,5
+EMP2114,Samantha Knight,Customer Support,61165,2019-01-28,Good,No,Recruitment Agency,Other,12.0,75,Hyderabad,Yes,3
+EMP1620,Reginald Roberts,Operations,88371,2023-08-16,Average,No,LinkedIn,Male,11.9,77,Remote,Yes,1
+EMP2487,Christopher Jones,IT,52425,2023-07-22,Average,No,Indeed,Other,11.1,5,Remote,Yes,1
+EMP1523,Stephanie Ingram,IT,90051,2023-10-13,Average,No,Recruitment Agency,Female,0.9,102,Hyderabad,No,3
+EMP1310,Justin Garcia,Legal,74031,2023-06-15,Good,Yes,Walk-in,Other,2.1,112,Remote,No,5
+EMP2339,James Brennan,HR,70505,2023-05-17,Excellent,No,LinkedIn,Male,1.1,7,Hyderabad,No,2
+EMP2076,Sherri Morrison,IT,92655,2017-12-13,Excellent,No,Company Website,Male,2.5,55,Delhi,Yes,4
+EMP1944,Charles Duncan,Admin,58580,2021-12-21,Excellent,No,Walk-in,Other,8.2,96,Remote,No,5
+EMP1590,Brett Luna,HR,59926,2023-07-07,Average,Yes,Campus Placement,Other,3.4,11,Bangalore,Yes,3
+EMP2042,Eric Hill,Admin,29275,2018-01-26,Good,No,Campus Placement,Other,2.9,85,Remote,No,1
+EMP2025,Ryan Gonzalez,IT,69383,2020-09-29,Average,Yes,LinkedIn,Other,3.0,100,Bangalore,Yes,5
+EMP2234,Jared West,Finance,60900,2018-02-19,Good,No,Indeed,Other,10.8,62,Bangalore,Yes,5
+EMP2327,David Chung,IT,83277,2022-07-06,Average,No,Walk-in,Male,7.7,75,Delhi,No,1
+EMP2101,Timothy Fischer,Customer Support,61782,2016-09-29,Average,No,Recruitment Agency,Male,6.7,82,Remote,Yes,4
+EMP2303,Frank Khan,IT,118599,2020-07-13,Good,No,Campus Placement,Other,7.7,19,Delhi,Yes,5
+EMP1917,Alexandra Wilson,Admin,36650,2020-01-07,Excellent,No,LinkedIn,Female,5.4,68,Bangalore,No,1
+EMP1245,Brian Elliott,HR,71256,2018-11-13,Good,Yes,Company Website,Other,0.6,82,Bangalore,No,4
+EMP1584,Patricia Walker,Legal,160853,2020-04-17,Good,No,Campus Placement,Female,3.4,43,Bangalore,No,2
+EMP1487,Nicole Gibson,Customer Support,68938,2026-04-19,Average,Yes,Referral,Other,10.1,8,Hyderabad,No,5
+EMP1797,Andrew Smith,Admin,51737,2018-04-03,Average,No,Indeed,Female,13.6,82,Delhi,Yes,1
+EMP1100,Jillian Owens,Operations,46601,2022-03-03,Average,No,Recruitment Agency,Other,13.3,47,Bangalore,Yes,3
+EMP1683,Judy Jackson,Sales,99275,2024-02-03,Low,No,LinkedIn,Male,10.3,9,Mumbai,Yes,3
+EMP1024,Jeffrey Hendrix,Sales,39099,2021-02-14,,No,Indeed,Male,0.8,19,Bangalore,Yes,5
+EMP1980,Ashley Esparza,Marketing,56479,2019-12-29,Good,No,Indeed,Male,7.7,17,Bangalore,No,3
+EMP2066,Carlos Kelly,Marketing,37306,2018-08-07,Average,No,LinkedIn,Other,1.2,80,Hyderabad,No,5
+EMP2489,Christopher Peterson,Admin,59745,2017-08-12,Good,No,Indeed,Other,5.1,106,Delhi,No,5
+EMP2059,Jessica Waters,IT,73056,2021-12-16,Excellent,No,Walk-in,Female,10.3,30,Mumbai,No,5
+EMP1060,Aaron Butler,IT,104008,2020-09-17,,No,Walk-in,Other,5.9,35,Remote,Yes,2
+EMP1125,Tyler Smith,IT,112580,2026-05-09,Low,No,Company Website,Other,14.5,34,Hyderabad,Yes,2
+EMP1071,Rachel Clark,,46419,2017-06-07,Low,No,Indeed,Other,9.0,80,Delhi,No,5
+EMP1629,Rebecca Perry,Operations,86642,2017-09-05,Excellent,No,Walk-in,Other,10.1,5,Remote,Yes,4
+EMP2165,Christopher Jones,IT,137030,2019-03-23,Excellent,No,Recruitment Agency,Other,5.3,51,Remote,No,5
+EMP1501,Terry Page,HR,80415,2024-12-12,Good,No,LinkedIn,Female,12.8,60,Remote,No,1
+EMP1845,Shannon Reyes,Legal,164078,2025-07-30,Average,No,Campus Placement,Other,14.2,95,Hyderabad,Yes,5
+EMP2456,Alan Rivera,Legal,70283,2022-05-02,Average,No,Indeed,Male,9.6,82,Delhi,No,5
+EMP2256,Joyce Smith,Customer Support,69687,2017-04-19,Average,No,Referral,Female,13.0,59,Mumbai,Yes,5
+EMP2223,Christopher Smith,Operations,73943,2017-11-20,Excellent,No,Campus Placement,Other,11.6,68,Bangalore,Yes,1
+EMP1991,Dylan Martin,Marketing,66480,2016-07-20,Good,No,Campus Placement,Male,10.5,75,Hyderabad,Yes,1
+EMP1820,Brooke Lee,IT,70898,2019-10-18,Average,No,Indeed,Male,7.5,119,Remote,Yes,5
+EMP2450,Angela Dominguez,Legal,145070,2023-11-28,Excellent,No,Walk-in,Male,14.2,117,Delhi,Yes,4
+EMP1651,Richard Davies,Customer Support,49174,2023-11-12,Excellent,No,Indeed,Male,14.9,19,Delhi,No,1
+EMP1925,Cassandra Kirk,Operations,86058,2023-07-09,Average,No,Company Website,Other,4.6,93,Hyderabad,Yes,4
+EMP1817,Hunter Austin,Sales,76391,2021-08-19,Good,Yes,Walk-in,Female,12.7,74,Mumbai,Yes,3
+EMP1068,Miranda Williams,IT,114139,2024-04-09,Average,No,Indeed,Male,11.3,92,Bangalore,No,1
+EMP1695,Michael Williams,Customer Support,39709,2021-05-23,Average,No,LinkedIn,Other,4.5,44,Delhi,No,1
+EMP1317,Brandon Johnson,Customer Support,56623,2020-05-09,Good,No,Walk-in,Male,1.8,81,Bangalore,Yes,5
+EMP1353,Tammy Vega,IT,125246,2021-06-20,Average,Yes,Campus Placement,Other,5.1,11,Delhi,No,1
+EMP2098,Justin Newton,Finance,97250,2019-10-09,Good,No,Recruitment Agency,Other,8.5,90,Bangalore,No,1
+EMP1426,Daniel White,IT,70019,2019-03-08,Good,No,Recruitment Agency,Female,10.3,30,Bangalore,No,4
+EMP1830,Christopher Stewart,Admin,48350,2025-10-10,Good,No,Indeed,Other,5.4,73,Mumbai,No,5
+EMP1549,Michael Brewer,Finance,69749,2022-07-02,Excellent,No,Campus Placement,Other,6.3,44,Remote,Yes,1
+EMP2422,Brenda Hall,Marketing,37180,2025-11-14,Average,No,Campus Placement,Other,6.1,70,Mumbai,Yes,1
+EMP1870,William Brown,Legal,94486,2025-07-05,Average,No,LinkedIn,Female,4.6,100,Remote,Yes,3
+EMP1381,Leslie Smith,Admin,30805,2025-12-24,Average,No,Company Website,Other,9.8,63,Hyderabad,Yes,5
+EMP1669,Philip Duke,Marketing,63561,2026-03-11,Good,No,Campus Placement,Other,13.4,30,Bangalore,No,1
+EMP1340,Gilbert Jackson,Sales,37217,2017-01-10,Low,No,Walk-in,Female,9.6,47,Delhi,Yes,1
+EMP1814,Angel Watkins,Admin,57700,2017-09-28,Average,No,Company Website,Female,5.2,88,Hyderabad,No,3
+EMP1169,Jeanette Martin,Legal,88644,2021-04-10,Excellent,Yes,Recruitment Agency,Other,2.2,101,Mumbai,No,1
+EMP1240,Ann Boone,Marketing,77160,2026-04-23,Good,No,Campus Placement,Male,5.3,114,Remote,No,3
+EMP2079,Jeffrey Collins,Sales,71969,2020-06-09,Good,No,Company Website,Other,10.7,117,Remote,Yes,2
+EMP2007,Michael Clark,Marketing,86121,2025-06-13,Good,Yes,Indeed,Male,7.2,101,Hyderabad,Yes,1
+EMP1260,Chad Cook,,32737,2020-02-07,Good,Yes,Referral,Other,4.8,99,Bangalore,Yes,4
+EMP1298,Joshua Martin,Marketing,57536,2025-06-07,Good,No,Recruitment Agency,Female,4.3,43,Delhi,No,3
+EMP2088,Melissa Williamson,Finance,59773,2018-05-11,Good,Yes,Referral,Other,2.2,48,Hyderabad,No,2
+EMP1204,Sandra Davis,Operations,62517,2020-10-03,Low,No,Indeed,Male,1.0,86,Delhi,No,4
+EMP1362,Joseph Pham,Customer Support,53520,2021-05-30,Good,No,Referral,Other,6.8,54,Bangalore,No,2
+EMP1975,Kristopher Thomas,Finance,66271,2016-06-26,Excellent,No,Indeed,Male,12.2,48,Remote,No,1
+EMP2062,Julie Allen,Operations,76570,2016-10-05,Low,No,Walk-in,Female,5.5,54,Hyderabad,No,1
+EMP1030,Gary Clark,Legal,165043,2017-10-17,Good,No,Walk-in,Other,3.7,45,Remote,No,5
+EMP1260,Chad Cook,,32737,2020-02-07,Good,Yes,Referral,Other,4.8,99,Bangalore,Yes,4
+EMP1507,Timothy Conner,Operations,68522,2024-09-06,Low,No,Walk-in,Male,9.5,120,Hyderabad,Yes,5
+EMP2220,Ashley Barker,Admin,43015,2020-07-24,Good,No,LinkedIn,Other,10.4,76,Bangalore,Yes,1
+EMP1412,David Jones,Admin,59197,2020-04-10,Good,No,Company Website,Other,11.6,7,Bangalore,Yes,5
+EMP1066,Kathryn Jones,Marketing,42100,2024-03-13,Good,No,Indeed,Other,5.8,33,Delhi,No,3
+EMP2106,Amanda Gonzales,Legal,88348,2022-06-26,Good,No,Campus Placement,Female,6.0,78,Bangalore,Yes,2
+EMP1238,Nicholas Thompson,Marketing,85300,2016-12-27,Excellent,No,Company Website,Other,1.2,84,Delhi,No,2
+EMP2032,Charles Pena,Customer Support,69296,2019-07-20,Excellent,No,Walk-in,Female,8.8,79,Remote,Yes,2
+EMP1621,Daniel Jackson,Marketing,64806,2024-04-02,Low,No,Indeed,Male,2.6,14,Mumbai,No,3
+EMP1572,Anthony Rios,HR,50538,2019-01-27,Good,No,Indeed,Male,10.1,98,Hyderabad,No,1
+EMP2081,Brittany Ramirez,IT,71245,2022-03-11,Good,No,LinkedIn,Male,3.2,67,Bangalore,Yes,5
+EMP1427,Alex Miller,Legal,110283,2024-06-27,Good,No,Campus Placement,Female,7.8,9,Delhi,Yes,5
+EMP1889,Phyllis Mills,,94208,2022-05-25,Average,No,LinkedIn,Other,8.1,87,Remote,Yes,3
+EMP1271,Terry Huynh,IT,55136,2022-10-07,Good,No,Walk-in,Other,1.1,7,Bangalore,Yes,2
+EMP2474,Meghan Wagner,Sales,"$96,056",2022-12-30,Good,Yes,Referral,Other,0.7,97,Delhi,No,4
+EMP1533,Sean Rodriguez,IT,120078,2016-11-04,Average,No,Referral,Male,9.3,96,Delhi,Yes,4
+EMP1599,Mr. David Cummings,Marketing,88997,2022-08-21,Average,Yes,Company Website,Other,6.4,18,Remote,No,5
+EMP1894,Michelle Weber,Marketing,36587,2025-12-20,Low,No,Referral,Male,2.2,116,Mumbai,No,3
+EMP1810,Denise Simpson,Operations,61174,2017-07-21,Excellent,No,Recruitment Agency,Other,2.0,108,Delhi,No,4
+EMP2274,Elizabeth Smith,Legal,156262,2017-08-28,Good,No,Recruitment Agency,Other,6.6,24,Remote,No,3
+EMP1414,Erica Mcintosh,,91446,2018-10-01,Good,No,LinkedIn,Male,11.6,71,Bangalore,No,4
+EMP1927,Jeremy Torres,Sales,83941,2018-04-28,Good,No,Recruitment Agency,Male,14.6,107,Bangalore,Yes,3
+EMP1731,Karl Caldwell,Legal,159206,2022-10-07,Low,No,LinkedIn,Male,10.8,30,Remote,Yes,1
+EMP2378,Shannon Hunt,Legal,161898,2026-01-16,Average,Yes,Recruitment Agency,Male,12.1,92,Hyderabad,Yes,4
+EMP1719,Stephanie Tate,Admin,34326,2023-09-12,Average,No,Recruitment Agency,Female,13.2,58,Remote,No,2
+EMP2221,Stacey Brown,Finance,95510,2025-07-18,Average,No,Company Website,Female,13.4,89,Bangalore,No,1
+EMP1045,Juan Chavez,Operations,83878,2023-01-31,Low,No,,Male,7.4,24,Hyderabad,No,1
+EMP1860,Kelly White,Marketing,81575,2019-11-04,Average,No,Referral,Female,6.8,58,Remote,No,4
+EMP2194,Jason Salas,Finance,60534,2023-07-16,Good,No,Recruitment Agency,Female,2.7,112,Remote,No,1
+EMP1366,Daniel Perry,Finance,106925,2018-03-28,Low,No,Recruitment Agency,Male,13.4,65,Remote,No,5
+EMP2049,Monica Nichols,Sales,"$97,541",2018-12-28,Low,No,Recruitment Agency,Female,11.5,99,Delhi,No,5
+EMP1116,Christopher Swanson,Sales,39637,2018-07-23,Good,No,Walk-in,Male,8.8,21,Delhi,No,3
+EMP1304,Rebecca Pugh,Marketing,83806,2017-07-31,Good,No,Indeed,Male,6.1,115,Mumbai,Yes,2
+EMP1486,Heather Meyer,Operations,79935,2019-02-17,Good,No,Campus Placement,Male,7.1,115,Bangalore,Yes,5
+EMP2183,Carly Brown,IT,109975,2023-02-02,Good,No,LinkedIn,Other,6.6,81,Mumbai,Yes,4
+EMP1232,Angela Navarro,HR,54733,2024-07-27,Good,Yes,Company Website,Other,10.6,20,Bangalore,Yes,1
+EMP1423,Sarah Wagner,,69181,2024-09-19,Average,No,Company Website,Other,14.8,15,Delhi,Yes,4
+EMP2362,Shawn Taylor,Admin,34932,2016-11-15,Low,No,LinkedIn,Other,2.5,65,Mumbai,Yes,2
+EMP1947,Brenda Bell,Sales,"$82,329",2020-01-10,Average,Yes,LinkedIn,Male,2.6,23,Delhi,No,3
+EMP1079,Kimberly Castillo,HR,79169,2018-01-29,Average,No,LinkedIn,Female,11.4,60,Delhi,No,5
+EMP1278,James Lyons,IT,116629,2019-04-10,Average,No,Recruitment Agency,Male,11.9,110,Mumbai,No,5
+EMP2402,Alexander Duran,HR,54825,2019-01-13,Good,No,Referral,Male,3.1,80,Hyderabad,No,3
+EMP1782,Rebecca Moore,Marketing,61597,2025-03-16,Good,No,Walk-in,Female,9.0,71,Bangalore,No,4
+EMP1989,Mark Watson,Sales,87337,2024-08-11,Average,No,Recruitment Agency,Male,3.2,100,Remote,No,2
+EMP1272,Adam Chambers,Admin,39919,2021-03-22,Good,No,Company Website,Other,7.0,48,Remote,Yes,2
+EMP1016,Erica Miller,HR,72957,2026-02-06,Excellent,No,LinkedIn,Other,4.8,15,Mumbai,Yes,5
+EMP2158,Sarah Jackson,HR,83124,2017-07-31,Excellent,No,Referral,Male,12.5,40,Remote,Yes,5
+EMP2349,Glenn Clark,Operations,78727,2023-12-16,Average,No,Indeed,Male,9.5,49,Hyderabad,No,1
+EMP1941,Jessica Russell,Sales,40098,2017-05-19,Good,No,Recruitment Agency,Female,13.5,75,Bangalore,Yes,2
+EMP1416,Larry Lee,Finance,62200,2016-12-07,Average,No,Walk-in,Female,7.2,27,Bangalore,Yes,1
+EMP1514,Tara Adams,Marketing,78313,2020-05-06,Good,Yes,Referral,Male,14.1,29,Hyderabad,No,3
+EMP1757,Alicia Long,HR,49528,2024-09-21,Good,No,LinkedIn,Other,10.2,34,Mumbai,No,2
+EMP1536,Jon Maxwell,Legal,82756,2023-03-19,Low,No,LinkedIn,Female,3.5,32,Remote,Yes,1
+EMP1354,Jason Allen,Customer Support,37985,2019-08-19,Excellent,No,Campus Placement,Other,1.7,21,Delhi,No,1
+EMP1818,Brittany Dennis,IT,148448,2022-11-05,Low,No,Campus Placement,Female,2.8,54,Hyderabad,No,4
+EMP1185,Edward Burnett,Marketing,87894,2019-08-02,Average,No,Company Website,Male,11.4,68,Remote,No,1
+EMP1382,Sara Leonard,Finance,63558,2019-05-21,Good,Yes,Referral,Other,3.9,11,Bangalore,Yes,4
+EMP1995,Karen Strickland,Sales,74059,2026-05-17,Good,No,Walk-in,Male,6.0,93,Delhi,Yes,5
+EMP2250,Angela Daugherty,,69242,2026-01-18,Average,No,Company Website,Female,9.6,69,Mumbai,Yes,4
+EMP2104,Christopher Proctor,Legal,135257,2017-05-22,Low,No,Company Website,Male,9.0,45,Mumbai,Yes,3
+EMP2476,Melissa Cruz,HR,81507,2017-05-01,Excellent,No,Walk-in,Male,8.7,45,Remote,Yes,5
+EMP1901, Todd Snyder ,Customer Support,44795,2023-08-25,Good,No,Recruitment Agency,Male,1.6,20,Delhi,No,2
+EMP2034,Jessica Bell,HR,61726,2021-02-11,Good,No,LinkedIn,Other,8.7,61,Mumbai,Yes,3
+EMP1176,Andrea Thomas,IT,131999,2021-02-02,Low,Yes,Referral,Female,10.1,14,Mumbai,Yes,5
+EMP1498,Lisa Brooks,Operations,60323,2019-09-23,Low,No,Recruitment Agency,Female,12.5,92,Bangalore,Yes,1
+EMP1766,Amanda Sherman,Sales,105148,2023-08-25,Good,No,Walk-in,Other,8.0,10,Hyderabad,No,2
+EMP2341,Amy Hayes,Marketing,87751,2023-10-08,Average,No,Referral,Female,14.5,57,Remote,Yes,4
+EMP2308, Dustin Jones ,Sales,99590,2017-10-31,Excellent,Yes,Company Website,Female,10.9,70,Hyderabad,No,5
+EMP1916,John Fritz,Customer Support,41321,2024-04-06,Good,No,Referral,Female,9.2,10,Bangalore,Yes,2
+EMP1715,Patricia Garza,Finance,60720,2023-03-27,Good,Yes,Indeed,Male,4.8,100,Mumbai,Yes,3
+EMP1044,Steven Hughes,Operations,47977,2026-04-03,Average,No,Company Website,Female,4.8,18,Delhi,No,4
+EMP2400,Jennifer Stokes,IT,89257,2018-02-09,Average,No,Campus Placement,Other,10.9,22,Bangalore,No,5
+EMP2252,Mrs. Amy Phillips,Finance,51485,2025-04-11,Average,Yes,Walk-in,Other,1.2,37,Bangalore,Yes,5
+EMP1241,Jason Richards,Admin,63985,2016-07-26,Good,No,Walk-in,Other,2.2,43,Hyderabad,Yes,4
+EMP2477,Misty Wood,Finance,113775,2020-12-27,Good,No,Campus Placement,Female,14.0,54,Delhi,Yes,2
+EMP1102,David Miller,Finance,87981,2021-01-17,Good,No,LinkedIn,Other,4.8,116,Bangalore,No,3
+EMP1713,Peter Wright,,43183,2022-06-07,Average,Yes,Walk-in,Other,4.7,101,Mumbai,Yes,5
+EMP2238,Ralph Shaffer,Sales,48538,2020-01-05,,No,Recruitment Agency,Female,2.7,47,Remote,No,5
+EMP1108,Maurice Cox,Admin,32860,2020-10-08,Good,No,Referral,Other,5.0,86,Hyderabad,Yes,2
+EMP1893,Robert Hernandez,Operations,34073,2018-03-25,Good,No,Walk-in,Male,1.7,109,Mumbai,No,2
+EMP2064,Amanda Ferguson,,48051,2021-08-30,Good,No,Indeed,Male,7.5,46,Bangalore,No,1
+EMP1979,Katie Brown,Customer Support,33973,2023-08-29,Average,Yes,Indeed,Female,5.0,14,Hyderabad,No,1
+EMP2167,Belinda Henderson DDS,Legal,164568,2024-10-16,Excellent,No,Indeed,Female,14.0,22,Hyderabad,Yes,3
+EMP1262,Robert Nelson,Finance,57871,2020-02-05,Good,Yes,Walk-in,Male,1.6,120,Mumbai,No,4
+EMP1463,Julie Lara,Admin,41832,2017-02-14,Low,No,Indeed,Other,5.1,18,Remote,Yes,1
+EMP1819,Jason Campbell,IT,50046,2022-08-19,Excellent,No,LinkedIn,Male,7.3,101,Remote,Yes,2
+EMP1716,Anthony Taylor,Operations,80924,2024-05-13,Excellent,No,Company Website,Other,2.8,45,Mumbai,Yes,1
+EMP1129,Benjamin Bennett,Marketing,80401,2021-06-03,Average,No,Walk-in,Other,14.3,103,Bangalore,Yes,3
+EMP1576,David Stuart,Marketing,57865,2026-03-28,Average,Yes,LinkedIn,Male,11.1,45,Remote,Yes,3
+EMP2289,Eric Watson,Finance,82679,2021-07-13,Good,No,Company Website,Male,7.6,16,Delhi,No,2
+EMP1863,Steven Reeves,IT,117829,2021-01-22,Good,Yes,Company Website,Other,5.4,77,Mumbai,No,5
+EMP2035,Sara Washington,Sales,108957,2020-04-10,Excellent,Yes,,Male,8.6,112,Bangalore,Yes,3
+EMP1591, Ashley Freeman ,Operations,33116,2018-02-27,Low,No,Referral,Female,5.8,65,Bangalore,Yes,4
+EMP2365,Dr. David Ferguson,IT,126687,2021-12-29,Average,No,Campus Placement,Other,14.5,65,Delhi,No,4
+EMP2089,Kelly Orr,Sales,55224,2017-09-08,Low,Yes,Company Website,Other,3.4,108,Bangalore,Yes,2
+EMP2054,George Wilson,Marketing,54538,2018-12-26,Good,No,Company Website,Male,10.9,87,Delhi,No,3
+EMP1383,Andrew Smith,Finance,59965,2019-05-11,Average,No,Recruitment Agency,Other,9.4,91,Remote,No,1
+EMP1221,Sarah Scott,Customer Support,69380,2018-04-08,Good,No,LinkedIn,Other,6.6,89,Bangalore,No,3
+EMP1033,Kathy Blevins,HR,72728,2025-05-17,Good,No,Walk-in,Male,13.6,67,Mumbai,No,4
+EMP1679,Tiffany Thompson,Operations,86273,2024-05-26,Good,No,Campus Placement,Male,10.0,112,Remote,No,4
+EMP2006,David Ramirez,IT,114291,2025-09-30,Average,No,Campus Placement,Other,8.5,86,Hyderabad,Yes,3
+EMP1632,George Powers,Legal,143113,2019-01-20,Average,No,Recruitment Agency,Male,5.9,16,Delhi,Yes,1
+EMP2488,Brittany Davis,Sales,96631,2018-10-17,Excellent,No,Campus Placement,Other,12.7,14,Bangalore,No,3
+EMP2301,Melissa Lee,Legal,157673,2019-12-26,Good,No,Walk-in,Other,2.3,119,Delhi,Yes,3
+EMP1577,Jeffrey Morrow,Legal,153483,2016-07-13,Average,Yes,Campus Placement,Other,12.2,99,Bangalore,Yes,3
+EMP2318,Eric Blair,Marketing,89355,2016-10-02,Low,Yes,LinkedIn,Female,3.6,29,Hyderabad,No,1
+EMP1789,Patricia Campbell,Legal,60854,2024-02-16,Average,No,Campus Placement,Female,4.5,25,Mumbai,Yes,4
+EMP1937,Michael Dudley,Customer Support,29239,2025-09-04,Good,No,Indeed,Female,13.5,53,Delhi,No,4
+EMP2302,Richard Brown,Sales,90571,2018-04-20,Excellent,No,Indeed,Male,8.2,106,Bangalore,Yes,4
+EMP2091,Brittany Miller,Customer Support,49033,2018-03-31,Average,No,Recruitment Agency,Other,9.1,99,Delhi,Yes,5
+EMP1164,Brian Austin,Sales,43336,2021-09-22,Average,No,Indeed,Other,10.7,115,Remote,No,5
+EMP1662,Deborah Bradley,IT,89924,2021-06-30,Good,No,Campus Placement,Male,7.8,110,Bangalore,No,3
+EMP1276,Joe Campbell,Sales,77483,2020-03-28,Excellent,No,Indeed,Other,0.6,40,Remote,Yes,4
+EMP1951,Mrs. Jamie Garrett PhD,Customer Support,37866,2024-07-10,Average,No,LinkedIn,Male,14.0,43,Delhi,Yes,2
+EMP1630,Sara Webb,Finance,73655,2025-04-09,Average,No,Referral,Other,9.8,78,Delhi,No,3
+EMP2269,Nicole Wilson,,38908,2023-10-04,Average,No,Referral,Male,11.6,113,Hyderabad,Yes,5
+EMP1844,Jonathan Hunter,Finance,68647,2017-10-25,,No,Indeed,Female,14.1,89,Hyderabad,No,4
+EMP1290, William Hampton ,IT,73148,2017-10-14,Good,No,Indeed,Female,3.3,76,Hyderabad,Yes,4
+EMP1307,Daniel Davis,HR,80170,2024-10-21,Average,No,Company Website,Female,11.1,29,Hyderabad,Yes,5
+EMP2204,Lisa Jones,Operations,59273,2021-10-01,Excellent,Yes,Recruitment Agency,Female,9.1,22,Mumbai,No,5
+EMP1568,Christopher Gonzalez,Legal,164116,2019-11-09,Good,No,Company Website,Other,9.8,60,Bangalore,Yes,1
+EMP1193,Sarah Parker,Finance,84874,2021-10-24,Good,No,Campus Placement,Other,12.9,11,Bangalore,No,2
+EMP2074,Heidi Swanson,Finance,94434,2019-08-22,Average,Yes,Company Website,Other,9.6,64,Bangalore,Yes,5
+EMP1562,Amanda Woods,HR,74248,2017-10-02,Good,No,Company Website,Female,11.3,12,Bangalore,Yes,2
+EMP1494,Jennifer Harrison,HR,65451,2017-01-21,Average,No,Indeed,Other,7.1,32,Hyderabad,No,1
+EMP1064,Christian Jennings,IT,92823,2019-04-19,Excellent,No,Indeed,Male,5.8,37,Remote,No,3
+EMP1701,Carl Holland,HR,47075,2019-02-16,Excellent,No,Indeed,Male,2.2,91,Bangalore,Yes,5
+EMP2080,Ashley Walker,Marketing,52107,2023-09-17,Good,Yes,Campus Placement,Other,12.2,110,Hyderabad,No,1
+EMP1918,Joseph Castaneda,Operations,32197,2023-10-06,Good,Yes,LinkedIn,Female,10.8,117,Bangalore,No,4
+EMP2399,Sandra Bush,Operations,76212,2016-08-11,Good,No,Indeed,Male,13.6,45,Delhi,No,2
+EMP1333,Christine Owens,HR,74841,2020-12-31,Good,No,LinkedIn,Other,6.7,18,Remote,No,1
+EMP1552,Krista Rivera,Customer Support,30616,2022-02-03,Average,No,Walk-in,Male,14.8,66,Remote,Yes,1
+EMP1535,Alicia Malone,HR,57093,2021-12-25,Average,No,LinkedIn,Female,6.6,46,Hyderabad,Yes,5
+EMP1495,Mary Campbell,Legal,155036,2016-08-18,Good,No,Campus Placement,Male,2.8,83,Hyderabad,No,3
+EMP1742, Curtis Frazier MD ,,91569,2021-06-14,Average,No,Company Website,Other,14.9,108,Delhi,Yes,3
+EMP1199,Dominique Ritter,Admin,43804,2023-11-22,Good,No,Company Website,Male,12.2,102,Mumbai,No,3
+EMP1325,Michelle Serrano,HR,39364,2026-03-25,Average,No,Company Website,Female,10.0,34,Remote,Yes,3
+EMP1275,Stephanie Briggs,Finance,62548,2019-02-24,Excellent,No,,Male,12.2,95,Delhi,Yes,5
+EMP2139,April Morris,Sales,48982,2023-05-12,Average,No,LinkedIn,Other,14.9,105,Delhi,Yes,4
+EMP2086,Mr. Eric Allen,Admin,28321,2019-08-06,Average,No,Referral,Other,4.9,80,Remote,Yes,5
+EMP1571,Harry Singleton,IT,82550,2019-05-29,Average,No,Indeed,Other,14.5,50,Hyderabad,Yes,1
+EMP1219,Vanessa Case,Admin,44951,2022-09-01,Good,Yes,LinkedIn,Female,7.6,11,Mumbai,Yes,2
+EMP2212,Julie Harper,Sales,75332,2021-02-12,Average,No,LinkedIn,Other,13.7,87,Mumbai,No,2
+EMP1031,Shelby Vincent,IT,108991,2016-06-07,Good,No,Referral,Female,7.0,61,Delhi,No,2
+EMP1057,Victoria Humphrey,IT,66547,2023-12-02,Good,No,Company Website,Male,6.1,57,Mumbai,Yes,4
+EMP2228,Tammie Williams,Operations,40390,2020-11-19,Good,No,Campus Placement,Female,10.2,39,Bangalore,No,3
+EMP1899,Charles Mitchell,Operations,51453,2021-02-20,Good,No,Campus Placement,Other,12.5,81,Bangalore,Yes,1
+EMP1932,Samantha Palmer,Finance,81329,2017-11-05,Average,No,LinkedIn,Other,1.4,79,Bangalore,Yes,2
+EMP1452,Carl Allen,,174252,2022-06-16,Excellent,No,Indeed,Female,5.1,41,Bangalore,No,5
+EMP1434,Cassandra Williams,,114607,2025-11-13,Good,No,Walk-in,Female,5.4,30,Remote,No,3
+EMP1345,Darren Jennings,Operations,48456,2018-04-17,Average,No,Recruitment Agency,Male,1.2,19,Bangalore,No,4
+EMP2449,Kristen Lopez,IT,93189,2024-10-23,Good,Yes,Campus Placement,Female,2.8,59,Hyderabad,Yes,5
+EMP1868,Patricia Collins,Admin,33571,2022-05-08,Average,Yes,Walk-in,Female,8.8,91,Remote,Yes,1
+EMP1977,Jon Thomas,Sales,54652,2019-01-31,Excellent,No,Campus Placement,Other,9.8,112,Delhi,No,4
+EMP2254,Caroline Robles,Finance,68088,2021-05-30,Excellent,No,Company Website,Other,2.7,5,Hyderabad,Yes,2
+EMP1773,Nicole Franco,IT,50437,2019-09-23,Excellent,No,Company Website,Female,2.8,58,Remote,Yes,1
+EMP2273,David Ford,,121222,2023-05-13,Good,No,LinkedIn,Female,9.7,69,Delhi,No,5
+EMP1635,Jimmy Morris,HR,62168,2021-12-31,Good,No,Referral,Other,10.3,60,Mumbai,No,2
+EMP1938,Theresa Brown,Customer Support,49025,2024-09-18,Average,No,Walk-in,Other,11.0,71,Hyderabad,Yes,1
+EMP1544,Carolyn Mcpherson,IT,105403,2023-10-13,Excellent,No,,Female,6.3,59,Delhi,No,5
+EMP1986,Maureen Carr,Finance,70056,2019-04-13,Good,Yes,Company Website,Male,7.7,21,Delhi,Yes,2
+EMP2240,Brandon Gibbs,Legal,69499,2023-07-16,Average,No,,Male,10.7,118,Mumbai,No,2
+EMP2354,Breanna Wilson,Operations,41276,2018-06-15,Good,No,Company Website,Male,12.7,103,Delhi,Yes,5
+EMP2304,Donald Robinson,Admin,38939,2023-02-16,Average,No,LinkedIn,Female,14.8,45,Mumbai,No,4
+EMP1756,Anthony Tucker,Finance,61843,2017-11-23,Good,No,Walk-in,Female,11.6,73,Delhi,No,4
+EMP2288,Ashley Evans,Customer Support,39603,2017-06-28,Average,No,Recruitment Agency,Male,5.0,73,Mumbai,No,1
+EMP1711,Brittany Daugherty,Operations,41581,2020-01-07,Low,No,Indeed,Male,13.5,77,Hyderabad,No,3
+EMP2201,Elizabeth Gallegos,Marketing,80208,2023-10-23,Average,No,Walk-in,Other,14.7,119,Bangalore,No,2
+EMP2468,Amy Perez,HR,59311,2019-10-05,Good,No,Walk-in,Male,6.8,6,Mumbai,Yes,5
+EMP1988,Elizabeth Sanders,IT,98333,2024-07-05,Average,No,Recruitment Agency,Other,7.0,23,Mumbai,No,3
+EMP2420,Lori Simmons,,74527,2017-04-01,Good,No,Recruitment Agency,Male,11.4,52,Bangalore,Yes,5
+EMP1853,Michael Barrett,Marketing,84872,2025-11-21,Good,No,Referral,Other,4.6,9,Remote,No,1
+EMP1237,Cody White,Admin,29888,2017-09-01,Good,No,Referral,Female,6.5,67,Delhi,No,4
+EMP2305,Daniel White,Sales,71036,2021-07-03,Good,No,LinkedIn,Other,9.0,45,Mumbai,Yes,4
+EMP1983,Beth Parsons,Customer Support,41225,2021-06-12,Average,No,Walk-in,Other,12.2,115,Delhi,Yes,4
+EMP2466,Cheyenne Ortiz,Admin,52636,2026-01-06,Average,No,Referral,Other,13.2,54,Delhi,No,1
+EMP1722, Kayla West ,HR,55218,2019-09-20,Good,Yes,Walk-in,Other,5.4,47,Mumbai,Yes,1
+EMP1491,Joshua Nelson,Marketing,62054,2023-12-22,Excellent,No,LinkedIn,Male,10.8,35,Hyderabad,Yes,4
+EMP1209,Rebecca Ramos,Sales,92071,2016-05-22,Good,No,LinkedIn,Other,1.9,74,Remote,Yes,3
+EMP2458,Malik Nelson,Admin,28825,2019-09-02,Average,No,LinkedIn,Other,1.2,40,Delhi,Yes,5
+EMP1406,Victor Mahoney,Admin,54321,2022-04-22,Good,No,LinkedIn,Female,10.5,12,Hyderabad,Yes,5
+EMP1372,Kyle Moreno,Operations,82580,2017-10-21,Good,No,Company Website,Other,13.8,35,Hyderabad,Yes,5
+EMP1059,Ryan Chang,Marketing,84831,2018-11-23,Good,No,LinkedIn,Female,1.5,106,Delhi,No,3
+EMP1555, Nancy Johnson ,Legal,127490,2019-04-10,Average,No,Company Website,Female,2.3,7,Bangalore,Yes,3
+EMP1368,Eric Bowen,HR,53796,2019-11-08,Good,No,Indeed,Male,12.2,99,Delhi,Yes,5
+EMP2178,Richard Carpenter,Operations,60046,2020-03-09,Average,No,Company Website,Female,10.6,111,Delhi,Yes,4
+EMP1744,Michael Warren,Operations,30928,2026-01-17,Good,No,LinkedIn,Male,12.6,110,Hyderabad,Yes,3
+EMP2207,Shane Valdez,IT,60407,2021-10-07,Average,Yes,,Other,12.4,40,Mumbai,No,5
+EMP2050,Heather Holmes,Customer Support,51388,2020-07-07,Excellent,No,Recruitment Agency,Male,8.4,115,Delhi,No,1
+EMP2227,Christina Martinez,Sales,104929,2023-12-29,Good,No,Campus Placement,Female,6.6,44,Mumbai,Yes,5
+EMP1355,Stephanie Marquez,Admin,44911,2017-11-24,Average,No,Company Website,Female,7.1,105,Bangalore,No,4
+EMP1987,Jennifer Simpson,Finance,96736,2020-11-22,Average,Yes,Company Website,Male,11.3,57,Delhi,No,2
+EMP2024,Ryan Shepherd,Finance,113938,2023-12-05,Average,No,,Male,1.6,80,Mumbai,No,2
+EMP1539,Jacob Hernandez,Sales,32780,2022-12-20,Good,No,Walk-in,Male,9.8,12,Mumbai,No,4
+EMP2170,Ronald Hayes,Finance,47503,2024-08-26,Good,Yes,Company Website,Male,14.2,56,Hyderabad,No,2
+EMP2108,Joshua Thompson,Customer Support,58788,2019-03-01,Excellent,No,LinkedIn,Male,2.9,57,Delhi,Yes,1
+EMP2431,Heather Reynolds,Legal,166394,2023-07-14,Low,Yes,Recruitment Agency,Other,4.2,91,Delhi,No,5
+EMP1234,Lauren Becker,Finance,109763,2024-12-30,Average,No,Indeed,Female,10.2,64,Delhi,Yes,2
+EMP1482,Stephen Hernandez,Admin,62009,2026-01-09,Average,No,Campus Placement,Other,7.4,59,Remote,No,4
+EMP1197,Charles Hull,Sales,84000,2018-08-06,Average,Yes,Referral,Other,9.5,118,Hyderabad,Yes,5
+EMP2279,Austin Smith,Legal,94763,2017-01-17,Average,Yes,Walk-in,Male,6.3,89,Hyderabad,No,1
+EMP1082,Desiree Graham,Customer Support,65509,2021-02-14,Good,No,Campus Placement,Male,6.4,36,Remote,No,5
+EMP2424,Joseph Evans,Legal,159605,2018-03-20,Average,No,Recruitment Agency,Male,0.7,54,Remote,Yes,5
+EMP2084,Edward Wilson,Legal,90970,2025-04-26,Excellent,No,Recruitment Agency,Other,3.9,114,Hyderabad,No,1
+EMP2436,Gina Gonzalez,Legal,82477,2020-04-22,Good,No,Referral,Male,1.6,76,Delhi,Yes,1
+EMP1112,Robert Baker,HR,45359,2021-12-27,Excellent,No,Recruitment Agency,Female,1.6,56,Mumbai,No,5
+EMP2296,Jessica Campos,Admin,49458,2022-09-16,Average,No,Recruitment Agency,Other,3.1,11,Delhi,Yes,3
+EMP1799,Joann Martinez,Finance,54902,2024-06-12,Good,No,LinkedIn,Other,8.8,64,Hyderabad,Yes,1
+EMP2143,Robert Mack,IT,80480,2021-10-31,Excellent,No,Referral,Female,12.7,21,Mumbai,Yes,5
+EMP2129,Evelyn Robinson,,71519,2021-03-30,Good,Yes,Campus Placement,Other,2.4,47,Hyderabad,No,2
+EMP2285,Brent Jones,Sales,46105,2016-07-06,Excellent,No,Walk-in,Other,1.0,10,Remote,No,3
+EMP2382,John Hernandez,Operations,62231,2025-09-04,Low,No,Walk-in,Other,12.6,52,Delhi,No,3
+EMP1311,Yvonne Grant,Marketing,82044,2021-10-19,Good,No,LinkedIn,Female,9.5,107,Delhi,No,5
+EMP1606,Timothy Carter,Sales,39999,2019-07-25,Excellent,No,Referral,Female,14.9,72,Bangalore,Yes,4
+EMP1747,Bonnie Thomas,Sales,47397,2024-07-04,Average,No,Campus Placement,Male,7.2,111,Mumbai,No,2
+EMP1567,Courtney Jones,IT,140674,2021-07-10,Good,No,LinkedIn,Male,10.5,19,Delhi,Yes,4
+EMP1439,Samantha Greene,Finance,63423,2024-09-20,Good,No,Recruitment Agency,Other,13.5,37,Remote,Yes,2
+EMP2141,Crystal Gutierrez,Finance,73500,2019-01-04,Good,Yes,Walk-in,Female,13.2,69,Hyderabad,No,5
+EMP1343,Sarah Guerrero,Legal,139802,2019-10-10,Good,No,Walk-in,Other,8.8,50,Mumbai,No,5
+EMP2111,Loretta Davies,Finance,91668,2025-01-04,Average,No,Walk-in,Male,2.5,12,Delhi,No,5
+EMP1742, Curtis Frazier MD ,,91569,2021-06-14,Average,No,Company Website,Other,14.9,108,Delhi,Yes,3
+EMP2041,Kyle White,Legal,88902,2018-12-17,Good,No,Campus Placement,Female,11.7,61,Hyderabad,No,4
+EMP2056,Brittany Brown,IT,86031,2021-05-19,Good,No,Campus Placement,Other,8.3,73,Remote,No,5
+EMP1351,Mrs. Joyce Porter,HR,80026,2023-05-08,Good,No,Walk-in,Female,5.0,86,Mumbai,No,2
+EMP1934,Dr. Glen Davidson,IT,64075,2020-07-19,Excellent,No,Campus Placement,Male,2.9,34,Delhi,Yes,4
+EMP2262,Sarah Reeves,Admin,62789,2025-03-28,Average,No,Campus Placement,Female,6.5,44,Mumbai,Yes,1
+EMP1753,Cynthia Patel DDS,Customer Support,64115,2026-01-27,Excellent,No,Referral,Male,14.3,89,Bangalore,Yes,1
+EMP2388,Kimberly Harris,Admin,53402,2016-08-12,Average,Yes,Recruitment Agency,Other,14.9,109,Remote,Yes,2
+EMP1553,Kristy Bailey,HR,78602,2020-05-13,Good,No,Indeed,Female,1.4,65,Bangalore,No,3
+EMP1999,Jeremiah Franklin,Operations,78424,2021-07-06,Average,Yes,Referral,Male,10.6,99,Delhi,Yes,2
+EMP2331,Brianna Warren,Operations,32428,2022-11-27,Good,Yes,Walk-in,Other,14.2,112,Delhi,Yes,4
+EMP1775,Greg Adams,Customer Support,40683,2025-07-24,Excellent,No,Indeed,Male,11.3,42,Delhi,Yes,2
+EMP1454, Raymond Ortiz ,Admin,35372,2022-01-14,Good,Yes,Indeed,Male,6.8,31,Bangalore,Yes,2
+EMP1255,Amy Allen,Finance,"$78,631",2020-04-12,Good,No,LinkedIn,Female,6.0,119,Mumbai,No,5
+EMP1323,Leah Adams,Marketing,"$54,996",2020-01-28,Average,No,Referral,Other,13.9,71,Bangalore,No,5
+EMP2109,Anthony Brown,Marketing,59207,2019-06-07,Good,No,Walk-in,Female,9.6,120,Mumbai,Yes,1
+EMP1421,Ashley Coleman,Finance,91507,2024-08-24,Good,No,Campus Placement,Male,10.3,71,Mumbai,No,3
+EMP2322,Cassandra Tran,Marketing,46629,2026-05-07,Average,Yes,Indeed,Male,11.3,38,Mumbai,Yes,4
+EMP2340,Amanda Franco,Finance,77023,2021-05-02,Good,No,Indeed,Other,4.1,38,Bangalore,Yes,5
+EMP2361,Beverly Freeman,Finance,72005,2019-12-03,Average,No,Referral,Other,13.9,72,Remote,Yes,4
+EMP1945,Joan Young,IT,66546,2022-07-29,Average,No,Campus Placement,Female,14.1,53,Bangalore,No,1
+EMP1614,Angela Rodriguez,Customer Support,45056,2017-05-07,Excellent,No,LinkedIn,Other,6.2,53,Mumbai,Yes,4
+EMP1087,Nicole Howard,Operations,46236,2016-07-25,Good,Yes,Indeed,Female,7.0,54,Remote,No,5
+EMP2441,Gregory Rodriguez,Marketing,89202,2024-01-07,Average,No,Company Website,Other,11.8,62,Remote,Yes,5
+EMP1266,Greg Quinn,Sales,"$90,909",2022-06-18,Good,No,Recruitment Agency,Other,5.8,92,Mumbai,Yes,4
+EMP1288,Anna Webster,HR,79178,2019-02-10,Good,No,Campus Placement,Other,10.5,48,Bangalore,Yes,4
+EMP1414,Erica Mcintosh,,91446,2018-10-01,Good,No,LinkedIn,Male,11.6,71,Bangalore,No,4
+EMP1429,Sarah Smith,IT,101299,2016-10-13,Excellent,No,LinkedIn,Other,8.7,10,Mumbai,No,3
+EMP2145,Sharon Baker,Sales,"$35,869",2025-08-05,Average,Yes,LinkedIn,Other,8.6,71,Remote,No,4
+EMP1545,Michael Escobar,Legal,109171,2020-08-01,Good,No,Indeed,Male,8.3,96,Remote,Yes,2
+EMP1430,Angela Stewart,HR,75970,2016-09-22,Low,No,Referral,Other,12.2,44,Hyderabad,Yes,1
+EMP2233,Antonio Davies,Marketing,75089,2020-04-30,Good,No,,Female,12.9,116,Bangalore,Yes,3
+EMP1222,Beth Whitaker,Admin,47581,2017-10-06,Average,No,LinkedIn,Other,10.4,56,Bangalore,Yes,1
+EMP1114,Matthew Farley,Sales,91186,2022-09-25,Low,No,Campus Placement,Male,11.0,32,Hyderabad,No,1
+EMP1585,Jordan Green,Marketing,45605,2017-06-11,Average,No,Referral,Male,8.3,29,Bangalore,Yes,2
+EMP2033,April Tran,Finance,47788,2018-07-12,Average,No,Recruitment Agency,Male,5.3,42,Mumbai,No,4
+EMP1175,Michael James,IT,50088,2023-07-30,Excellent,No,LinkedIn,Other,2.3,51,Bangalore,Yes,3
+EMP1848,Rebecca Meadows,Marketing,77004,2020-12-09,Low,No,Referral,Female,14.2,73,Delhi,No,5
+EMP1375,Daniel Harris,Finance,104433,2019-04-23,Average,Yes,Recruitment Agency,Male,4.8,53,Remote,No,1
+EMP2192,Cynthia Thompson,Operations,38652,2025-10-13,Average,No,Campus Placement,Other,7.1,118,Delhi,No,3
+EMP1019,Thomas Hutchinson DDS,Admin,47620,2024-04-02,Average,No,Indeed,Male,4.6,118,Delhi,Yes,3
+EMP2157,Brandy Jackson,Legal,117031,2024-08-08,Good,Yes,Recruitment Agency,Other,2.0,23,Mumbai,No,4
+EMP1286,Justin Jackson,Admin,48671,2021-09-02,Excellent,No,Walk-in,Female,13.8,67,Mumbai,No,4
+EMP1887,Vickie Garcia,Admin,46101,2018-05-19,Average,No,LinkedIn,Female,8.2,36,Mumbai,Yes,3
+EMP1644,Sandra Gross,Admin,35048,2024-03-31,Average,No,Indeed,Female,12.0,119,Delhi,No,2
+EMP2213,Amy Brown,Operations,45376,2025-03-11,Good,No,Campus Placement,Male,5.5,94,Hyderabad,Yes,5
+EMP1032,Mary Leonard MD,Operations,55102,2017-07-14,Average,No,Campus Placement,Female,4.4,12,Mumbai,No,4
+EMP2019,Jessica Munoz,Marketing,85138,2017-09-06,Good,No,Company Website,Male,14.9,55,Mumbai,Yes,1
+EMP1211,David Hines,Customer Support,59247,2016-06-10,Good,No,Walk-in,Male,12.2,65,Bangalore,Yes,4
+EMP1990,Brittney Green,Marketing,62928,2025-12-06,Good,Yes,Campus Placement,Female,6.5,43,Mumbai,No,2
+EMP1603, Lisa Moreno ,HR,43662,2018-02-05,Excellent,No,LinkedIn,Other,11.6,99,Bangalore,Yes,2
+EMP2174,Terry Pennington,Customer Support,62943,2025-06-16,Average,Yes,LinkedIn,Male,1.2,59,Delhi,No,1
+EMP1440,Richard Rhodes,Operations,44287,2016-07-22,Average,No,Campus Placement,Female,9.2,115,Hyderabad,Yes,4
+EMP1953,Kenneth Griffin,IT,64973,2021-12-23,Good,No,Walk-in,Other,13.8,75,Bangalore,No,5
+EMP2469,Michelle Harris,IT,133767,2023-01-08,Average,Yes,Referral,Female,2.2,101,Bangalore,No,5
+EMP1479,Larry Moore,Legal,155942,2018-03-23,Low,No,Company Website,Other,0.8,50,Delhi,Yes,1
+EMP1189,Steven Moore,Admin,29566,2017-02-20,Good,No,Company Website,Male,5.8,47,Delhi,No,3
+EMP1527,Kimberly French,Customer Support,68567,2023-11-15,Good,No,Walk-in,Male,11.3,69,Remote,No,2
+EMP2064,Amanda Ferguson,,48051,2021-08-30,Good,No,Indeed,Male,7.5,46,Bangalore,No,1
+EMP2358,Brandi Moran,Sales,96222,2023-09-03,Low,No,LinkedIn,Other,12.4,62,Hyderabad,Yes,1
+EMP1483,Cindy Martin,IT,113539,2018-08-02,Good,No,LinkedIn,Other,12.4,25,Hyderabad,No,1
+EMP1395,David Chan,Sales,92886,2020-08-06,Good,No,Campus Placement,Female,5.7,103,Mumbai,No,2
+EMP1922,Andre Rhodes,Legal,142174,2019-10-19,Good,No,Indeed,Male,10.2,110,Bangalore,No,1
+EMP1084,Spencer Duffy,Sales,39876,2023-11-03,Good,No,Campus Placement,Other,2.6,117,Hyderabad,No,3
+EMP2480,Ashlee Martin,IT,103067,2021-11-01,Average,No,Recruitment Agency,Female,11.9,107,Remote,No,5
+EMP1049,Kenneth Hill,IT,"$71,747",2019-07-26,Average,No,Company Website,Female,13.7,39,Hyderabad,No,4
+EMP2445,Christina Lucero,Legal,"$140,073",2017-05-21,Average,No,Campus Placement,Male,5.1,43,Delhi,Yes,3
+EMP1156,Joseph Chan,Customer Support,38163,2019-07-27,Average,No,Indeed,Female,6.9,99,Remote,Yes,3
+EMP2280,Matthew Smith,IT,71499,2024-02-25,Average,No,LinkedIn,Male,5.2,112,Hyderabad,Yes,3
+EMP2156,Donald Fischer,IT,129057,2023-03-16,Low,No,Indeed,Other,6.8,98,Bangalore,No,2
+EMP1417,Luis Singh,IT,90295,2021-04-10,Good,Yes,LinkedIn,Female,3.7,101,Remote,Yes,2
+EMP2069,Leslie Ramirez,Operations,76705,2017-05-15,,No,Walk-in,Male,8.3,15,Remote,No,1
+EMP2053,Nicholas Flores,Legal,164645,2021-04-26,Low,No,Company Website,Male,6.7,89,Hyderabad,No,5
+EMP2247,Heather Hernandez,Sales,60255,2019-09-12,Good,No,Referral,Female,9.8,96,Mumbai,Yes,2
+EMP2117,Jason Bowen,,101122,2019-09-28,Excellent,No,Indeed,Other,8.9,56,Hyderabad,Yes,5
+EMP1530,Donald Cook,IT,88258,2019-07-21,Excellent,No,Indeed,Male,13.3,101,Delhi,No,4
+EMP1180,Angela Bentley,Marketing,47363,2023-07-15,Low,No,Referral,Female,12.8,54,Delhi,Yes,4
+EMP1423,Sarah Wagner,,69181,2024-09-19,Average,No,Company Website,Other,14.8,15,Delhi,Yes,4
+EMP2374,Shane Sanchez,Admin,48843,2024-03-22,Excellent,No,Recruitment Agency,Male,11.4,118,Remote,No,1
+EMP1433,Nicole Myers,Finance,73059,2023-10-07,Average,No,LinkedIn,Other,3.4,113,Hyderabad,Yes,5
+EMP1528,Timothy Wolfe,IT,102328,2023-11-26,Good,No,Campus Placement,Other,0.6,10,Delhi,No,4
+EMP1835,Ashley West,Sales,96512,2019-09-04,Good,No,Company Website,Female,5.2,96,Hyderabad,Yes,4
+EMP1364,Nicholas Powell,Legal,139242,2025-12-21,,No,Company Website,Male,3.1,96,Hyderabad,No,4
+EMP2193,Jason Hall,HR,45428,2022-06-23,Excellent,No,Indeed,Male,6.0,84,Remote,No,2
+EMP2215,Elizabeth Dyer,HR,71125,2020-12-07,Excellent,No,Recruitment Agency,Male,1.8,111,Mumbai,No,1
+EMP1347,Scott Walker,HR,69149,2019-10-12,Good,No,Recruitment Agency,Female,14.0,13,Mumbai,No,1
+EMP1465,Sherri Hudson,HR,47504,2016-05-25,Average,No,Recruitment Agency,Other,2.3,114,Hyderabad,Yes,1
+EMP1529,Robert Huber,Marketing,46768,2017-06-16,Average,No,Company Website,Other,5.5,17,Remote,Yes,2
+EMP1673,Charles Johnson,Operations,63477,2019-08-04,Average,No,Campus Placement,Male,8.7,33,Mumbai,No,3
+EMP2168,Karen Ellis,Admin,49991,2017-03-20,Low,No,Referral,Male,5.3,77,Mumbai,Yes,5
+EMP1602,Michael Henderson,Customer Support,59522,2024-01-10,Good,Yes,LinkedIn,Female,2.6,54,Delhi,Yes,1
+EMP2112,Richard Pratt,Admin,40380,2023-05-23,Good,No,Campus Placement,Male,1.2,102,Delhi,Yes,5
+EMP2356,Lindsey Cook DDS,Legal,63040,2020-03-22,Excellent,No,Recruitment Agency,Male,13.2,49,Delhi,Yes,1
+EMP1244,Cassandra Anderson,Customer Support,52162,2019-06-20,Good,No,Recruitment Agency,Female,2.3,63,Hyderabad,Yes,4
+EMP2134,Jennifer Myers,Admin,62884,2021-11-07,Good,No,Recruitment Agency,Other,11.2,26,Bangalore,No,5
+EMP1874,Peter Hill,Admin,37090,2021-07-30,Excellent,No,Referral,Male,8.9,96,Delhi,Yes,4
+EMP1783,Christopher Santos,Legal,89468,2023-11-17,Average,No,Indeed,Other,9.9,104,Delhi,Yes,3
+EMP1911,Joel Smith,IT,58784,2022-02-27,Average,No,Indeed,Female,2.3,54,Bangalore,Yes,3
+EMP2094,Alison Mueller,Admin,33595,2019-07-11,Average,No,Campus Placement,Male,3.8,21,Mumbai,No,5
+EMP2440,Rebecca Johnson,Marketing,90342,2023-05-17,Average,No,Campus Placement,Female,2.4,69,Delhi,No,3
+EMP1583,Michelle Petty,Admin,35023,2019-06-22,Average,No,Campus Placement,Female,13.4,6,Delhi,No,4
+EMP1309,Christopher Gilmore,Operations,65321,2016-12-13,Good,No,Referral,Other,9.5,41,Bangalore,No,3
+EMP1902,Michelle Hoffman,Finance,75776,2024-10-22,Good,No,Company Website,Other,0.7,24,Mumbai,Yes,4
+EMP1399,Isaac Kennedy,Operations,38041,2017-09-11,Good,No,Campus Placement,Other,1.4,52,Delhi,Yes,4
+EMP1424,Valerie Rice,Finance,67114,2018-12-12,Average,No,Campus Placement,Female,6.3,102,Hyderabad,No,4
+EMP1371,Kelly Gregory,Legal,174069,2022-04-05,Average,No,,Female,7.4,53,Bangalore,Yes,1
+EMP1055,Anthony Watson,Legal,163247,2023-08-31,Good,No,Indeed,Other,3.3,43,Hyderabad,No,2
+EMP2002,Amanda Pearson,Sales,98191,2019-08-17,Excellent,No,Walk-in,Female,2.1,118,Remote,Yes,5
+EMP1619,Andrea Murphy,Admin,37231,2026-05-11,Good,No,Walk-in,Other,2.8,98,Hyderabad,No,4
+EMP1313,Daniel Chapman,Sales,103156,2025-09-08,Good,No,LinkedIn,Male,3.3,106,Mumbai,No,5
+EMP1942,Michelle Jackson,IT,92661,2022-02-23,Good,Yes,Referral,Male,8.2,11,Remote,Yes,2
+EMP2293,Samuel Smith,Marketing,73048,2017-07-14,Average,No,Walk-in,Male,13.2,9,Bangalore,Yes,4
+EMP1110,David Oconnor,Legal,146341,2020-12-23,Good,No,Indeed,Other,9.6,10,Delhi,Yes,1
+EMP2287, Gary Shannon ,Customer Support,46743,2018-07-06,Excellent,No,Indeed,Female,5.1,106,Delhi,No,4
+EMP1707,Thomas Charles,IT,103427,2016-06-23,Average,No,LinkedIn,Female,8.8,58,Hyderabad,Yes,5
+EMP1101,Linda Simmons,Customer Support,57605,2022-03-04,Good,No,Company Website,Female,6.8,15,Remote,Yes,5
+EMP1472,Laura Bryan,Legal,95060,2017-12-01,Excellent,No,Recruitment Agency,Other,3.8,82,Delhi,Yes,4
+EMP1794,Charles Anderson,Admin,58793,2019-06-02,Good,No,Company Website,Female,9.5,36,Bangalore,No,1
+EMP2395,Derrick Lane,Finance,52540,2020-02-16,Excellent,No,Referral,Male,11.4,20,Mumbai,Yes,4
+EMP1267,Mr. Gene Walton,IT,97028,2019-11-26,Average,No,Company Website,Male,2.8,71,Bangalore,No,4
+EMP1694,Debra Brooks,IT,141533,2022-09-21,Good,Yes,Indeed,Other,5.9,54,Bangalore,Yes,1
+EMP1297,David Hines,Legal,"$100,587",2025-06-18,Excellent,No,Referral,Male,7.0,61,Bangalore,No,4
+EMP2366,Henry Freeman,Operations,"$67,884",2022-08-26,Average,No,Recruitment Agency,Female,10.4,119,Bangalore,Yes,4
+EMP1965,Emily Edwards,Operations,79251,2023-01-22,Excellent,Yes,Indeed,Female,2.4,16,Remote,No,2
+EMP1803,Zachary Villa,Sales,85611,2017-02-26,Average,No,Campus Placement,Male,14.0,111,Remote,Yes,4
+EMP1971,Eric Thomas,Sales,45187,2022-02-16,Average,No,Referral,Male,14.8,92,Remote,Yes,3
+EMP1378,Thomas Lynch,Customer Support,51470,2021-02-17,Average,No,Company Website,Female,10.7,20,Hyderabad,No,3
+EMP1287,Leslie Cole,IT,105466,2022-01-23,Excellent,No,Campus Placement,Male,3.7,94,Hyderabad,No,3
+EMP2459,Brent Jones,Legal,111597,2017-02-08,Good,No,Company Website,Other,13.9,10,Mumbai,No,5
+EMP1746,Emily King,Finance,105687,2022-12-29,Good,No,Recruitment Agency,Male,5.5,105,Delhi,Yes,3
+EMP1127,Jonathan Young,Admin,44860,2021-07-18,Average,No,Recruitment Agency,Female,12.8,77,Mumbai,Yes,5
+EMP1328,Brittany Chang,IT,118251,2023-05-20,Excellent,No,Indeed,Female,13.5,74,Mumbai,Yes,2
+EMP1293,Scott Stephens,Admin,54527,2024-11-28,Excellent,Yes,Indeed,Male,9.4,45,Bangalore,No,3
+EMP1561,Brandon Williams,Sales,100555,2020-01-19,Excellent,No,Campus Placement,Other,10.1,63,Mumbai,No,2
+EMP2375,Ms. Lindsay Brown,Legal,82643,2022-10-21,Average,No,,Other,12.7,72,Remote,Yes,4
+EMP2150,Jennifer Kramer,Sales,100995,2018-06-15,Good,Yes,Walk-in,Male,10.7,52,Hyderabad,Yes,4
+EMP1356,Ryan Bass,Admin,50846,2025-07-21,Good,No,Campus Placement,Other,0.9,106,Delhi,No,5
+EMP2237,Alex Brown,Customer Support,33235,2022-01-24,Low,No,Walk-in,Female,4.7,113,Bangalore,No,1
+EMP1171,Laura Schaefer,Legal,172461,2025-08-17,Good,No,Recruitment Agency,Male,8.8,22,Remote,Yes,3
+EMP1862,Laurie Bennett,,32120,2019-02-21,Good,No,Recruitment Agency,Other,8.4,57,Delhi,Yes,2
+EMP2433,Andrea Evans,,41104,2019-06-21,Good,Yes,LinkedIn,Other,9.9,24,Remote,No,1
+EMP1637,Stephanie Tucker,IT,62223,2016-06-14,Good,No,LinkedIn,Other,12.6,53,Delhi,Yes,4
+EMP1210,Eric Smith,Operations,60478,2024-04-30,Average,Yes,Recruitment Agency,Other,13.3,90,Delhi,Yes,3
+EMP1615,Kyle Johns,Sales,103307,2023-02-23,Average,No,Recruitment Agency,Female,9.5,26,Delhi,No,4
+EMP1586,Kristin Phillips,Operations,73597,2022-06-25,Good,No,Company Website,Other,6.2,21,Bangalore,No,5
+EMP1141,Kimberly Bright,HR,48881,2026-05-08,Good,No,Referral,Other,14.4,46,Bangalore,No,4
+EMP1071,Rachel Clark,,46419,2017-06-07,Low,No,Indeed,Other,9.0,80,Delhi,No,5
+EMP2011,Joshua Lopez,IT,123793,2018-07-21,Average,No,Company Website,Male,4.5,51,Bangalore,Yes,5
+EMP1665,Jason Moore,Customer Support,47496,2017-12-25,Good,No,Recruitment Agency,Female,6.2,41,Delhi,Yes,4
+EMP2205,Mr. Michael Young,Marketing,38449,2023-08-01,Average,No,Referral,Female,14.8,109,Delhi,No,3
+EMP1702,Timothy Bell,Finance,111445,2023-10-15,Good,No,Company Website,Female,3.9,14,Remote,No,2
+EMP2455,Dustin Kelly,HR,64093,2017-04-20,Low,No,Campus Placement,Female,7.7,14,Hyderabad,Yes,4
+EMP1650,John Nichols,Operations,59791,2019-10-26,Average,No,LinkedIn,Male,1.7,11,Delhi,Yes,1
+EMP1200,Steven Johnson,IT,127662,2024-07-16,Good,No,Walk-in,Male,14.1,77,Mumbai,No,5
+EMP1910,Kathleen Fitzpatrick,Legal,99696,2024-07-27,Good,No,LinkedIn,Male,13.5,8,Delhi,Yes,3
+EMP2232,Adam Solomon,Operations,54117,2025-11-19,Good,No,Company Website,Male,3.5,59,Bangalore,Yes,1
+EMP2075,Jennifer Griffith,Admin,39840,2016-09-12,Average,No,Indeed,Other,2.9,51,Hyderabad,No,4
+EMP2044,David Gray,Customer Support,38429,2016-08-25,Average,No,LinkedIn,Female,5.5,19,Mumbai,No,2
+EMP1515,Nancy Gibson,Customer Support,60092,2026-04-27,Average,No,Company Website,Female,5.1,116,Mumbai,No,2
+EMP1011,Jackie Contreras,Operations,44725,2016-09-13,Good,No,Referral,Male,14.9,14,Delhi,Yes,1
+EMP1148,William Jones,Customer Support,36231,2017-08-27,Good,No,Indeed,Other,1.9,114,Delhi,Yes,2
+EMP1737,Amber Harvey,Marketing,35175,2025-01-26,Excellent,No,Referral,Male,8.8,65,Delhi,No,1
+EMP1283,Sara Wilkerson,Admin,59586,2016-12-20,Average,No,Recruitment Agency,Male,14.5,91,Mumbai,No,4
+EMP1299,Joshua Valencia,HR,70927,2022-06-13,Average,No,Campus Placement,Female,9.2,33,Bangalore,Yes,4
+EMP1627,Bonnie Wallace,Marketing,"$49,031",2023-06-10,Low,No,Campus Placement,Female,6.4,101,Bangalore,Yes,2
+EMP1292,Benjamin Mayer,Operations,72541,2022-08-31,Average,No,,Female,6.5,104,Remote,Yes,4
+EMP2417,Richard Buckley,Marketing,68798,2021-07-11,Low,No,Walk-in,Female,8.7,34,Hyderabad,No,3
+EMP1611,Brittany Boyle,Legal,151197,2019-09-01,Good,No,LinkedIn,Other,7.2,59,Bangalore,Yes,1
+EMP2055,David Stephens,Legal,106784,2021-09-26,Excellent,No,Walk-in,Female,7.1,62,Remote,No,2
+EMP2394,Tara Carlson,Marketing,62967,2024-08-14,Average,No,Walk-in,Other,13.2,34,Delhi,Yes,3
+EMP1966,Gary Massey,IT,129157,2022-04-13,Low,Yes,Indeed,Other,1.1,48,Hyderabad,No,3
+EMP1130,Brian Rodriguez,Sales,50078,2019-09-24,Good,No,Recruitment Agency,Other,5.8,107,Mumbai,Yes,5
+EMP1592,Sarah Morrow,Admin,"$64,160",2022-11-06,Excellent,No,Company Website,Female,3.2,100,Hyderabad,No,2
+EMP1332,Kent Coffey DDS,Sales,31967,2018-01-22,Average,Yes,Campus Placement,Other,2.5,67,Bangalore,No,2
+EMP1324,Eric Dominguez,IT,99362,2025-04-02,Average,No,Recruitment Agency,Other,11.1,84,Bangalore,Yes,4
+EMP1723,Angela Warner,Finance,88684,2019-06-09,Average,No,,Other,12.1,55,Mumbai,No,2
+EMP2325,Larry Hughes,HR,57214,2019-02-26,Average,No,Recruitment Agency,Other,9.0,6,Delhi,No,2
+EMP1598,Nicole Holder,HR,77101,2017-03-07,Good,No,LinkedIn,Other,4.4,118,Hyderabad,No,2
+EMP1136, Steven Trevino ,HR,50772,2019-02-09,Good,No,Referral,Other,9.4,32,Delhi,Yes,5
+EMP1725,Karen Mata,Sales,46206,2017-10-20,Good,No,Recruitment Agency,Male,9.7,14,Delhi,No,1
+EMP2294,Laura Robinson,HR,49565,2020-12-07,Average,No,Walk-in,Other,7.9,28,Remote,Yes,5
+EMP1862,Laurie Bennett,,32120,2019-02-21,Good,No,Recruitment Agency,Other,8.4,57,Delhi,Yes,2
+EMP1436,Monica Tucker,HR,69227,2021-05-23,Average,No,Recruitment Agency,Male,11.0,86,Mumbai,No,3
+EMP1781,Connie Scott,Marketing,45121,2019-11-18,Average,No,Company Website,Male,8.7,8,Mumbai,No,2
+EMP1793,Abigail Love,IT,52553,2017-04-22,Average,No,Recruitment Agency,Female,5.6,46,Hyderabad,Yes,2
+EMP2334,Jamie Humphrey,Marketing,63651,2019-08-11,Good,No,Walk-in,Male,1.0,55,Hyderabad,Yes,2
+EMP1681,Katherine Byrd,Admin,34909,2024-09-21,Excellent,No,Campus Placement,Female,10.1,13,Delhi,No,1
+EMP1159,John Henson,Operations,80394,2026-01-27,Good,Yes,Company Website,Other,1.0,87,Remote,No,4
+EMP2031,Jeffrey Fernandez,Finance,82455,2026-03-30,Good,No,Walk-in,Other,5.8,78,Hyderabad,No,5
+EMP2312,Nicholas Richmond,Finance,78408,2016-08-13,Low,Yes,,Female,3.1,46,Mumbai,No,5
+EMP1984,Brandon Mitchell,IT,81272,2019-02-21,Good,No,Referral,Female,3.7,75,Mumbai,Yes,4
+EMP1196,Emily Lynn,Customer Support,52961,2018-12-09,Average,No,Indeed,Female,2.9,118,Mumbai,Yes,5
+EMP2259,Nathan Blair,Customer Support,35103,2023-10-17,Good,No,,Male,5.1,10,Remote,No,1
+EMP2444,Rebecca Russo,Customer Support,37395,2022-05-09,Good,No,Walk-in,Other,6.1,110,Mumbai,Yes,2
+EMP1411,Felicia Fox,Admin,58968,2019-11-28,Good,No,Campus Placement,Male,8.6,67,Mumbai,Yes,1
+EMP1097,Kara Johnson,HR,75292,2018-09-28,Excellent,Yes,Walk-in,Other,4.7,69,Hyderabad,Yes,4
+EMP1597,Paul Peters,Legal,82427,2017-05-04,Average,No,Indeed,Male,7.1,86,Mumbai,No,2
+EMP1157,Michael Floyd,Customer Support,36791,2020-03-04,Excellent,No,Company Website,Male,6.0,61,Bangalore,Yes,4
+EMP1420,Phillip Murphy,Legal,155072,2021-05-23,Low,No,Walk-in,Other,11.6,65,Bangalore,Yes,4
+EMP2166,Mallory Conrad,Sales,99460,2022-02-19,Low,No,Referral,Other,11.6,75,Mumbai,No,3
+EMP1478,Melissa Davis,Customer Support,50558,2020-10-10,Excellent,No,LinkedIn,Other,13.4,75,Bangalore,No,2
+EMP1622,Lisa Walker,Marketing,66998,2021-08-21,Average,No,Company Website,Male,14.8,61,Bangalore,No,3
+EMP1661,Franklin Ward,IT,72377,2021-10-10,Excellent,No,LinkedIn,Male,5.3,77,Bangalore,Yes,5
+EMP2457,Michelle Fleming,Operations,88667,2019-10-08,Good,No,Company Website,Female,0.5,36,Hyderabad,Yes,4
+EMP1448,Karen Bond,Customer Support,37487,2026-02-17,Good,No,Campus Placement,Male,10.9,81,Mumbai,No,2
+EMP1179,Andrew Lewis,Finance,61142,2016-10-15,Average,Yes,Walk-in,Other,1.8,81,Hyderabad,No,1
+EMP1391,Katie Anderson,Admin,36336,2017-03-27,Good,Yes,Referral,Male,5.9,114,Remote,No,4
+EMP2309,Michael Tanner,Operations,51880,2024-12-04,Excellent,No,Campus Placement,Male,4.1,51,Bangalore,No,2
+EMP2224,John Smith,HR,43984,2021-12-03,Good,No,LinkedIn,Male,7.4,98,Delhi,Yes,3
+EMP2260,Erika Peterson,Marketing,57258,2025-12-16,Average,No,Recruitment Agency,Male,5.4,10,Bangalore,Yes,2
+EMP1618,Frank Vazquez,Customer Support,58002,2023-06-25,Good,Yes,Walk-in,Female,3.3,66,Hyderabad,Yes,3
+EMP2261,Dr. William Hill,Finance,64901,2017-10-18,Good,No,Company Website,Female,1.4,73,Mumbai,No,5
+EMP2344,Dylan Golden,Operations,42625,2026-01-27,Excellent,No,Campus Placement,Male,4.3,6,Bangalore,Yes,2
+EMP2014,James Conner,Sales,54600,2016-09-30,Average,No,Referral,Other,13.3,56,Hyderabad,No,2
+EMP2499,Elizabeth Hammond,IT,89654,2023-03-22,Low,No,Recruitment Agency,Male,5.2,30,Hyderabad,No,5
+EMP1760,Vanessa Ramirez,Customer Support,66557,2016-08-22,Good,No,Walk-in,Female,7.5,104,Remote,No,5
+EMP1670,Lori Jones,Admin,56960,2016-08-12,Average,No,Company Website,Female,4.8,64,Bangalore,No,4
+EMP1295,Joshua Coleman,Finance,107021,2018-07-01,Excellent,Yes,Walk-in,Male,6.3,15,Remote,No,2
+EMP1908,Corey Franklin,Legal,147115,2025-07-26,Excellent,No,Company Website,Other,13.3,105,Bangalore,No,1
+EMP1890,Leslie Peterson,IT,122779,2023-02-07,Good,No,Walk-in,Female,7.2,41,Mumbai,Yes,3
+EMP1089,Cindy Garcia,Customer Support,46527,2017-05-19,Good,No,Company Website,Other,5.0,16,Remote,No,1
+EMP1998,Amber Banks,Marketing,90184,2018-03-12,Average,Yes,Walk-in,Male,7.4,78,Bangalore,Yes,4
+EMP1950,Steven Ferrell,Admin,36080,2024-07-23,Average,No,Recruitment Agency,Other,12.1,9,Hyderabad,Yes,2
+EMP1589,Austin Crane,Finance,110841,2016-08-18,Average,No,Indeed,Male,7.4,23,Remote,Yes,5
+EMP1675,Joshua Stokes,Finance,98026,2025-10-14,Good,No,Company Website,Other,1.3,20,Remote,Yes,1
+EMP2407,Timothy Jackson,IT,51762,2026-01-04,Good,No,Referral,Female,8.8,56,Delhi,No,3
+EMP1712,Michael Lee,Operations,78144,2023-04-04,Average,No,Indeed,Male,5.2,49,Bangalore,Yes,1
+EMP1964,Mark Howell,HR,58868,2017-10-27,Excellent,No,Referral,Female,13.5,64,Remote,No,4
+EMP1291,Edwin Harper,IT,83330,2020-12-27,Average,No,Walk-in,Other,1.9,108,Bangalore,No,1
+EMP2500,Angela Wright,HR,68591,2025-10-09,Excellent,No,LinkedIn,Other,15.0,43,Bangalore,Yes,2
+EMP1608,Rodney Wood,,37480,2026-01-05,Average,Yes,Recruitment Agency,Female,2.6,50,Bangalore,No,4
+EMP1349,Rhonda Malone,Sales,58329,2019-04-02,Good,No,LinkedIn,Female,1.8,69,Delhi,No,5
+EMP1705,Anna Wilson,Legal,85562,2023-07-29,Good,No,Referral,Female,11.1,36,Bangalore,Yes,4
+EMP2432,Christopher Holmes,Admin,42535,2021-05-22,Average,No,Walk-in,Other,2.1,115,Delhi,Yes,4
+EMP1706,Dennis Santos,Finance,76594,2021-05-28,Low,No,Campus Placement,Other,5.1,34,Remote,No,2
+EMP1847,Michael Moore,Admin,53480,2025-08-30,Good,No,Indeed,Other,6.0,94,Delhi,Yes,2
+EMP1612,Linda Edwards,Finance,65732,2023-01-17,Low,No,Campus Placement,Male,10.1,102,Mumbai,No,2
+EMP1459,Brandon Juarez,Finance,112194,2023-06-28,Good,No,Recruitment Agency,Female,2.4,108,Bangalore,Yes,4
+EMP1376,Renee Ewing,Marketing,48151,2020-04-18,Good,Yes,Recruitment Agency,Female,4.2,32,Hyderabad,Yes,4
+EMP1334,Whitney Lawson,Sales,35144,2017-07-11,Average,No,Indeed,Female,13.2,64,Mumbai,No,3
+EMP2199,Miss Teresa Friedman,Customer Support,40690,2018-05-13,Excellent,No,Campus Placement,Male,8.8,118,Bangalore,Yes,3
+EMP2343,Dawn Lewis,IT,117284,2025-04-20,,No,LinkedIn,Other,2.7,49,Hyderabad,Yes,4
+EMP2180,Todd Gordon,Marketing,83315,2016-09-08,Excellent,No,Company Website,Male,11.9,50,Mumbai,Yes,5
+EMP2409,Anna Moore,Sales,51013,2018-10-08,Excellent,No,Recruitment Agency,Male,5.9,93,Delhi,No,1
+EMP1579,Keith Freeman,Customer Support,40731,2022-03-30,Good,Yes,Indeed,Other,14.2,68,Delhi,No,5
+EMP1329,Bryan Evans,Sales,98656,2023-04-19,Excellent,No,Indeed,Male,8.9,76,Hyderabad,Yes,2
+EMP1319,Heather Wright,Sales,81495,2018-11-28,Average,No,Campus Placement,Male,7.8,21,Bangalore,Yes,4
+EMP2169,Michelle Foster,Operations,75864,2022-01-02,Excellent,Yes,Referral,Male,1.0,15,Delhi,No,5
+EMP2347,Andrea Webster,IT,124422,2025-12-16,Good,No,Walk-in,Other,0.9,52,Delhi,No,4
+EMP1013,Veronica Hansen,Customer Support,28550,2017-11-22,Average,No,Recruitment Agency,Male,1.9,36,Mumbai,Yes,5
+EMP1172,Christopher Brown,IT,82725,2019-05-24,Average,No,Company Website,Female,13.1,53,Remote,Yes,1
+EMP1261,Jason Avery,Legal,75023,2025-02-17,Average,No,Recruitment Agency,Male,13.6,113,Hyderabad,No,5
+EMP1839,Michael Garcia,Customer Support,36753,2025-08-30,Good,No,LinkedIn,Female,1.4,16,Delhi,No,5
+EMP1880,William Morris,Sales,76254,2020-09-27,Good,No,Campus Placement,Female,15.0,62,Mumbai,Yes,4
+EMP2472,James Diaz,Legal,138265,2022-02-16,Good,No,LinkedIn,Female,9.6,83,Remote,Yes,3
+EMP1139,John Peters,Sales,37552,2020-12-18,Average,No,Referral,Female,7.4,87,Delhi,No,3
+EMP1550,Marie Gonzales,Operations,56081,2024-12-02,Good,Yes,LinkedIn,Other,9.7,58,Hyderabad,No,3
+EMP2188,Paul Buchanan,Admin,47303,2018-08-14,Average,No,Referral,Male,11.0,89,Mumbai,Yes,3
+EMP1865,Molly Berry,HR,38457,2024-08-29,Average,Yes,Walk-in,Female,1.7,79,Remote,No,3
+EMP2023,Olivia Mcintosh,Admin,28201,2021-06-28,Good,No,Indeed,Other,5.3,106,Bangalore,Yes,1
+EMP1559,Lisa Hernandez,Finance,89987,2018-07-07,Average,No,Indeed,Male,13.1,19,Delhi,No,5
+EMP1140,Christopher Reed,Sales,109294,2021-09-26,Good,No,Walk-in,Male,1.8,66,Mumbai,No,3
+EMP2329,Sheila Knight,IT,149002,2024-08-21,Average,No,Campus Placement,Female,2.6,118,Mumbai,No,5
+EMP2377, Rachel Mckenzie ,Legal,177062,2019-11-24,Good,No,Recruitment Agency,Female,3.5,82,Delhi,No,1
+EMP1225,Tyler Pugh,Marketing,73375,2021-02-16,Low,No,Walk-in,Other,5.7,14,Remote,Yes,5
+EMP1600,Laura Ruiz,Admin,38200,2025-04-13,Average,No,Indeed,Male,8.5,120,Remote,Yes,4
+EMP1410,Pamela Woods,Marketing,81546,2018-05-02,Good,No,Campus Placement,Male,6.4,110,Bangalore,No,4
+EMP1326,Elizabeth Beasley,Legal,92426,2021-03-17,Excellent,No,Campus Placement,Female,7.5,100,Mumbai,Yes,3
+EMP1300,Juan Harris,Legal,171867,2017-10-05,Low,Yes,LinkedIn,Other,9.6,63,Hyderabad,No,3
+EMP1905,Ruth Martin,Operations,73162,2020-12-22,Average,No,Indeed,Female,5.8,27,Hyderabad,No,3
+EMP1931,Emily Bowen,Finance,52143,2022-09-14,Average,Yes,Company Website,Other,2.5,59,Mumbai,Yes,5
+EMP2189,Rachel Johnston,Marketing,82916,2017-03-10,Average,No,Indeed,Other,1.8,82,Mumbai,Yes,2
+EMP2410,Nicole Bray,IT,136386,2016-08-08,Excellent,No,Recruitment Agency,Male,14.0,65,Remote,Yes,4
+EMP1967,Mrs. Sarah Miller,Admin,"$61,094",2018-12-12,Good,No,Walk-in,Other,0.5,83,Mumbai,No,1
+EMP2008,Ruth Jones,Admin,29693,2022-08-28,Average,No,Campus Placement,Other,10.5,19,Hyderabad,No,3
+EMP1574,Kenneth Bennett,Legal,63396,2022-08-29,Excellent,No,Indeed,Male,10.0,73,Delhi,No,1
+EMP1504,Thomas Estrada,Operations,52334,2019-08-24,Good,No,Recruitment Agency,Other,12.1,84,Remote,Yes,4
+EMP1825,Shaun Simon,Marketing,89880,2023-04-20,Excellent,No,Walk-in,Male,6.8,80,Delhi,Yes,1
+EMP1004,Savannah Mack,Marketing,53217,2022-03-18,Average,No,Indeed,Other,10.1,92,Delhi,Yes,5
+EMP1778,Miranda Collins,Customer Support,66239,2020-01-31,Good,Yes,Recruitment Agency,Female,4.7,102,Hyderabad,Yes,2
+EMP1468,Jeremy Reynolds,Legal,176541,2017-11-18,Good,No,Company Website,Female,10.9,62,Remote,Yes,2
+EMP1322,Douglas Terry,Operations,32941,2017-05-18,Average,No,Recruitment Agency,Male,3.0,19,Delhi,Yes,5
+EMP1006,Anna Harrison,Customer Support,61789,2025-05-31,Good,No,Walk-in,Female,10.0,51,Mumbai,Yes,5
+EMP1994,Cheryl Fisher,Admin,44460,2021-05-24,Good,No,Company Website,Female,5.4,90,Hyderabad,No,1
+EMP1548,Jose Lozano,Operations,69677,2016-08-23,Average,No,Company Website,Male,13.9,6,Delhi,Yes,4
+EMP1765,Katherine Bailey,Finance,84581,2023-01-23,Excellent,No,Recruitment Agency,Male,14.7,78,Bangalore,No,5
+EMP1040,Danielle Meyer,Sales,109997,2017-04-26,Excellent,No,Referral,Female,13.3,107,Bangalore,No,3
+EMP1543,Angela Patterson,Marketing,46562,2025-09-21,Good,No,Referral,Female,11.0,115,Remote,Yes,3
+EMP1243,Sheryl Holland,Marketing,38000,2016-07-08,Good,No,Campus Placement,Male,5.6,37,Hyderabad,Yes,2
+EMP1137,Thomas Chapman,Sales,108370,2018-07-01,Excellent,No,Walk-in,Male,14.9,57,Bangalore,No,1
+EMP2203,Gregory Sanchez,Operations,89523,2021-09-25,Excellent,No,Indeed,Other,1.6,16,Bangalore,Yes,4
+EMP1616,Michael Edwards,Finance,55198,2018-04-24,Average,No,LinkedIn,Male,3.3,81,Delhi,No,2
+EMP2122,Walter Ford,Legal,120519,2021-06-05,Good,Yes,Indeed,Male,9.1,61,Bangalore,No,5
+EMP2103,Derek Jones,Finance,88297,2023-03-13,Average,No,Campus Placement,Male,6.5,37,Delhi,Yes,3
+EMP2486,Kristen Jones,HR,50600,2021-05-26,Average,No,LinkedIn,Other,8.6,110,Delhi,No,3
+EMP2385,William Johnson,Finance,70430,2025-03-26,Average,No,Referral,Female,12.2,111,Remote,Yes,3
+EMP1582,Morgan Banks,Finance,77737,2020-06-01,Average,No,Walk-in,Female,3.0,32,Bangalore,Yes,4
+EMP2495,Deborah Merritt,Operations,47651,2022-11-30,Excellent,No,LinkedIn,Other,0.9,114,Remote,Yes,2
+EMP1807,Monica Rogers,Operations,30607,2018-01-16,Average,No,LinkedIn,Male,11.1,81,Mumbai,No,3
+EMP2408,Robert Weiss,HR,73057,2018-11-09,Low,No,Walk-in,Male,12.5,11,Delhi,Yes,2
+EMP1377,Terry Jones,Finance,54557,2021-06-13,Good,No,LinkedIn,Male,10.9,90,Remote,No,2
+EMP1315,Thomas Woodard,Marketing,35012,2019-07-17,Low,Yes,Indeed,Male,11.6,43,Mumbai,Yes,3
+EMP1443,Mr. Ronald Rocha,Sales,87520,2021-12-28,Low,No,Recruitment Agency,Female,14.1,65,Remote,No,4
+EMP1320,Christina Trujillo,HR,70923,2017-01-22,Average,No,Campus Placement,Female,8.8,88,Hyderabad,Yes,5
+EMP2151,John Hobbs,Sales,79534,2026-04-14,Average,No,LinkedIn,Other,6.6,34,Hyderabad,No,5
+EMP1812,Nicole Benitez,Finance,57424,2019-02-20,Average,No,Company Website,Female,3.8,47,Remote,No,2
+EMP2147,Randy Huffman,Sales,61977,2022-08-03,Low,No,Campus Placement,Other,4.7,87,Mumbai,Yes,3
+EMP1425,Sandra Reese,Customer Support,32080,2017-06-20,Good,No,Referral,Male,5.7,17,Delhi,Yes,4
+EMP1554,Tanner Stark,Operations,70029,2022-09-20,Average,Yes,Campus Placement,Other,5.9,56,Mumbai,Yes,5
+EMP1595,Marcus Wilson,Finance,99919,2016-08-22,Excellent,No,Walk-in,Male,13.7,106,Mumbai,No,4
+EMP2253,Marcus Duran,Finance,58372,2021-12-02,Average,No,Campus Placement,Male,5.1,25,Delhi,No,3
+EMP1671,Teresa Singleton,Customer Support,30795,2021-09-30,Excellent,No,,Other,6.6,52,Mumbai,No,1
+EMP1788,Kayla Scott,Admin,39569,2023-02-13,Good,No,Company Website,Female,12.2,38,Hyderabad,Yes,3
+EMP2235,Frederick Lane,Customer Support,39714,2020-03-28,Average,No,Walk-in,Other,13.3,66,Mumbai,No,1
+EMP1680,Brian Austin,IT,136364,2018-04-29,Good,No,LinkedIn,Male,9.3,114,Mumbai,Yes,1
+EMP1228,Logan White,Customer Support,25922,2018-07-26,Good,No,Company Website,Male,14.5,85,Mumbai,Yes,3
+EMP2320,Joseph Gaines,IT,149347,2025-10-06,Good,No,LinkedIn,Other,7.0,32,Mumbai,No,3
+EMP1904,Jason Riggs,Marketing,88107,2017-12-29,Good,No,Walk-in,Other,0.9,67,Mumbai,Yes,3
+EMP2000,Tammy Nelson,Sales,38031,2021-02-14,Average,No,Referral,Female,12.5,85,Bangalore,No,2
+EMP2179,Michelle Costa,Customer Support,31931,2020-07-10,Average,No,Company Website,Male,3.6,89,Hyderabad,Yes,2
+EMP1067,Dominic Keith,Finance,50943,2019-07-04,Good,No,Indeed,Other,9.9,100,Hyderabad,No,5
+EMP1394,William Watson,Admin,34422,2016-10-11,Good,Yes,Recruitment Agency,Male,1.1,93,Remote,Yes,2
+EMP1580,William Webb,IT,117503,2019-08-06,Average,No,LinkedIn,Other,14.0,59,Hyderabad,No,2
+EMP2010,Samantha Moody,HR,68236,2017-09-17,Average,No,Indeed,Other,6.0,48,Delhi,No,5
+EMP1212,William White,HR,67905,2026-02-18,Average,No,Referral,Male,13.6,108,Mumbai,Yes,1
+EMP2175,Elizabeth Castillo,Marketing,92704,2018-04-09,Average,No,Referral,Female,1.5,92,Hyderabad,No,2
+EMP1800,Michael Howard,Customer Support,"$29,785",2020-06-25,Good,No,Recruitment Agency,Other,11.6,99,Remote,Yes,4
+EMP1537,Joann Yoder,Marketing,93029,2025-09-06,Good,No,LinkedIn,Other,10.0,73,Hyderabad,Yes,3
+EMP1850,Sarah Roberts,HR,37964,2019-10-05,Excellent,No,Indeed,Female,9.8,10,Mumbai,Yes,5
+EMP1949,Samantha Evans,Legal,67849,2025-06-08,Low,No,Walk-in,Female,5.0,8,Remote,No,3
+EMP1086,Evelyn Hebert,Finance,111462,2018-05-05,Good,No,Indeed,Other,9.8,65,Hyderabad,Yes,1
+EMP2369,Jessica Faulkner,,107425,2024-02-12,Average,No,Referral,Male,2.0,90,Hyderabad,No,2
+EMP1273,Fernando Campos,IT,76522,2018-07-29,Average,Yes,Campus Placement,Other,6.0,81,Delhi,Yes,1
+EMP2133,John Jacobs,Marketing,86939,2019-03-27,Average,Yes,Referral,Male,14.0,31,Hyderabad,No,2
+EMP1866,Jacob Smith,Marketing,94035,2019-08-03,Average,No,Campus Placement,Male,10.7,76,Hyderabad,No,3
+EMP2463,Joseph Morton,IT,63141,2020-09-25,Good,No,Recruitment Agency,Female,1.8,35,Mumbai,Yes,1
+EMP1631,Angela Lewis,Marketing,77527,2023-12-20,Average,No,Walk-in,Female,0.7,19,Mumbai,No,4
+EMP2383,Monique Campbell,,31787,2025-12-06,Low,No,Recruitment Agency,Male,12.6,28,Delhi,Yes,4
+EMP2419,Becky Marks,Admin,61108,2021-04-11,Good,No,Campus Placement,Male,1.2,55,Remote,Yes,5
+EMP2281,Susan Mooney,Marketing,35035,2020-11-16,Excellent,No,Indeed,Female,8.3,44,Hyderabad,Yes,5
+EMP1274,Holly Roberts,IT,50157,2025-07-28,Good,No,Recruitment Agency,Female,7.5,106,Remote,No,5
+EMP1758,Colton Noble,Marketing,77863,2023-08-15,Average,No,Campus Placement,Male,1.1,38,Remote,Yes,2
+EMP1363,John Hoffman,IT,59403,2024-09-30,Low,No,Campus Placement,Female,4.7,119,Hyderabad,No,5
+EMP1623,Dominique Schneider,Customer Support,28739,2025-12-10,Good,Yes,Recruitment Agency,Male,1.7,42,Remote,Yes,5
+EMP1003,Tammy Williams,Operations,38180,2018-06-24,Average,No,Recruitment Agency,Female,5.7,78,Mumbai,Yes,1
+EMP1007,Jeremy Miller,HR,42185,2021-01-03,Average,No,Walk-in,Female,7.7,75,Delhi,Yes,5
+EMP1312,Katrina Chan,Customer Support,29612,2024-10-07,Excellent,No,LinkedIn,Male,11.3,97,Mumbai,No,2
+EMP1678,Cathy Lee,Operations,30597,2024-01-11,Excellent,No,Indeed,Other,13.7,72,Remote,Yes,2
+EMP1666,Julian Ellis,IT,118575,2022-09-28,Good,Yes,Indeed,Male,13.9,63,Delhi,Yes,3
+EMP1959,Mary Morse,HR,43747,2021-10-03,Excellent,No,LinkedIn,Other,7.3,15,Delhi,Yes,2
+EMP2498,Summer Pacheco,Customer Support,52192,2018-09-05,Average,No,Indeed,Male,0.6,58,Remote,No,3
+EMP1216,Holly Rice,Marketing,91944,2023-10-02,Average,No,Indeed,Other,0.8,58,Hyderabad,Yes,2
+EMP2030,Alexander Parker,Legal,140544,2023-07-12,Good,Yes,Company Website,Female,3.9,62,Delhi,Yes,5
+EMP1028,Tiffany Wright,Sales,52241,2024-02-19,Good,No,Recruitment Agency,Male,6.9,91,Bangalore,Yes,2
+EMP2095,Tanya Weber,Finance,86869,2020-09-26,Good,No,LinkedIn,Male,9.9,12,Delhi,Yes,5
+EMP1900,Nicole Hernandez,HR,37044,2023-10-23,Good,Yes,LinkedIn,Female,9.4,32,Mumbai,No,3
+EMP1692,Jeffery Bailey,Finance,116256,2025-03-13,Good,No,Recruitment Agency,Other,10.0,42,Mumbai,No,3
+EMP1639,Joshua Bennett,HR,76837,2020-01-22,Average,No,LinkedIn,Female,14.1,113,Bangalore,Yes,4
+EMP1768,Kayla Roth,Sales,109864,2020-03-28,Good,No,Campus Placement,Other,10.8,6,Bangalore,No,3
+EMP1846,Dr. Kelly Ward,Operations,55833,2019-02-02,Average,No,Referral,Female,1.8,85,Remote,No,4
+EMP1625,Trevor Hendricks,Finance,89882,2020-05-06,Good,No,Campus Placement,Male,6.3,86,Mumbai,No,5
+EMP1869,Walter Garcia,Sales,40888,2020-01-01,Excellent,No,Referral,Female,14.9,113,Bangalore,Yes,5
+EMP1257,Carl Manning,Operations,82049,2025-07-16,Good,No,Indeed,Female,0.8,54,Remote,No,4
+EMP1026,Cody Hernandez,Legal,146951,2019-01-08,Good,No,Indeed,Other,8.0,44,Remote,No,4
+EMP1337,Gene Day,Operations,81843,2018-07-21,Good,Yes,Referral,Female,10.7,77,Mumbai,Yes,2
+EMP1573,Mary Mitchell,Marketing,40456,2022-08-17,Average,No,Company Website,Other,8.5,39,Mumbai,No,5
+EMP1048,William Blair,Marketing,39664,2024-02-28,Good,No,Recruitment Agency,Male,1.0,59,Delhi,Yes,2
+EMP1107,Rebekah Wilson,Legal,107303,2021-09-03,Good,No,Recruitment Agency,Other,12.0,21,Hyderabad,Yes,1
+EMP1350,Nathan Collins,Operations,80428,2026-04-18,Excellent,No,LinkedIn,Female,2.7,54,Hyderabad,Yes,1
+EMP1056,Johnny Jackson,Admin,40363,2017-01-09,Average,No,Recruitment Agency,Female,7.0,10,Bangalore,No,4
+EMP1827,Rachel Nelson,HR,76321,2022-08-29,Excellent,No,Company Website,Female,8.7,50,Mumbai,No,4
+EMP1214,Emily Payne,Customer Support,63186,2024-08-16,Good,Yes,Indeed,Other,9.0,117,Bangalore,No,3
+EMP1121,Melanie Conway,Legal,120249,2016-08-27,Excellent,No,Indeed,Other,10.7,103,Bangalore,No,2
+EMP1889,Phyllis Mills,,94208,2022-05-25,Average,No,LinkedIn,Other,8.1,87,Remote,Yes,3
+EMP1985,Jessica Bowman,Customer Support,63716,2022-10-03,Good,No,Walk-in,Male,3.6,95,Remote,No,5
+EMP1073,John Peterson,Finance,81046,2021-12-06,Good,No,Walk-in,Female,9.3,17,Delhi,Yes,4
+EMP1837,Kenneth Hall,Marketing,81767,2023-06-24,Good,Yes,Campus Placement,Male,1.4,89,Remote,No,5
+EMP1875,Andrew Chung,Sales,40408,2020-03-31,Good,No,Campus Placement,Other,12.0,95,Mumbai,No,3
+EMP1046,Kathryn Haynes,Finance,99548,2024-07-11,Good,No,Recruitment Agency,Other,14.9,59,Bangalore,Yes,5
+EMP2346,Richard Davidson,HR,38986,2023-03-11,Low,Yes,Walk-in,Male,2.2,71,Mumbai,No,1
+EMP1524,Kaitlin Campbell,HR,44118,2019-08-28,,No,Walk-in,Female,9.0,29,Remote,Yes,3
+EMP1888,Michael Hill,Admin,63147,2024-11-03,Good,No,,Other,5.7,20,Bangalore,Yes,2
+EMP1809,Mary Brown,Marketing,56730,2025-09-01,Excellent,No,LinkedIn,Other,9.6,53,Hyderabad,Yes,2
+EMP1883,Phillip Johnson,IT,96316,2024-11-19,Average,No,Recruitment Agency,Male,6.8,58,Remote,Yes,3
+EMP1813,Michael Anderson,Operations,89376,2022-04-17,Average,No,Referral,Other,5.3,9,Mumbai,Yes,4
+EMP1534,Tyler Hooper,Legal,66378,2023-11-29,Good,No,Referral,Female,10.6,35,Mumbai,Yes,1
+EMP2152,Anthony Turner,Finance,114355,2021-06-03,Average,No,Referral,Female,8.6,63,Delhi,No,4
+EMP1604,Yolanda Keller,Admin,63620,2017-07-31,Average,No,LinkedIn,Male,2.5,18,Hyderabad,No,1
+EMP1466,Ronnie Johnson,Admin,"$57,180",2019-06-02,Good,No,Walk-in,Male,4.9,30,Bangalore,No,1
+EMP2162,Elizabeth Wang,Admin,59710,2020-06-21,Excellent,No,Company Website,Male,1.1,117,Hyderabad,No,5
+EMP2297,Crystal Gray,Admin,57012,2021-12-28,Average,Yes,Recruitment Agency,Female,6.7,80,Delhi,No,2
+EMP1821,Alicia Villanueva,IT,"$68,665",2022-04-20,Average,Yes,Company Website,Other,14.2,65,Mumbai,No,3
+EMP1968,Adam Sanchez,Legal,113390,2018-04-01,Good,No,LinkedIn,Female,7.1,111,Remote,No,5
+EMP1061,Cathy Zuniga DVM,Marketing,93910,2024-09-20,Good,Yes,Indeed,Other,7.2,43,Remote,No,4
+EMP1906,Anthony Fernandez,Operations,65538,2019-06-24,Low,No,Referral,Female,7.3,50,Remote,No,5
+EMP1093,Patricia Moody,Admin,33496,2021-12-28,Average,No,Walk-in,Male,1.3,111,Remote,Yes,2
+EMP1667,Melissa Snow,Finance,109011,2017-05-19,Average,No,Indeed,Other,12.5,90,Hyderabad,Yes,1
+EMP1721,Joseph Johnson,Legal,113900,2020-11-29,Average,No,Campus Placement,Female,4.7,11,Bangalore,No,2
+EMP1195,Tina Martinez,Finance,78924,2022-11-27,Average,No,Recruitment Agency,Female,10.5,20,Delhi,No,1
+EMP1281,Yolanda Jackson,Customer Support,29496,2019-10-18,Average,No,Walk-in,Female,10.2,49,Bangalore,Yes,5
+EMP1696,Jessica Booth,Operations,77565,2025-11-27,Average,No,Company Website,Male,13.7,108,Delhi,No,3
+EMP1360,Courtney Norman,Admin,48748,2025-04-24,Good,No,Indeed,Female,10.1,96,Bangalore,Yes,5
+EMP1520,Tammy Stewart,Operations,74243,2018-06-24,Good,No,Recruitment Agency,Female,2.2,29,Hyderabad,Yes,5
+EMP2126,Anthony Reid,Sales,97458,2025-05-12,Low,No,LinkedIn,Male,6.6,81,Hyderabad,No,2
+EMP1786,Tyrone Burgess,Finance,113492,2025-05-14,Low,No,LinkedIn,Female,11.1,106,Delhi,Yes,4
+EMP1183,William Morrow,Legal,100654,2024-09-26,Good,No,Recruitment Agency,Male,5.0,12,Mumbai,Yes,4
+EMP2120,Nicholas Perry,HR,51679,2022-04-20,Average,No,Indeed,Female,14.7,68,Mumbai,No,1
+EMP1111,Daniel Nixon,Marketing,75508,2022-06-24,Good,No,Indeed,Female,14.3,36,Remote,No,4
+EMP1043,Sara Keller,Finance,70242,2016-09-14,Good,No,Walk-in,Other,4.1,81,Bangalore,Yes,2
+EMP2439,Christopher Graham,Admin,57579,2021-03-23,Good,No,LinkedIn,Male,14.4,83,Remote,No,1
+EMP1205,Stephanie Smith,Sales,63640,2021-04-23,Average,No,Referral,Female,0.7,68,Remote,No,5
+EMP1840,Ethan Wade,Customer Support,47498,2020-07-25,Average,Yes,Campus Placement,Female,10.7,68,Delhi,Yes,3
+EMP1053,Angela Anderson,Sales,67752,2024-01-11,Excellent,No,,Other,11.5,25,Bangalore,Yes,5
+EMP1546,Toni Klein,HR,35841,2016-07-12,Average,No,Company Website,Other,13.8,14,Remote,Yes,1
+EMP2121,Karen Williams,Customer Support,62173,2017-12-09,Good,No,Company Website,Female,9.4,119,Delhi,Yes,3
+EMP1915,Meghan Taylor,Admin,44593,2020-04-16,Average,No,Referral,Female,7.8,42,Mumbai,Yes,3
+EMP1943,Morgan Williams,Operations,41478,2025-04-17,Good,No,LinkedIn,Female,4.0,22,Delhi,No,4
+EMP2369,Jessica Faulkner,,107425,2024-02-12,Average,No,Referral,Male,2.0,90,Hyderabad,No,2
+EMP1184,Lauren Martinez,HR,55269,2021-05-09,Excellent,No,Recruitment Agency,Other,2.2,38,Mumbai,No,2
+EMP1138,Jason Warner,IT,122856,2020-03-08,Good,No,Campus Placement,Male,8.6,43,Remote,Yes,5
+EMP2138,Nicole Sandoval,Operations,82507,2024-05-30,Good,No,Company Website,Other,13.5,29,Delhi,No,5
+EMP1081,Michele Huerta,Customer Support,48210,2024-09-29,Excellent,Yes,LinkedIn,Female,3.0,14,Bangalore,No,5
+EMP2230,Jenna Humphrey,Finance,71385,2022-02-24,Average,Yes,Referral,Female,13.3,45,Mumbai,No,2
+EMP1106,Jacob Walker,Finance,67630,2022-06-24,Average,Yes,Walk-in,Female,2.3,119,Bangalore,Yes,2
+EMP1542,Mrs. Kayla Clark,Finance,54173,2020-11-06,Average,No,Recruitment Agency,Male,9.6,35,Hyderabad,Yes,4
+EMP1755,Nicholas Hale,IT,99054,2025-04-23,Good,No,Referral,Female,11.0,90,Remote,No,2
+EMP1481,Mrs. Melanie Baker DDS,Sales,106332,2025-06-22,Average,No,Campus Placement,Male,8.0,16,Delhi,No,2
+EMP1166,Donna Johnson,Finance,93929,2017-07-08,Average,No,Company Website,Other,4.0,93,Mumbai,Yes,4
+EMP1249,Marissa Rodriguez,HR,80258,2022-08-30,Excellent,No,Recruitment Agency,Male,2.6,100,Hyderabad,No,2
+EMP1308,Jose Weiss,Admin,47377,2022-05-30,Average,No,LinkedIn,Other,5.5,69,Remote,Yes,1
+EMP1447,Tammy Harrison,Sales,64312,2021-05-25,Good,No,Referral,Male,9.9,52,Mumbai,Yes,1
+EMP2413,Cheryl Pacheco,Sales,91586,2020-02-20,Good,No,Recruitment Agency,Male,13.8,59,Mumbai,No,5
+EMP1335,David Campbell,HR,80216,2026-04-23,Good,Yes,Walk-in,Other,9.4,74,Mumbai,No,4
+EMP1098,Benjamin Coleman,HR,76659,2019-10-06,Average,No,LinkedIn,Other,13.2,99,Bangalore,Yes,1
+EMP2464,Kurt Bailey,Customer Support,45548,2018-02-10,Excellent,No,Campus Placement,Female,9.1,39,Bangalore,No,3
+EMP1738,Lacey Perry,HR,43976,2018-08-28,Good,No,Campus Placement,Female,13.5,104,Remote,No,3
+EMP1856,Michael Thompson,Sales,87741,2023-11-16,Good,Yes,Indeed,Male,3.2,19,Delhi,No,5
+EMP1963,Justin Hayden,Operations,61561,2025-04-04,Excellent,No,Company Website,Other,4.6,98,Hyderabad,No,2
+EMP1103,Karen Hopkins,HR,39917,2023-07-21,Average,No,Recruitment Agency,Female,9.8,9,Mumbai,Yes,2
+EMP1435,Victoria Brennan,Admin,40225,2019-06-01,Good,No,Recruitment Agency,Other,9.6,64,Bangalore,No,5
+EMP1075,Steve Santana,Finance,93843,2023-08-12,Good,No,Recruitment Agency,Other,1.9,101,Remote,Yes,3
+EMP2360,Autumn Bauer,Finance,95849,2025-10-29,Good,Yes,Company Website,Female,11.8,113,Remote,No,3
+EMP2263,William Miller,IT,115251,2025-03-18,Average,No,Company Website,Female,12.0,86,Remote,No,4
+EMP2379,Judy Hernandez,Customer Support,53119,2022-12-25,Low,No,Company Website,Other,3.4,46,Remote,No,1
+EMP1303,Karen Keith,Sales,45985,2022-05-10,Excellent,No,LinkedIn,Male,7.3,63,Delhi,Yes,4
+EMP2313,Sandra Cole,Marketing,43155,2019-02-27,Low,No,Referral,Male,13.1,38,Mumbai,No,4
+EMP2282,Casey Underwood,Admin,28954,2018-05-09,Excellent,No,Indeed,Male,9.1,11,Delhi,Yes,1
+EMP2241,Bryan Baker,Customer Support,54983,2021-01-21,Average,No,LinkedIn,Male,3.3,43,Mumbai,No,5
+EMP1763,Pamela Church,HR,64279,2019-06-06,Good,No,LinkedIn,Other,5.7,17,Mumbai,Yes,4
+EMP1734,Robert Fisher,Admin,28367,2019-07-02,Good,No,LinkedIn,Other,10.9,63,Bangalore,Yes,1
+EMP1389,Brittany Johnson,Legal,154555,2023-10-12,Average,No,Campus Placement,Male,11.2,100,Bangalore,Yes,1
+EMP1236,William Shepherd,Operations,47814,2020-12-05,Average,No,Referral,Male,5.9,21,Delhi,Yes,1
+EMP2264,Sydney Gilbert,Finance,102061,2019-03-07,Good,No,Campus Placement,Male,11.4,27,Delhi,Yes,2
+EMP1268,Patricia Rush,HR,37615,2018-04-12,Good,Yes,Company Website,Female,13.8,51,Hyderabad,Yes,5
+EMP1306,Henry Leon,Finance,89357,2017-08-08,Good,Yes,Campus Placement,Male,2.8,45,Hyderabad,No,4
+EMP1808,Angela Cruz,IT,72890,2025-08-19,Excellent,Yes,Referral,Male,9.5,68,Mumbai,No,4
+EMP1118,Christine Miranda,Legal,137820,2023-11-15,Average,No,Walk-in,Female,9.3,95,Hyderabad,No,4
+EMP2229,Oscar Reyes,HR,35078,2021-07-28,Good,No,Campus Placement,Female,7.5,78,Remote,No,3
+EMP1674,Lonnie Fleming,HR,66782,2024-04-02,Low,No,,Male,10.9,111,Hyderabad,No,4
+EMP1250,Danny Smith,Marketing,62300,2020-09-18,Low,No,Referral,Other,7.9,116,Remote,Yes,3
+EMP2107,Michael Perez MD,Operations,68730,2017-03-05,Good,Yes,Walk-in,Female,12.5,108,Delhi,Yes,3
+EMP2092,Virginia Hess,IT,52239,2020-10-06,Average,No,Walk-in,Female,9.1,74,Bangalore,No,3
+EMP1072,Michael Logan,HR,82660,2024-02-14,Average,No,Campus Placement,Other,3.7,61,Delhi,Yes,3
+EMP1095,Mathew Larsen,Admin,33192,2021-04-21,Average,No,Walk-in,Other,1.1,82,Hyderabad,No,1
+EMP2036,Charles Carr,Finance,119221,2018-04-19,Good,No,Company Website,Male,14.4,60,Bangalore,Yes,5
+EMP1034,Jason Rodriguez,Customer Support,33364,2024-09-21,Excellent,No,Company Website,Male,7.5,15,Remote,Yes,4
+EMP2115,Brian Gilbert,Operations,49192,2026-02-04,Good,No,Company Website,Female,11.0,111,Hyderabad,No,4
+EMP1449,Derek Rich,Customer Support,54555,2023-05-18,Good,No,LinkedIn,Male,6.6,65,Mumbai,No,4
+EMP1446,Marcus Nash,IT,140107,2024-11-20,Average,No,Campus Placement,Other,7.0,33,Delhi,Yes,5
+EMP1772,Jay Kelley,Sales,77602,2023-09-04,Good,No,Recruitment Agency,Female,6.4,68,Remote,No,4
+EMP1717,Robert Miller,Customer Support,37262,2022-11-28,Average,No,LinkedIn,Other,4.1,114,Mumbai,Yes,4
+EMP1907,Kathy Clark,IT,116368,2023-05-03,Good,Yes,Recruitment Agency,Male,13.0,110,Remote,Yes,4
+EMP2243,Victoria Daniels,Finance,108870,2024-02-08,Average,No,LinkedIn,Male,13.3,34,Hyderabad,No,1
+EMP2177,Amanda Jackson,HR,80577,2021-05-29,Excellent,No,Referral,Other,7.4,113,Bangalore,No,5
+EMP2047,Rachel Stuart,Finance,106656,2018-10-16,Good,No,LinkedIn,Male,10.4,111,Mumbai,Yes,4
+EMP1078,Katherine Hayes,Legal,154581,2025-07-19,Average,No,Walk-in,Male,1.8,118,Delhi,Yes,2
+EMP1085,Beth Petty,Finance,102961,2019-07-27,Good,No,Campus Placement,Male,2.7,12,Bangalore,No,1
+EMP2160,Lisa Smith,Customer Support,29319,2018-06-23,Average,No,Company Website,Male,1.8,16,Delhi,No,1
+EMP1083,Stephanie James,Marketing,86060,2016-12-23,Average,No,Recruitment Agency,Female,1.6,49,Mumbai,Yes,1
+EMP1458,Brianna Foster,Customer Support,51371,2024-03-12,Good,No,LinkedIn,Female,3.1,67,Remote,No,5
+EMP1939,Lindsay Nguyen,Operations,70334,2019-03-20,Low,No,Campus Placement,Male,14.7,42,Mumbai,No,3
+EMP1677,Jasmine Harper,Finance,99643,2024-02-17,Average,No,LinkedIn,Other,10.6,88,Hyderabad,No,1
+EMP2005,Kathryn Martin,Sales,96639,2020-11-05,Good,Yes,Walk-in,Other,3.1,16,Bangalore,No,3
+EMP2090,Joseph Vasquez,Marketing,36488,2024-07-24,Good,No,Recruitment Agency,Male,11.6,78,Bangalore,Yes,2
+EMP1437, Terry Johnson ,IT,103197,2019-10-31,Good,No,Campus Placement,Other,12.4,60,Remote,Yes,2
+EMP1771,Patricia Cole,Admin,34355,2019-12-17,Average,No,Walk-in,Female,8.6,27,Mumbai,No,5
+EMP1645,Seth Hicks,Legal,106170,2016-10-22,Average,Yes,Recruitment Agency,Female,13.4,59,Mumbai,No,2
+EMP1842,Jennifer Blake,Legal,109130,2022-12-21,Excellent,No,Referral,Other,0.5,84,Remote,Yes,5
+EMP1926,Nicole Wheeler,Admin,45776,2023-07-04,Average,No,Indeed,Female,5.4,35,Hyderabad,Yes,3
+EMP2210,Kimberly White,Legal,64766,2022-05-31,Low,Yes,Recruitment Agency,Other,12.3,27,Mumbai,Yes,3
+EMP1405,Christopher Owens,IT,116507,2020-02-14,Average,No,Walk-in,Other,14.0,23,Hyderabad,No,3
+EMP2323,James Donaldson,Legal,73004,2017-01-03,Good,No,Campus Placement,Male,1.9,24,Hyderabad,No,4
+EMP2214,Gabriel Mcbride,IT,97656,2019-06-26,Average,No,LinkedIn,Other,9.2,49,Delhi,No,4
+EMP2099,John Williams,HR,82172,2021-04-08,Average,Yes,LinkedIn,Female,2.6,96,Mumbai,No,1
+EMP1105,Amanda Smith,Sales,54385,2022-10-26,Average,No,Campus Placement,Male,9.9,83,Bangalore,No,2
+EMP1610,Shannon Myers,Sales,77409,2019-11-20,Good,Yes,LinkedIn,Male,8.9,49,Bangalore,Yes,3
+EMP2405,Daniel Ray,Operations,41060,2016-12-07,Average,No,Recruitment Agency,Male,13.9,73,Mumbai,No,4
+EMP1689,Carlos Morales,HR,47856,2021-01-22,Low,No,Company Website,Male,14.0,60,Remote,Yes,1
+EMP1969,Jason Little,Operations,88426,2021-01-21,Average,No,Indeed,Female,8.8,38,Delhi,Yes,1
+EMP2332,Kimberly Wood,Customer Support,52107,2020-04-06,Good,No,Walk-in,Other,8.3,58,Mumbai,Yes,4
+EMP1063,Marcus Davis,Marketing,75690,2019-08-11,Low,No,LinkedIn,Female,11.3,105,Remote,Yes,5
+EMP1282,Zachary Sutton,Admin,64610,2018-09-18,Good,No,LinkedIn,Other,14.5,37,Hyderabad,No,4
+EMP1779,Gail Powell,Operations,36365,2025-07-01,Excellent,No,Referral,Female,5.8,48,Bangalore,No,3
+EMP2387,Julia Vasquez,Operations,77744,2017-08-25,Average,No,Company Website,Other,11.5,33,Mumbai,No,2
+EMP1239,Alexis Day,Customer Support,35284,2023-10-06,Good,No,Referral,Male,7.5,101,Remote,No,2
+EMP1224,Allen Robinson,IT,73741,2016-10-22,Good,No,Referral,Other,4.9,120,Bangalore,Yes,2
+EMP1146,Linda Grimes,Legal,97576,2025-04-27,,No,Company Website,Female,0.7,108,Mumbai,Yes,1
+EMP2418,Damon Phillips,Marketing,50365,2025-04-20,Good,No,Referral,Female,7.5,73,Delhi,No,4
+EMP1374,Juan Harrison,Finance,73419,2016-06-18,Good,No,Walk-in,Male,1.0,119,Delhi,Yes,3
+EMP2246,Eric Moss,Finance,101069,2025-05-28,Good,No,Indeed,Female,1.5,36,Delhi,Yes,3
+EMP1119,Sheila Black,Operations,82216,2021-05-07,Good,No,Recruitment Agency,Other,12.3,78,Mumbai,Yes,5
+EMP2142,Dawn Bryant,Customer Support,64246,2016-08-03,Excellent,No,Walk-in,Other,11.2,22,Remote,Yes,3
+EMP1251,Karen Thomas,Legal,84507,2023-10-22,,No,LinkedIn,Female,11.4,10,Remote,No,5
+EMP2465,Jessica Brown,HR,69853,2017-04-11,Good,No,Walk-in,Female,7.5,98,Mumbai,No,4
+EMP2226,Madison Owens,Admin,56694,2022-05-19,Average,No,Campus Placement,Female,2.9,94,Hyderabad,No,5
+EMP2097,Jennifer Smith,Finance,77912,2017-07-30,Good,No,Walk-in,Male,4.1,9,Mumbai,Yes,4
+EMP1010,Teresa Fowler,Finance,114822,2018-06-27,Good,No,Referral,Other,11.1,101,Mumbai,No,4
+EMP1450,Becky James,Customer Support,31244,2017-03-14,Low,No,Campus Placement,Female,10.5,82,Hyderabad,Yes,1
+EMP2173,William James,HR,67264,2022-05-13,Excellent,No,Walk-in,Other,6.9,51,Delhi,Yes,1
+EMP1709,Christopher Smith,IT,100870,2019-03-29,Good,Yes,Recruitment Agency,Female,14.9,80,Hyderabad,Yes,1
+EMP1256,Devin Melton,Finance,115513,2019-03-06,Good,No,Referral,Other,1.7,111,Remote,Yes,2
+EMP1594,Michael Myers,Operations,"$77,236",2016-06-10,Average,No,Indeed,Other,14.2,49,Bangalore,No,1
+EMP1390,Joseph Owens,Finance,99079,2025-12-11,Good,No,Referral,Male,5.2,83,Remote,Yes,4
+EMP2043,Ashlee Riley,Finance,47979,2016-10-11,Average,No,LinkedIn,Male,14.7,45,Bangalore,Yes,2
+EMP2218,Ann Sullivan,Finance,83277,2026-03-12,Good,No,Company Website,Male,0.7,27,Bangalore,No,1
+EMP1558,Dr. Nicole Wilson,HR,45501,2020-01-13,Good,No,Walk-in,Other,14.9,97,Remote,Yes,3
+EMP2350,Robert Mora,Customer Support,69524,2019-03-12,Good,No,Campus Placement,Female,7.6,5,Hyderabad,No,4
+EMP1859,Eugene Gilmore,Admin,37463,2019-11-06,Good,Yes,Campus Placement,Female,14.7,117,Mumbai,No,1
+EMP1461,Joyce Rasmussen,IT,82591,2017-05-07,Low,Yes,LinkedIn,Other,4.9,59,Remote,Yes,4
+EMP1724,Krystal Powell,Operations,32364,2022-04-19,Good,No,LinkedIn,Male,13.7,41,Bangalore,Yes,2
+EMP2401,Tyler Thompson,Operations,62880,2024-03-06,Good,No,Company Website,Female,14.6,94,Hyderabad,Yes,5
+EMP1145,Miss Miranda Hall,HR,35418,2021-12-08,Good,No,Walk-in,Other,14.2,90,Hyderabad,No,4
+EMP1502,Jennifer Smith,Admin,"$31,077",2025-03-16,Excellent,No,Indeed,Male,10.4,55,Mumbai,No,1
+EMP2113,Michele Rivera,Marketing,44859,2023-11-21,Good,No,Walk-in,Female,13.4,34,Delhi,No,1
+EMP1740,Randy Palmer,Operations,"$73,911",2024-01-16,Good,No,Referral,Female,13.5,52,Mumbai,Yes,2
+EMP2404,Elizabeth Charles,Operations,56511,2025-02-10,Good,No,Referral,Other,3.0,79,Mumbai,No,3
+EMP1732,Eric Smith,Admin,55403,2017-11-07,Low,Yes,Indeed,Other,13.3,117,Bangalore,No,5
+EMP1540,John Moore,IT,134153,2019-07-27,Excellent,Yes,Indeed,Other,4.8,105,Delhi,No,3
+EMP1178,Candace Peterson,IT,58966,2019-02-03,Average,No,Company Website,Male,6.0,57,Hyderabad,No,2
+EMP2467,Victoria Cobb,Admin,54298,2022-06-09,Average,No,Campus Placement,Male,2.4,10,Remote,No,2
+EMP1698,Joy Hughes,Legal,95225,2019-01-08,Good,No,Recruitment Agency,Other,15.0,6,Delhi,No,5
+EMP2390,Katherine Hanson,HR,68139,2022-11-22,Good,No,LinkedIn,Male,7.1,10,Hyderabad,Yes,1
+EMP2316,Linda Evans,Operations,88507,2021-10-17,Good,No,Referral,Male,11.4,87,Remote,Yes,1
+EMP1923,Brian Munoz,HR,56003,2024-06-13,Good,No,Company Website,Male,11.4,66,Hyderabad,No,2
+EMP1919,Michael Gordon,Sales,51233,2020-11-14,Good,No,Walk-in,Female,7.9,66,Delhi,Yes,5
+EMP1713,Peter Wright,,43183,2022-06-07,Average,Yes,Walk-in,Other,4.7,101,Mumbai,Yes,5
+EMP1008,Seth Keith,Operations,30212,2019-05-25,Average,No,Recruitment Agency,Other,11.4,43,Hyderabad,Yes,2
+EMP1882,Laurie Collins,IT,75920,2023-04-29,Excellent,No,Referral,Male,6.2,67,Hyderabad,No,4
+EMP1668, Michelle Cantu ,IT,106629,2017-08-31,Excellent,No,Company Website,Other,10.8,54,Remote,No,1
+EMP2176,James Gibson,Customer Support,62854,2025-12-27,Low,No,Recruitment Agency,Other,1.2,12,Delhi,No,4
+EMP1358,Michael Wright,Operations,76655,2025-01-27,Good,No,Walk-in,Male,8.7,110,Remote,Yes,3
+EMP1784,Bradley Smith,HR,83906,2023-06-13,Low,No,LinkedIn,Female,7.7,75,Hyderabad,Yes,1
+EMP1736,Gabriel Flores,Marketing,40077,2023-09-15,Average,Yes,Walk-in,Male,11.6,21,Hyderabad,No,3
+EMP1330,Calvin Gomez,IT,91771,2017-01-04,Good,Yes,Referral,Male,5.1,102,Hyderabad,No,5
+EMP2211,Debra Ramirez,Admin,42857,2025-05-16,Good,Yes,Referral,Female,3.2,72,Delhi,No,2
+EMP2164,Monica Stephens,Customer Support,38250,2020-09-22,Good,No,Recruitment Agency,Other,11.6,104,Delhi,Yes,3
+EMP2132,Albert Werner,Legal,133246,2021-06-18,Average,No,Referral,Other,0.6,81,Bangalore,No,1
+EMP1259,Christopher Parker,Marketing,59996,2018-01-10,Average,No,Company Website,Female,11.9,106,Hyderabad,No,2
+EMP2191,Dennis Melendez,,42260,2017-09-11,Average,Yes,Recruitment Agency,Male,5.9,49,Hyderabad,Yes,4
+EMP1373,Kathryn Williams,IT,51386,2019-12-22,Good,No,Indeed,Male,5.4,97,Bangalore,No,2
+EMP2118,Keith Stewart,Customer Support,59551,2025-09-07,Good,No,Walk-in,Male,1.1,16,Bangalore,Yes,2
+EMP2058,Dr. Keith Edwards,IT,98323,2021-11-11,Excellent,No,Walk-in,Female,0.5,92,Remote,Yes,1
+EMP1143,Eric Brown,Sales,64180,2022-01-30,Average,No,Campus Placement,Other,1.2,111,Mumbai,No,5
+EMP1526,Kevin Johnson,Marketing,38765,2018-06-09,Average,No,Campus Placement,Male,3.5,19,Mumbai,No,4
+EMP2415,Christopher Villanueva,IT,87621,2019-01-25,Average,No,Referral,Male,4.8,39,Bangalore,No,3
+EMP1233,Alice Coleman,Sales,76913,2017-08-04,Good,No,Company Website,Female,7.7,47,Mumbai,Yes,1
+EMP2271,Katherine Giles,Legal,163691,2022-08-31,Average,No,Company Website,Other,4.1,24,Delhi,Yes,3
+EMP2443,Deborah Wilson,Marketing,43840,2024-02-19,Good,No,Referral,Female,5.9,77,Hyderabad,Yes,1
+EMP1441,Jeanette Becker,Finance,116531,2026-01-01,Good,No,Indeed,Male,8.2,87,Hyderabad,Yes,1
+EMP1532,Lisa Tate,IT,113538,2017-06-06,Excellent,Yes,Recruitment Agency,Female,10.8,112,Mumbai,Yes,1
+EMP2386,Emily Bryant,Customer Support,43260,2018-11-03,Excellent,No,,Other,13.8,33,Hyderabad,Yes,4
+EMP1227,Sherry Whitehead,IT,50617,2023-03-28,Good,No,Referral,Other,5.3,60,Remote,No,4
+EMP2048,Laura Hodges,Legal,135041,2017-11-29,Good,No,Campus Placement,Other,13.5,92,Hyderabad,No,2
+EMP1229,Alexis Pollard,Finance,110973,2024-05-22,Good,No,Walk-in,Female,5.0,60,Mumbai,No,4
+EMP2299,Shannon White,Operations,89370,2022-10-09,Low,Yes,Walk-in,Female,9.1,89,Hyderabad,No,3
+EMP2317,Katie Jones,Marketing,48648,2017-04-11,Low,No,Walk-in,Female,11.5,61,Bangalore,Yes,2
+EMP1213,Eugene Mason,Customer Support,29391,2022-11-06,Good,No,Recruitment Agency,Female,6.6,71,Remote,Yes,5
+EMP1886,Mr. Justin Vargas,Operations,45533,2017-01-28,Good,Yes,Walk-in,Male,13.6,54,Mumbai,No,1
+EMP1080,Jonathan Wade,Marketing,38590,2018-09-22,Good,No,Indeed,Female,7.6,20,Delhi,No,4
+EMP1149,Jacob Nelson,Admin,30156,2021-07-18,Excellent,No,Referral,Other,3.6,23,Remote,Yes,3
+EMP1815,Julie Jackson,IT,113878,2023-05-24,Good,Yes,Indeed,Female,15.0,87,Delhi,Yes,1
+EMP1924,Tammie Hunter,Legal,133621,2018-10-02,Low,No,Referral,Other,4.0,10,Bangalore,No,4
+EMP1933,Michael Davis,Customer Support,62436,2019-11-29,Good,Yes,Recruitment Agency,Female,12.2,33,Mumbai,No,5
+EMP1672,Nicholas Levy,Customer Support,58948,2025-04-27,Low,Yes,Recruitment Agency,Other,11.5,18,Bangalore,Yes,3
+EMP2171,Joyce Evans,Marketing,35042,2018-12-25,Average,No,Recruitment Agency,Other,5.1,50,Delhi,Yes,2
+EMP1556,Andrew Berry,Sales,40665,2022-07-15,Average,No,Company Website,Male,10.3,116,Hyderabad,Yes,2
+EMP2367,Susan Chapman,Admin,62254,2023-11-12,Average,No,Indeed,Male,1.6,94,Delhi,Yes,5
+EMP1134,Danielle Benson,Customer Support,69743,2024-01-01,Good,No,Referral,Other,11.7,55,Hyderabad,Yes,2
+EMP2202,Angela Glass,Sales,91890,2016-10-30,Good,No,Recruitment Agency,Male,5.7,60,Mumbai,No,2
+EMP1824,Timothy Burns,Marketing,78711,2017-01-03,Low,No,Campus Placement,Male,12.7,79,Remote,Yes,5
+EMP1409,Jessica Huang,Customer Support,34413,2022-11-21,Good,No,Indeed,Male,2.9,80,Remote,Yes,1
+EMP1369,Felicia Brown,Admin,30168,2022-05-10,Excellent,No,Walk-in,Male,11.2,112,Remote,No,4
+EMP1508,Joseph Ballard Jr.,Customer Support,27888,2024-05-24,Average,No,Company Website,Female,4.2,44,Hyderabad,Yes,2
+EMP2198,Leslie Bridges,Legal,156980,2016-12-20,Good,No,Company Website,Male,10.3,97,Bangalore,Yes,5
+EMP1505,Diane Little,Finance,49370,2023-03-09,Excellent,No,Indeed,Other,8.9,85,Remote,Yes,1
+EMP2352,Kevin Smith,Finance,65924,2022-06-07,Average,No,Recruitment Agency,Other,7.3,43,Hyderabad,No,3
+EMP1348,Mr. Timothy Gordon III,Customer Support,37280,2023-04-18,Good,No,Recruitment Agency,Female,5.4,95,Delhi,No,4
+EMP1387,John Mcgee,Marketing,50442,2020-08-03,Good,No,Walk-in,Other,14.3,33,Remote,Yes,3
+EMP1001,Erica Jensen,HR,83598,2025-06-17,Good,Yes,LinkedIn,Male,9.8,34,Hyderabad,Yes,5
+EMP1361,Christopher Williams,Legal,60110,2020-06-02,Good,No,Indeed,Male,0.6,115,Bangalore,Yes,2
+EMP1895,Nicholas Estrada,Customer Support,52193,2024-07-08,,No,Referral,Male,6.1,79,Remote,Yes,3
+EMP1829,Debra Gonzalez,Legal,101015,2018-10-28,Good,No,Recruitment Agency,Female,5.6,30,Bangalore,No,3
+EMP2435,Nicole Martinez,Legal,146477,2025-08-28,,No,Walk-in,Male,12.6,87,Remote,No,1
+EMP1476,Erin Lindsey,Legal,68056,2025-12-05,Average,Yes,Company Website,Male,11.7,120,Hyderabad,Yes,5
+EMP2300,Robert Smith,Marketing,85887,2021-03-27,Average,Yes,Indeed,Female,3.0,47,Hyderabad,No,5
+EMP1058,William Conley,Marketing,90821,2023-12-08,Excellent,No,Recruitment Agency,Female,11.8,116,Hyderabad,Yes,5
+EMP1638,Jerry Gates,Operations,42702,2025-10-27,Good,No,Recruitment Agency,Female,9.7,89,Delhi,No,1
+EMP2326,Misty Medina MD,Finance,49536,2016-10-29,Good,No,LinkedIn,Other,9.4,70,Remote,Yes,4
+EMP2421,Rachel Davis,Legal,135610,2017-01-02,Good,Yes,Walk-in,Female,5.9,47,Delhi,No,5
+EMP1974,Cindy Sullivan,Legal,106695,2023-09-30,Good,No,Campus Placement,Male,7.8,74,Bangalore,Yes,5
+EMP1173,Carmen Davis,Marketing,56449,2017-04-09,Excellent,No,Company Website,Female,6.3,113,Delhi,No,2
+EMP1451,David Gomez,Customer Support,61671,2024-12-06,Average,Yes,,Female,4.2,117,Remote,Yes,1
+EMP1126,Larry Glenn,IT,114930,2019-12-12,Average,No,Indeed,Female,6.6,63,Hyderabad,No,2
+EMP2001,Catherine Klein,IT,50999,2017-05-09,Good,No,LinkedIn,Male,10.5,32,Delhi,Yes,4
+EMP1531,Taylor Luna,Marketing,36750,2019-07-13,Average,No,Referral,Female,7.0,9,Delhi,No,1
+EMP1858,Bradley Anderson,HR,71938,2020-04-12,Good,No,Company Website,Male,11.6,92,Remote,No,3
+EMP1714, Lauren Davis ,Legal,86626,2021-10-05,Average,No,Campus Placement,Other,13.6,61,Hyderabad,Yes,4
+EMP1091,Nancy Jackson,IT,70218,2016-11-30,Average,No,,Other,13.2,35,Remote,No,4
+EMP2471,Amy Grant,IT,87464,2016-10-03,Good,Yes,LinkedIn,Other,14.7,76,Delhi,No,3
+EMP1182,Brittany Yu DVM,HR,38962,2018-04-03,Good,Yes,Walk-in,Other,4.3,83,Mumbai,No,1
+EMP1876, David Hays ,HR,64000,2017-02-23,Excellent,No,Referral,Other,11.1,20,Delhi,Yes,2
+EMP2027,Becky Hamilton,Sales,77359,2024-01-16,Excellent,Yes,Referral,Other,14.1,63,Delhi,No,2
+EMP1787,Bryan Bailey,Finance,70873,2024-11-01,Good,No,Recruitment Agency,Male,2.2,97,Remote,Yes,5
+EMP1415,Micheal Dunn,IT,70257,2024-05-23,Good,No,Recruitment Agency,Other,6.5,96,Hyderabad,Yes,4
+EMP1252,Jeffrey Harris,IT,50739,2019-10-21,Excellent,No,Recruitment Agency,Other,4.3,83,Bangalore,No,5
+EMP1070,Carrie Miller,Sales,30371,2026-02-16,Average,Yes,Company Website,Male,3.6,21,Delhi,No,2
+EMP1804,Jessica Nelson,Sales,87481,2026-03-15,Good,Yes,Referral,Other,13.1,79,Hyderabad,Yes,2
+EMP1132,Lee Jones,Sales,96895,2023-06-21,Good,No,LinkedIn,Other,6.9,64,Bangalore,Yes,4
+EMP1301,Angela Higgins,Admin,40185,2017-08-16,Average,Yes,Campus Placement,Other,10.7,6,Mumbai,Yes,2
+EMP2037,Gregory Moore,Customer Support,25978,2019-12-24,Good,Yes,Recruitment Agency,Other,6.0,117,Mumbai,Yes,5
+EMP1327,Keith Campbell,Operations,83208,2025-09-26,Average,No,LinkedIn,Other,10.4,40,Mumbai,Yes,3
+EMP2485,Michael Gonzales,Admin,30213,2016-11-20,Average,No,Campus Placement,Male,7.0,107,Remote,Yes,2
+EMP2182,Douglas Tyler,Legal,137780,2020-06-19,Good,No,Indeed,Male,5.3,55,Delhi,Yes,2
+EMP1500, Michelle Rose ,Admin,39503,2024-02-08,Good,No,Referral,Female,8.8,77,Mumbai,No,2
+EMP1342,Mary Anderson,Finance,101010,2025-08-20,Excellent,No,Campus Placement,Other,13.5,31,Mumbai,Yes,1
+EMP1833,Sarah Salas,Sales,61939,2017-06-03,Average,No,Walk-in,Male,6.9,57,Mumbai,No,5
+EMP1365,Amber Scott,Operations,54155,2025-04-06,Low,No,Walk-in,Female,13.9,64,Hyderabad,Yes,5
+EMP1496,Katherine Nunez,Admin,49525,2026-02-14,Excellent,Yes,LinkedIn,Other,9.7,65,Delhi,Yes,2
+EMP2447,Taylor Bridges,Finance,83992,2022-05-13,Average,No,Referral,Male,0.6,116,Bangalore,Yes,2
+EMP1339,Robert Williams,HR,74844,2022-01-25,Average,No,LinkedIn,Male,8.4,117,Hyderabad,No,5
+EMP1422,Susan Martin,Legal,119892,2019-12-13,Good,No,Recruitment Agency,Female,10.7,33,Hyderabad,No,3
+EMP1165,Roy Schneider,Customer Support,65459,2019-03-30,Good,No,Walk-in,Other,6.1,15,Mumbai,No,1
+EMP1029,Daniel Payne,HR,51046,2018-08-15,Good,No,Referral,Male,2.6,88,Delhi,Yes,4
+EMP1517,Daniel Stevens,Customer Support,54627,2021-06-15,Average,No,Campus Placement,Other,7.4,25,Bangalore,No,5
+EMP1194,Cory Coleman,Customer Support,55280,2024-05-06,Good,Yes,LinkedIn,Male,1.0,21,Mumbai,No,3
+EMP2146,Bruce Davis,HR,36953,2021-10-12,Average,Yes,LinkedIn,Female,6.0,29,Bangalore,No,1
+EMP2381,Tina Watts,Admin,39813,2021-05-04,Good,Yes,Company Website,Male,12.8,66,Delhi,Yes,1
+EMP1946,Rachel Hunter,Sales,87086,2021-06-22,Good,No,Referral,Other,5.1,106,Bangalore,No,2
+EMP2380,Christina Lucas,Legal,171481,2019-04-16,Low,No,LinkedIn,Male,11.2,111,Hyderabad,No,2
+EMP1170,Darren Ball,Operations,83130,2022-03-24,Good,No,Referral,Other,7.0,22,Mumbai,Yes,1
+EMP1168,Oscar Wilkinson,Admin,47142,2019-12-12,Average,No,Referral,Female,6.5,77,Remote,Yes,5
+EMP1653,Tonya Bauer,Admin,42800,2020-03-29,Average,No,LinkedIn,Female,8.2,76,Mumbai,Yes,1
+EMP1174,Mrs. Robin Baker,Sales,67171,2016-07-12,Excellent,No,Company Website,Male,14.5,10,Delhi,No,1
+EMP1519,Kevin Costa,HR,46768,2020-10-18,Good,No,Company Website,Male,4.5,105,Bangalore,Yes,1
+EMP2231,Michael Miller,Customer Support,30182,2025-01-28,Good,No,Referral,Other,1.0,94,Remote,Yes,3
+EMP2197,Lauren Carter,Customer Support,51931,2018-10-04,Good,No,Walk-in,Other,6.1,46,Bangalore,Yes,1
+EMP1913,Philip Brown,Operations,61945,2018-06-09,Good,Yes,Company Website,Other,10.5,85,Delhi,No,4
+EMP1492,Rita Phillips MD,Legal,68579,2021-04-09,Good,No,Referral,Male,7.9,39,Hyderabad,Yes,2
+EMP1954,Hannah Hunt,Legal,123359,2022-04-11,Average,No,Indeed,Female,2.8,97,Remote,Yes,5
+EMP1074,Connor Vargas,Sales,82262,2017-09-20,Average,No,Referral,Other,7.0,65,Delhi,Yes,1
+EMP2272,Lisa Daugherty,Admin,54611,2022-07-15,Good,No,Company Website,Male,13.5,59,Bangalore,Yes,1
+EMP1588,Luke Kennedy,Marketing,51236,2023-04-18,Average,No,Recruitment Agency,Female,7.5,94,Mumbai,No,2
+EMP1751,Lorraine Lewis,Operations,52064,2023-06-15,Excellent,No,Campus Placement,Other,10.7,28,Delhi,No,5
+EMP1658,Katherine Moore,Marketing,42155,2023-07-18,Average,Yes,LinkedIn,Other,3.1,39,Mumbai,Yes,5
+EMP1843,Debbie Carter,Operations,41595,2018-09-16,,No,LinkedIn,Other,3.7,9,Hyderabad,Yes,3
+EMP1235,Carrie Hill,Marketing,41225,2025-01-29,Average,No,Indeed,Female,13.2,119,Remote,No,1
+EMP1733,Lisa Smith,IT,118583,2022-08-06,Average,No,Indeed,Other,13.4,97,Mumbai,Yes,5
+EMP1215,Shannon Richardson,Admin,54327,2018-09-25,Average,No,Company Website,Male,6.1,11,Remote,No,3
+EMP1163,Justin Morris,Legal,111849,2018-08-17,Low,No,Referral,Female,2.8,80,Remote,No,1
+EMP1133,Amy Adams,HR,83877,2019-09-18,Excellent,No,LinkedIn,Female,4.2,9,Bangalore,No,2
+EMP2119,Rita Ball,Finance,77543,2022-03-22,Average,No,Campus Placement,Other,15.0,57,Delhi,No,2
+EMP1223,Anna Acevedo,Marketing,83282,2020-10-10,Good,No,Walk-in,Other,10.0,105,Remote,No,5
+EMP2245,Jasmine Smith,HR,43932,2021-06-29,Excellent,No,Referral,Male,12.0,37,Remote,No,4
+EMP1935,Joann Norris,Admin,41443,2020-11-27,Good,No,Walk-in,Female,10.8,46,Delhi,No,5
+EMP1186,Jacob Miller,IT,83438,2023-11-11,Good,Yes,Recruitment Agency,Male,7.7,36,Delhi,No,3
+EMP1042,Erik Santos,Customer Support,61272,2021-04-15,,No,Indeed,Female,4.8,94,Remote,No,3
+EMP1693,Marilyn Hill,Legal,70282,2026-03-13,Average,Yes,Walk-in,Male,10.6,44,Hyderabad,Yes,1
+EMP1109,Tristan Martin,HR,43137,2026-04-26,Excellent,No,Indeed,Male,6.8,37,Mumbai,No,2
+EMP1039,Mrs. Alexandra Carlson,Customer Support,60269,2017-03-06,Average,No,Indeed,Female,10.8,114,Mumbai,Yes,3
+EMP1569,Christina Wood,Legal,124036,2018-11-22,Low,No,Walk-in,Other,5.2,109,Delhi,Yes,1
+EMP2273,David Ford,,121222,2023-05-13,Good,No,LinkedIn,Female,9.7,69,Delhi,No,5
+EMP2286,Kimberly Smith,Customer Support,49761,2023-08-16,Good,Yes,Indeed,Other,10.1,81,Remote,No,2
+EMP2462,Joan Dixon,Legal,138575,2020-10-02,Good,Yes,Recruitment Agency,Other,7.6,110,Bangalore,Yes,1
+EMP1484,Lisa Baker,Customer Support,59260,2022-05-29,Average,No,Indeed,Female,9.2,67,Delhi,Yes,2
+EMP1469,Heather Scott,Sales,60422,2020-08-21,Excellent,No,Campus Placement,Male,4.7,118,Bangalore,No,4
+EMP1891,Kimberly Armstrong,Finance,87799,2019-09-23,Low,No,Indeed,Female,14.4,27,Bangalore,Yes,3
+EMP1948,Jon Christian,Admin,64150,2020-06-30,Low,No,Recruitment Agency,Female,1.3,13,Bangalore,No,2
+EMP1025,Ashley Davis,Marketing,57654,2024-07-07,Excellent,Yes,Walk-in,Male,14.5,37,Delhi,No,1
+EMP2028,Jennifer Webb,IT,94634,2017-06-17,Average,No,Campus Placement,Other,1.9,113,Remote,No,5
+EMP2209,Sharon Cortez,Admin,49228,2017-08-30,Average,No,LinkedIn,Female,3.7,12,Delhi,No,2
+EMP1069,Jose Marshall,Sales,57801,2021-04-04,Good,No,Referral,Other,6.3,31,Delhi,Yes,5
+EMP1885,Jose Wood,Finance,103599,2017-06-21,Excellent,No,Campus Placement,Female,14.6,76,Bangalore,No,2
+EMP2284,Lori Morgan,Admin,59447,2025-05-06,Good,Yes,LinkedIn,Other,3.3,65,Mumbai,No,1
+EMP1367,Gregory Wright,Customer Support,64166,2025-05-04,Good,No,Company Website,Female,11.1,79,Mumbai,Yes,3
+EMP1506,Carolyn Clayton,Legal,173322,2021-05-21,Good,No,LinkedIn,Female,10.3,54,Remote,No,5
+EMP1851,Elizabeth Boone,Marketing,48426,2021-02-24,Good,No,Campus Placement,Female,4.1,40,Mumbai,No,3
+EMP2335,Micheal Lynch,Sales,96828,2018-11-21,Average,No,Walk-in,Female,11.9,45,Bangalore,No,2
+EMP1384,Sandra Chambers,Legal,75826,2017-05-26,Average,No,Referral,Other,14.6,52,Hyderabad,Yes,4
+EMP1735,Rachel Carroll,IT,133406,2017-11-12,Average,No,Recruitment Agency,Female,9.6,79,Bangalore,No,5
+EMP1718,Matthew Davila,Legal,142709,2022-08-08,Good,No,Campus Placement,Other,1.5,89,Mumbai,No,2
+EMP2355,Chad Herring,Sales,99624,2021-01-28,Good,No,Referral,Female,7.6,91,Hyderabad,No,5
+EMP1455,Deanna Chung,Marketing,69472,2025-09-19,Excellent,No,Campus Placement,Other,11.4,17,Bangalore,Yes,3
+EMP1265,Katie Duffy,Finance,54882,2021-07-06,Good,No,Walk-in,Female,11.1,74,Hyderabad,No,2
+EMP1076,Jeffrey Jones,Operations,61600,2017-06-08,Good,No,Recruitment Agency,Female,9.2,78,Mumbai,No,5
+EMP1445,Richard Hendrix,Sales,105472,2018-10-05,Good,No,Company Website,Male,0.5,113,Hyderabad,No,3
+EMP1396,Kayla Hardy,Operations,71111,2019-12-19,Good,No,Indeed,Female,12.0,101,Bangalore,Yes,1
+EMP1177,Tony Logan Jr.,HR,35528,2018-07-04,Average,No,LinkedIn,Male,10.4,45,Bangalore,No,2
+EMP2330,Paula Carey,IT,91393,2019-03-01,Good,No,Indeed,Other,0.8,76,Delhi,Yes,3
+EMP2068,Kaitlin Munoz,Customer Support,54476,2017-05-19,Average,No,Referral,Female,12.2,95,Bangalore,No,3
+EMP2051,James Walker,IT,73651,2022-06-29,Excellent,No,Company Website,Female,6.0,6,Bangalore,No,1
+EMP1596,Heather Montoya,Legal,139589,2024-03-12,Average,No,Referral,Other,10.4,32,Hyderabad,Yes,5
+EMP1062,Manuel Fitzpatrick,Sales,61091,2019-06-29,Average,No,Company Website,Female,12.8,40,Delhi,Yes,5
+EMP1873,Justin Skinner,Finance,54753,2017-10-16,Low,Yes,Company Website,Male,12.3,99,Bangalore,Yes,2
+EMP2135,Alejandra Montgomery,IT,141057,2016-08-28,Good,No,LinkedIn,Male,3.0,91,Remote,No,3
+EMP2426,Jeffrey Fox,Finance,104691,2022-09-27,Good,Yes,Recruitment Agency,Female,2.5,92,Remote,Yes,4
+EMP1279,Jeffrey Shelton,Finance,74067,2024-01-08,Good,No,Walk-in,Male,6.8,104,Mumbai,No,4
+EMP1037,Henry Page,Finance,"$85,768",2016-11-30,Excellent,No,Walk-in,Other,9.3,111,Mumbai,Yes,3
+EMP1663,Mary Christian,Admin,37692,2018-09-02,Excellent,No,Referral,Female,13.4,68,Delhi,Yes,5
+EMP2371,Christopher Hubbard,Sales,44570,2020-02-22,Good,No,Referral,Male,5.1,80,Bangalore,No,5
+EMP2102,Mario Vega,Customer Support,29199,2023-04-24,Good,No,Campus Placement,Male,13.9,9,Delhi,No,4
+EMP1978,Benjamin Hamilton,Finance,113224,2021-04-23,,No,Indeed,Male,1.7,84,Delhi,No,2
+EMP1739,Erik Gregory,Legal,153237,2024-02-28,Average,No,Campus Placement,Female,5.0,93,Bangalore,Yes,5
+EMP1192,Shannon Holmes,Finance,62840,2025-07-04,Average,Yes,Indeed,Male,4.4,62,Bangalore,No,3
+EMP1920,Julie Goodman,Legal,108740,2019-01-29,Low,No,LinkedIn,Other,6.5,90,Bangalore,Yes,3
+EMP1457,Diane Thompson,Admin,46543,2020-02-21,Good,No,Walk-in,Other,14.6,53,Delhi,No,3
+EMP1676,Ashley Brown,Sales,101654,2019-05-10,Good,No,Campus Placement,Female,3.2,90,Bangalore,No,4
+EMP1761,Robin Davis,Finance,100583,2021-10-08,Average,No,Walk-in,Female,14.6,30,Hyderabad,No,4
+EMP2372,Leah Butler,Operations,74003,2025-08-19,Average,No,Referral,Female,1.9,105,Bangalore,No,3
+EMP1729,Sarah Smith MD,Sales,48524,2017-03-22,Good,No,LinkedIn,Female,8.6,37,Remote,No,3
+EMP1413,Eric Jones,Operations,47869,2025-07-25,Excellent,No,Indeed,Female,1.3,72,Delhi,Yes,2
+EMP1826,Amanda Hall,Sales,35225,2019-12-06,Excellent,Yes,Campus Placement,Other,14.5,100,Remote,Yes,2
+EMP1617,Kathy Bryant,HR,50750,2023-11-05,Low,Yes,Indeed,Male,8.5,50,Bangalore,No,5
+EMP1115,Joseph Estrada,Admin,56241,2024-04-26,Excellent,No,Recruitment Agency,Female,1.2,51,Delhi,No,1
+EMP1418,Heather Russell,Legal,99537,2020-05-25,Good,No,Recruitment Agency,Male,2.1,82,Mumbai,Yes,2
+EMP2448,Paul Pennington,HR,48377,2022-03-28,Average,No,Walk-in,Female,4.9,87,Bangalore,No,3
+EMP1970,Paul Galvan,Admin,63078,2023-12-22,Excellent,No,LinkedIn,Other,3.7,116,Bangalore,Yes,4
+EMP1605,Barbara Miller,Customer Support,50256,2019-04-04,Good,No,Company Website,Female,7.9,92,Delhi,No,2
+EMP2454,Tara Gillespie,Admin,"$47,262",2016-06-20,Excellent,No,Campus Placement,Female,3.4,75,Hyderabad,Yes,3
+EMP1090,Karen Ramirez,IT,113736,2022-05-21,Good,Yes,Recruitment Agency,Other,5.8,111,Hyderabad,Yes,3
+EMP1849,Heather Walker,IT,139277,2021-06-30,Excellent,No,LinkedIn,Other,8.1,31,Remote,Yes,5
+EMP2161,Theresa Arellano,Admin,51771,2018-03-02,Excellent,No,Campus Placement,Male,9.4,110,Hyderabad,Yes,2
+EMP2453,Stanley Greene,IT,95824,2016-08-18,Average,No,Walk-in,Other,7.7,111,Hyderabad,Yes,5
+EMP1754,Chelsea Jones,IT,101903,2019-12-16,,No,LinkedIn,Male,5.0,35,Mumbai,No,1
+EMP1499,Tracy Duarte,Marketing,58789,2023-05-20,Good,No,LinkedIn,Male,12.3,110,Remote,Yes,3
+EMP1012,Andrea Cooke,Operations,61812,2018-02-25,Good,No,Walk-in,Female,13.6,36,Remote,No,2
+EMP1397,Karen Ellis,Operations,33379,2018-11-28,Good,Yes,Indeed,Male,9.5,87,Hyderabad,Yes,5
+EMP1285,Mary Smith,Marketing,50391,2023-06-16,Average,No,Recruitment Agency,Other,13.5,50,Mumbai,Yes,1
+EMP2067,Paula Middleton,IT,50881,2023-04-14,Good,No,Campus Placement,Male,1.4,118,Mumbai,No,5
+EMP1691,Stephanie Whitehead,Finance,61608,2021-01-10,Good,No,Indeed,Male,12.3,82,Remote,No,1
+EMP2248,April Decker,Admin,36677,2019-11-20,Low,No,Campus Placement,Other,8.3,57,Bangalore,No,1
+EMP2423,Thomas Sanders,Admin,63913,2021-04-16,Average,No,Campus Placement,Female,6.2,78,Bangalore,Yes,5
+EMP1690,Sean Fields,Operations,45608,2023-08-22,Low,No,Recruitment Agency,Other,6.9,77,Delhi,Yes,2
+EMP1852,Bethany Schmidt,Customer Support,32496,2023-12-29,Excellent,No,Referral,Other,9.2,46,Mumbai,No,4
+EMP1160,Heather King,Finance,74098,2025-10-08,Average,No,Company Website,Other,2.0,93,Hyderabad,Yes,3
+EMP1896,Francisco Farmer,Operations,65142,2019-04-14,Good,No,Referral,Male,10.7,101,Hyderabad,No,3
+EMP2206,Brenda Scott,Sales,104261,2023-12-02,Average,No,LinkedIn,Male,13.3,73,Delhi,No,5
+EMP1258,Carmen Farmer,Customer Support,65524,2021-08-08,Good,Yes,Recruitment Agency,Male,5.1,50,Hyderabad,Yes,3
+EMP1336,Kimberly Rogers,HR,46722,2016-07-27,Good,No,Recruitment Agency,Male,5.2,96,Delhi,Yes,1
+EMP2427,Sean Thompson,IT,102719,2019-08-18,Excellent,No,Referral,Other,6.2,112,Hyderabad,Yes,5
+EMP2040,Kimberly Moss,Operations,33669,2023-08-20,Average,No,Recruitment Agency,Other,10.2,46,Delhi,No,4
+EMP1516,Alicia Brown,Admin,61368,2021-08-18,Good,No,Indeed,Other,11.0,52,Hyderabad,No,4
+EMP2016,Anthony Rodriguez,HR,60571,2018-03-04,Excellent,No,Recruitment Agency,Male,7.2,97,Bangalore,No,5
+EMP1769,Brandon Wilson,Admin,53563,2023-12-10,Average,No,Walk-in,Male,5.5,85,Remote,No,1
+EMP2336,Andrea Webb,HR,46021,2016-09-10,,No,LinkedIn,Male,2.6,102,Mumbai,Yes,1
+EMP1762,Jose Evans,Marketing,59058,2021-11-23,Average,No,Recruitment Agency,Male,1.2,74,Bangalore,Yes,3
+EMP2117,Jason Bowen,,101122,2019-09-28,Excellent,No,Indeed,Other,8.9,56,Hyderabad,Yes,5
+EMP1522,Brenda Bryant,Legal,170860,2025-08-27,Average,No,Company Website,Female,3.9,31,Remote,No,5
+EMP1023,Billy Villegas,Operations,75958,2019-09-28,Low,No,Referral,Female,0.9,49,Bangalore,Yes,2
+EMP1357,Joanne Lewis,Marketing,62095,2018-03-02,Average,No,LinkedIn,Female,9.9,31,Hyderabad,No,4
+EMP2291,Alexis Jackson,Marketing,41645,2021-05-17,Good,No,Campus Placement,Male,3.1,12,Bangalore,Yes,5
+EMP1341,Miss Angela Rodgers,IT,130096,2017-11-14,Good,No,LinkedIn,Male,6.5,103,Bangalore,No,3
+EMP1432,Melissa Barnes,Customer Support,38494,2022-12-19,Good,No,Indeed,Male,6.0,83,Bangalore,No,4
+EMP1474,Shannon Juarez,Operations,57246,2022-10-01,Good,No,Walk-in,Male,2.7,15,Bangalore,No,4
+EMP1218,Richard Medina MD,Sales,89827,2022-10-04,Good,No,Company Website,Male,3.3,92,Delhi,Yes,3
+EMP1912,Jessica Lambert,Admin,51035,2017-06-12,Average,No,Recruitment Agency,Female,6.7,101,Hyderabad,Yes,4
+EMP2222,Summer Jones,Marketing,51477,2021-05-28,Good,No,Campus Placement,Other,5.1,39,Delhi,Yes,5
+EMP2012,Renee Moore,HR,71211,2020-05-01,Good,No,Campus Placement,Other,5.9,50,Delhi,Yes,2
+EMP2479,Kevin Richards,HR,77099,2018-10-21,Good,No,Recruitment Agency,Male,4.3,93,Hyderabad,No,2
+EMP1094,Mckenzie Young,Operations,54507,2018-02-12,Average,Yes,LinkedIn,Other,12.3,88,Bangalore,Yes,2
+EMP2009,David Chavez,Finance,64391,2026-03-01,Excellent,Yes,Referral,Female,4.3,69,Hyderabad,Yes,3
+EMP2071,Shawn Vasquez,Operations,71511,2025-08-24,Good,No,Indeed,Female,3.5,41,Hyderabad,No,4
+EMP2093,Mr. Joseph Williams,IT,83994,2020-08-22,Excellent,No,Campus Placement,Male,11.6,51,Hyderabad,Yes,4
+EMP1697,Margaret Ross,Legal,109976,2017-01-06,Good,No,Referral,Male,12.9,6,Bangalore,No,1
+EMP1997,Alex Parker,Marketing,77140,2020-04-27,Average,No,LinkedIn,Male,1.9,108,Bangalore,Yes,1
+EMP1154,Dr. Vincent Martin,Customer Support,69912,2019-05-07,Average,No,Campus Placement,Male,4.7,13,Mumbai,No,3
+EMP2100,Todd Mora,Marketing,54676,2023-11-16,Good,Yes,Walk-in,Female,14.5,28,Bangalore,No,4
+EMP2319,Douglas Morgan,IT,95702,2025-12-31,Good,Yes,Recruitment Agency,Male,3.2,119,Delhi,Yes,3
+EMP1608,Rodney Wood,,37480,2026-01-05,Average,Yes,Recruitment Agency,Female,2.6,50,Bangalore,No,4
+EMP1790,Madeline Sandoval,Finance,89883,2022-07-16,Average,No,Indeed,Female,10.3,103,Hyderabad,No,1
+EMP1581,Amanda Harris,Legal,82913,2024-07-26,Low,No,Walk-in,Female,14.9,11,Remote,No,4
+EMP1704,Austin Myers,Legal,109950,2020-09-21,Good,No,LinkedIn,Male,7.9,77,Hyderabad,No,5
+EMP2278,Timothy Hayden,Marketing,47683,2025-11-02,Average,No,Referral,Female,12.8,112,Remote,No,2
+EMP1488,Chad Oliver,Legal,84824,2016-05-23,Good,No,LinkedIn,Male,9.9,89,Hyderabad,Yes,1
+EMP1560,Kristin Avery,Finance,93200,2021-10-03,Good,No,Campus Placement,Female,14.1,45,Bangalore,Yes,5
+EMP1802,Nathan Anderson,IT,77019,2022-12-13,Excellent,Yes,Referral,Other,13.9,49,Delhi,No,3
+EMP1513,Grace Smith,Sales,102680,2020-04-18,Good,No,LinkedIn,Other,4.6,22,Remote,Yes,3
+EMP1634,Alan Roberts,Sales,90810,2026-03-03,Excellent,No,Walk-in,Female,6.0,39,Bangalore,No,4
+EMP2125,David Kelly,IT,97358,2021-09-21,Low,Yes,Company Website,Other,2.5,12,Mumbai,No,2
+EMP2357,Katie Trevino,IT,75699,2021-10-24,Low,No,LinkedIn,Female,3.1,83,Hyderabad,No,1
+EMP1791,Katherine Lyons DVM,Sales,50498,2022-06-18,Average,No,Indeed,Other,10.4,65,Hyderabad,No,3
+EMP1117,Michelle Martinez,Operations,69483,2018-11-07,Low,Yes,Company Website,Female,12.0,107,Remote,No,2
+EMP1741,Brian Brewer,Legal,125902,2019-03-23,Excellent,No,LinkedIn,Other,6.9,40,Remote,No,1
+EMP2082,Miss Michaela Lopez,Legal,163970,2022-10-26,Average,No,Company Website,Male,14.3,75,Mumbai,Yes,1
+EMP1831,Sheila Garza,Sales,108377,2023-08-27,Average,No,Walk-in,Female,10.6,55,Mumbai,No,1
+EMP1120,Daniel Bridges,Legal,62482,2024-05-24,Average,No,Campus Placement,Other,7.5,31,Remote,No,1
+EMP1657,John Patel,IT,106472,2016-07-22,Low,No,Company Website,Female,6.8,29,Bangalore,Yes,4
+EMP1636,Roger Gonzales,Customer Support,51418,2016-05-21,Average,No,Company Website,Male,9.4,69,Delhi,No,3
+EMP1370,Nathan Cox,Admin,31560,2017-07-28,,No,LinkedIn,Male,4.0,64,Remote,No,3
+EMP1269,Joseph Weaver,Sales,75224,2020-12-16,Excellent,No,Referral,Male,4.1,70,Bangalore,Yes,2
+EMP1656,Theresa Oliver,Finance,59444,2023-12-29,Good,No,Indeed,Female,7.2,20,Hyderabad,Yes,3
+EMP1936,Sandra Pratt DDS,Admin,52750,2018-12-08,Good,No,Indeed,Female,9.4,56,Bangalore,Yes,3
+EMP1823,Michael Wilson,Sales,109077,2019-02-14,Good,No,Company Website,Female,11.5,58,Delhi,Yes,3
+EMP1867,Andrew Richards,Sales,42723,2022-10-03,Average,Yes,LinkedIn,Other,10.5,93,Bangalore,No,5
+EMP1047,Robert Robinson,Finance,72235,2020-12-30,Average,Yes,LinkedIn,Female,14.4,62,Hyderabad,No,3
+EMP2310,Morgan Vargas,Operations,67230,2021-11-25,Good,Yes,Campus Placement,Female,1.7,36,Remote,Yes,2
+EMP1992,Angela Reyes,Operations,86492,2018-12-28,Average,No,LinkedIn,Other,4.4,118,Delhi,Yes,3
+EMP1877,Christopher Gibson,Sales,107635,2026-04-21,Average,No,Recruitment Agency,Female,12.8,99,Mumbai,Yes,3
+EMP1774,Shawn Anderson,IT,60552,2021-04-03,Good,Yes,Company Website,Female,9.5,92,Delhi,No,1
+EMP1052,Christopher Thompson,,78082,2021-04-25,Excellent,No,LinkedIn,Male,1.0,71,Bangalore,No,4
+EMP1005,Angela Prince,IT,85382,2017-11-06,Good,No,Campus Placement,Female,11.1,13,Mumbai,No,2
+EMP2004,Heather Johnson,Finance,61617,2025-10-03,Good,No,Walk-in,Other,13.2,99,Mumbai,Yes,5
+EMP2321,Scott Yates,Sales,93271,2018-02-20,Excellent,Yes,Indeed,Other,15.0,64,Delhi,No,2
+EMP1264,Brooke Tucker,Operations,50019,2020-06-17,Average,No,Recruitment Agency,Female,2.4,114,Mumbai,Yes,3
+EMP2200,Timothy Richardson,,34552,2023-05-10,Good,No,Company Website,Other,8.2,68,Remote,Yes,3
+EMP2389,Amber Weber,Customer Support,54728,2019-03-18,Good,No,Referral,Other,12.5,67,Bangalore,No,1
+EMP1444,Gabriel Kirk,Finance,79205,2019-11-18,Average,No,Recruitment Agency,Male,13.2,87,Mumbai,No,2
+EMP2003,Jake Juarez,Sales,88336,2026-01-30,Good,No,Referral,Female,8.2,42,Remote,No,1
+EMP2078,Dawn Murphy,Sales,43213,2022-09-21,Average,No,Referral,Male,8.9,119,Mumbai,No,3
+EMP1838,David Davis,Marketing,61682,2024-12-20,Low,No,Company Website,Female,10.6,80,Delhi,Yes,5
+EMP2359,Chelsea Valenzuela,Marketing,66119,2022-02-28,Good,No,LinkedIn,Other,1.8,110,Remote,No,1
+EMP1305,Paige Jones,Operations,55939,2024-10-23,Good,No,Company Website,Other,9.7,24,Bangalore,Yes,2
+EMP2190,Christopher Patterson,HR,43361,2023-09-16,,No,Campus Placement,Female,11.2,113,Mumbai,Yes,2
+EMP1314,Tammy Thomas,IT,96179,2020-02-01,Good,No,Indeed,Other,5.4,35,Hyderabad,Yes,4
+EMP1150,Keith George,Sales,100852,2024-02-20,Good,No,LinkedIn,Female,2.9,34,Delhi,No,5
+EMP2149,Thomas Maxwell,Finance,47561,2018-06-06,Average,Yes,Company Website,Female,6.0,52,Bangalore,Yes,1
+EMP1575,James Wade,Finance,88714,2017-11-23,Low,No,Referral,Female,5.3,18,Delhi,Yes,5
+EMP1051,Kristen Williams,Customer Support,46843,2021-12-29,Average,Yes,Campus Placement,Other,3.1,68,Bangalore,No,5
+EMP2324,Lisa Simpson,IT,54606,2024-04-13,Good,No,LinkedIn,Other,10.6,51,Mumbai,No,5
+EMP1727,Jessica Wells,Admin,46255,2025-12-30,Average,No,Walk-in,Male,4.3,53,Delhi,No,4
+EMP1834,Jeffrey Nelson,Customer Support,42272,2023-08-06,Average,No,Referral,Female,13.4,74,Bangalore,Yes,2
+EMP2116,Vanessa Bray,Marketing,64691,2018-01-08,Average,Yes,Indeed,Male,8.4,54,Mumbai,Yes,3
+EMP1471,Ryan Riley,Legal,168520,2024-06-25,Excellent,No,Recruitment Agency,Male,3.9,48,Remote,Yes,5
+EMP1972,Howard Smith,Admin,44848,2019-12-08,Average,No,Company Website,Male,9.9,51,Delhi,No,3
+EMP1654,Melissa Chavez,Admin,40315,2019-10-29,Average,No,Walk-in,Other,1.6,70,Bangalore,No,4
+EMP1400,Brian Buckley,Customer Support,32341,2019-12-23,Average,No,Company Website,Male,1.8,42,Remote,Yes,4
+EMP1512,Joseph Campos,HR,58777,2016-08-28,Average,No,Recruitment Agency,Female,3.2,10,Delhi,Yes,2
+EMP1321,Debra Davis,Legal,74749,2019-09-17,Good,No,Indeed,Male,9.4,46,Bangalore,Yes,3
+EMP1020,Nathan Harris,Sales,64600,2017-09-07,Good,No,LinkedIn,Male,4.6,47,Mumbai,No,2
+EMP1685,Lauren Townsend,Finance,55242,2017-10-16,Low,No,LinkedIn,Male,9.6,110,Bangalore,No,4
+EMP1036,Sara King,Finance,50276,2018-03-06,Average,No,Walk-in,Male,3.8,64,Bangalore,No,2
+EMP1903,Anthony Shaw,HR,37435,2022-01-18,Low,No,Indeed,Other,10.3,41,Remote,Yes,3
+EMP1828,Kimberly Gonzalez,Operations,80515,2018-07-27,Average,No,Recruitment Agency,Male,11.9,113,Remote,Yes,3
+EMP1434,Cassandra Williams,,114607,2025-11-13,Good,No,Walk-in,Female,5.4,30,Remote,No,3
+EMP1408,Sarah Hale,Customer Support,48026,2023-11-27,Excellent,Yes,Company Website,Female,2.6,99,Remote,No,3
+EMP1921,Danny Davis,IT,112965,2020-03-01,Average,Yes,Walk-in,Other,13.3,85,Hyderabad,Yes,2
+EMP1538,Rebecca Carpenter,Operations,41490,2024-01-27,,Yes,LinkedIn,Other,14.4,79,Remote,No,5
+EMP1759,Lauren Dean,Legal,165322,2022-04-13,Good,Yes,Referral,Other,6.3,69,Remote,No,1
+EMP2063,Dawn Braun,Admin,35862,2018-08-21,Good,No,Walk-in,Male,9.3,111,Delhi,No,5
+EMP1246,Ms. Linda Zimmerman,Sales,68557,2023-10-31,Good,No,Walk-in,Female,14.7,112,Hyderabad,No,5
+EMP2128,Tiffany Carter,Marketing,84562,2025-01-17,Low,No,Indeed,Female,0.7,33,Mumbai,Yes,4
+EMP1785,Julie Osborn,Legal,150392,2021-12-03,Good,Yes,Walk-in,Female,7.0,75,Bangalore,Yes,2
+EMP1490,James Tucker,Finance,116012,2022-06-05,Average,No,Referral,Male,4.2,83,Bangalore,Yes,1
+EMP1155,Hannah Rodriguez,Admin,40815,2018-10-12,Average,No,Campus Placement,Female,6.6,112,Hyderabad,No,3
+EMP1962,Mitchell Nelson,Marketing,65230,2025-05-26,Low,No,Referral,Male,12.0,62,Mumbai,Yes,1
+EMP1854,Tara Preston,HR,"$60,432",2017-08-26,Good,No,Recruitment Agency,Male,2.1,89,Hyderabad,Yes,2
+EMP1626,Thomas Davis,Customer Support,38860,2024-03-19,Good,No,Company Website,Male,1.0,15,Mumbai,Yes,3
+EMP1686,Ryan Martinez,Finance,82757,2019-07-15,Average,Yes,Company Website,Male,10.7,79,Remote,No,1
+EMP1570,Jordan Jones,IT,108619,2019-02-08,Average,No,Recruitment Agency,Male,3.1,15,Delhi,No,3
+EMP2446,Nicholas Park,HR,69292,2019-08-31,Average,No,LinkedIn,Male,8.1,21,Remote,Yes,1
+EMP1018,Kimberly Cross,Marketing,35610,2022-05-02,Low,No,Indeed,Male,6.2,49,Delhi,Yes,3
+EMP1128,Javier Decker,Customer Support,31251,2019-09-02,Good,No,LinkedIn,Female,12.9,54,Mumbai,No,3
+EMP2494,Cassandra Walton,Legal,151476,2022-03-13,,No,Indeed,Female,5.3,44,Remote,No,4
+EMP1928,Mary White,Legal,143701,2025-02-08,Average,No,Company Website,Female,10.8,28,Remote,No,2
+EMP1981,William Williamson,IT,126313,2017-06-01,Good,No,Recruitment Agency,Male,13.4,108,Hyderabad,No,5
+EMP2490,Krista Simmons,Legal,138278,2019-06-06,Good,No,Referral,Female,13.8,104,Remote,No,2
+EMP1191,Leslie Marquez PhD,Legal,91034,2025-07-20,Average,No,Recruitment Agency,Female,8.9,94,Bangalore,No,4
+EMP2140,Travis Long,Legal,93343,2024-06-17,Excellent,No,Indeed,Female,6.9,59,Delhi,Yes,5
+EMP1993,Krista Horn,Sales,105289,2021-05-09,Low,No,Indeed,Other,4.2,103,Hyderabad,No,5
+EMP2484,Grant Rogers,Sales,81556,2016-10-31,Average,No,Campus Placement,Other,8.5,97,Mumbai,Yes,4
+EMP2270,Steven White,Customer Support,30459,2022-02-20,Good,No,Walk-in,Female,9.3,27,Remote,No,1
+EMP1607,Edward Gonzalez,Marketing,52766,2023-10-22,Good,No,LinkedIn,Male,2.7,115,Mumbai,Yes,3
+EMP1181,Joan Moses,Finance,46581,2026-02-28,Good,Yes,Campus Placement,Male,9.8,7,Hyderabad,Yes,1
+EMP1302,Cheryl Stafford,Sales,95325,2016-06-05,Good,No,LinkedIn,Female,0.7,104,Remote,Yes,5
+EMP1497,Lee Smith,Admin,33080,2025-08-26,Low,No,Company Website,Female,6.5,91,Delhi,No,4
+EMP2311,James Cook,Sales,89891,2016-06-13,Average,No,Campus Placement,Female,12.7,5,Bangalore,Yes,3
+EMP2275,Erin Brewer,Customer Support,31173,2017-08-26,Average,No,Walk-in,Other,10.6,77,Mumbai,No,3
+EMP2353,Alexander Jones,IT,85635,2025-02-02,Good,No,Referral,Male,14.6,24,Delhi,No,4
+EMP1518,Michael Bradshaw,Finance,103262,2026-05-07,Good,No,Campus Placement,Female,1.7,57,Bangalore,No,3
+EMP2070,Alyssa Macdonald,HR,37582,2026-02-23,Excellent,Yes,Recruitment Agency,Male,2.5,107,Bangalore,No,1
+EMP1477,Emily Pacheco,Customer Support,25517,2019-10-27,Good,No,Company Website,Female,14.6,62,Mumbai,No,3
+EMP1158,Tyler Rangel,IT,81722,2022-02-28,,No,Walk-in,Female,10.3,73,Hyderabad,No,5
+EMP2196,Caitlin Tucker,Sales,54715,2024-03-19,Low,No,Campus Placement,Male,6.2,63,Mumbai,Yes,2
+EMP1017,Wesley Pierce,Sales,62271,2023-11-06,Good,No,Indeed,Female,1.5,31,Bangalore,Yes,3
+EMP2073,Wendy Duncan,IT,77413,2023-06-29,Good,No,Referral,Male,14.8,21,Mumbai,Yes,1
+EMP2497,Shannon Dominguez,Marketing,61122,2021-08-21,Good,Yes,Referral,Female,6.4,65,Remote,No,1
+EMP1547,Katherine Rogers,IT,83457,2024-05-21,Low,No,Campus Placement,Other,6.1,36,Mumbai,No,1
+EMP1659,Suzanne Parsons,Sales,81496,2020-10-12,Average,No,Company Website,Female,2.0,95,Hyderabad,No,1
+EMP2244,Dustin Savage,Legal,155660,2022-10-10,Excellent,No,Referral,Male,2.9,30,Mumbai,Yes,5
+EMP2020,Stephanie Hinton,Admin,41016,2022-01-24,Good,No,Referral,Female,1.8,32,Mumbai,No,3
+EMP2434,Nicole Benitez,HR,48342,2018-08-09,Average,Yes,Referral,Other,7.0,58,Hyderabad,Yes,3
+EMP1960,Joe Vasquez,Customer Support,59477,2025-06-30,Good,Yes,Campus Placement,Other,11.9,114,Bangalore,Yes,5
+EMP2429,Jennifer Frye,IT,70674,2018-06-08,Excellent,No,LinkedIn,Other,9.4,103,Mumbai,No,3
+EMP1284,Angelica Mckenzie,Legal,148302,2018-10-28,Good,No,Walk-in,Male,14.4,65,Bangalore,No,2
+EMP1798,Robert Smith,Customer Support,58571,2022-09-16,Good,No,Walk-in,Female,9.8,106,Hyderabad,No,3
+EMP1226,Marissa Rice,Customer Support,34881,2020-07-16,Average,No,Campus Placement,Male,2.2,45,Mumbai,Yes,4
+EMP1027,Paul Landry,Legal,113225,2022-06-17,Good,Yes,Indeed,Male,10.6,60,Hyderabad,No,4
+EMP1438,Emily Gomez,IT,86408,2016-07-10,Low,No,LinkedIn,Female,2.8,82,Bangalore,Yes,4
+EMP2478,Dave Vang,Admin,58717,2018-01-12,Good,No,,Other,13.3,66,Remote,Yes,5
+EMP1230,Alyssa Hoover,Sales,59939,2022-06-11,Low,No,LinkedIn,Female,5.7,96,Delhi,No,3
+EMP1038,Christopher Morris,Finance,50383,2017-03-17,Good,Yes,Campus Placement,Female,12.8,18,Remote,No,4
+EMP1750,David Griffith,Marketing,42556,2020-03-26,Average,No,Indeed,Other,11.7,53,Hyderabad,Yes,3
+EMP2046,Breanna Norris,IT,56263,2016-10-03,Excellent,Yes,Indeed,Female,1.2,11,Mumbai,No,2
+EMP1470,Mrs. Mandy Yates,Operations,75265,2020-04-17,Average,Yes,Campus Placement,Male,12.6,106,Remote,No,3
+EMP2470,Michael Romero,Finance,69467,2021-11-15,Average,No,Indeed,Female,5.8,42,Bangalore,No,3
+EMP2493,James Perez,IT,143733,2016-08-14,Good,No,Referral,Male,4.9,31,Remote,No,1
+EMP1688,Wendy Miller,Customer Support,27735,2023-12-12,Good,No,Indeed,Female,14.7,66,Bangalore,Yes,1
+EMP2398,Kathleen Jones,Legal,176700,2019-12-29,Good,Yes,Recruitment Agency,Male,2.7,8,Delhi,Yes,5
+EMP1640,James Sanford,HR,62115,2022-08-12,Average,No,Recruitment Agency,Male,2.0,28,Bangalore,Yes,2
+EMP2314,Michael Rodriguez,IT,84510,2021-12-02,Good,No,Indeed,Male,3.5,7,Hyderabad,No,5
+EMP2219,Joseph Johnson,Operations,55533,2022-02-07,Good,Yes,Company Website,Male,6.0,73,Delhi,No,4
+EMP2159,Ryan Johnson,Legal,128179,2023-08-19,Good,No,Walk-in,Male,2.9,25,Bangalore,No,2
+EMP2269,Nicole Wilson,,38908,2023-10-04,Average,No,Referral,Male,11.6,113,Hyderabad,Yes,5
+EMP2383,Monique Campbell,,31787,2025-12-06,Low,No,Recruitment Agency,Male,12.6,28,Delhi,Yes,4
+EMP1801,Laura Parks,HR,75874,2020-04-11,Excellent,No,Recruitment Agency,Female,8.8,73,Remote,Yes,5
+EMP1161,Tiffany Hansen,Admin,50828,2021-02-25,Average,No,Walk-in,Female,15.0,49,Remote,Yes,4
+EMP1957,Paige Hays,HR,56874,2019-02-15,Average,No,Referral,Female,7.4,36,Hyderabad,Yes,3
+EMP2187,Misty Spence,Customer Support,36296,2020-02-03,Average,No,Recruitment Agency,Male,8.4,89,Delhi,Yes,2
+EMP1822,Brittany Davis,Legal,65370,2020-06-03,Average,No,LinkedIn,Other,12.4,64,Remote,Yes,4
+EMP2290,Joseph Ramos,IT,114835,2018-03-08,Good,No,Indeed,Other,13.9,46,Bangalore,No,2
+EMP1878,Miss Kristina Cruz DVM,IT,58229,2020-04-24,Good,No,Campus Placement,Male,4.6,100,Delhi,No,5
+EMP1914,Joseph Davis,Sales,72319,2026-03-16,Average,Yes,Referral,Other,11.4,115,Delhi,No,1
+EMP1153,Mary Harrison,Finance,"$101,489",2023-09-13,Low,No,Walk-in,Other,2.0,105,Bangalore,No,1
+EMP2393,Mariah Vazquez,Sales,34376,2019-06-29,Good,No,Company Website,Male,2.1,84,Mumbai,Yes,2
+EMP1510,Jessica Mckinney,Sales,92354,2021-06-11,Good,No,Walk-in,Female,9.8,58,Bangalore,Yes,1
+EMP2136,Pamela Scott,Marketing,92007,2017-12-11,Excellent,Yes,Company Website,Female,10.0,41,Hyderabad,No,5
+EMP2251,Melinda Taylor,Sales,43071,2018-09-05,Good,No,LinkedIn,Male,4.1,94,Bangalore,No,5
+EMP2277,Timothy Wallace,Marketing,66747,2021-10-03,Good,No,Company Website,Other,9.1,68,Bangalore,No,5
+EMP1104,Michael Pitts,Operations,40055,2017-01-01,Average,No,Walk-in,Male,11.8,72,Bangalore,No,3
+EMP1587,Carlos Conley,Customer Support,47552,2026-04-29,Good,No,Company Website,Female,11.0,59,Hyderabad,Yes,4
+EMP2348, Destiny Ortiz ,Operations,33014,2017-03-05,Average,No,Referral,Other,6.8,43,Remote,Yes,1
+EMP2144,Lori Reyes,Legal,125531,2024-08-21,Low,No,Referral,Other,7.0,31,Mumbai,Yes,5
+EMP1054,Shelley Rodgers,Sales,50181,2022-09-09,Average,No,Campus Placement,Male,6.4,63,Hyderabad,Yes,4
+EMP1152,Andrew Walker,Sales,65123,2017-06-15,Average,No,LinkedIn,Male,4.8,44,Remote,No,3
+EMP1404,Carrie Hernandez,Legal,130761,2016-07-05,Excellent,No,LinkedIn,Male,3.2,56,Remote,Yes,4
+EMP2475,Mary Cantrell,Operations,67491,2024-10-22,Average,No,Referral,Male,12.2,80,Bangalore,No,4
+EMP1208,David Estrada,Finance,96498,2017-12-08,Low,Yes,Recruitment Agency,Other,4.8,85,Hyderabad,No,2
+EMP2437,Brittany Davis,Finance,52447,2022-01-06,Average,No,Walk-in,Female,4.0,85,Mumbai,No,3
+EMP2123,David Williams,Finance,87788,2021-11-14,Average,No,Walk-in,Male,12.8,94,Hyderabad,No,5
+EMP2492,Manuel James,,34799,2023-07-21,Good,No,Referral,Male,4.7,29,Hyderabad,No,4
+EMP1009,Kayla Matthews,IT,50074,2025-07-18,Excellent,No,Indeed,Male,5.9,12,Mumbai,Yes,1
+EMP2015,Amber Brown,Marketing,50906,2023-07-05,Good,No,Campus Placement,Male,8.1,18,Bangalore,No,1
+EMP2363,William Tucker,Customer Support,56795,2024-05-31,Average,No,Campus Placement,Other,10.3,115,Delhi,Yes,2
+EMP2061,Daniel Johnson,Marketing,84905,2021-05-09,Excellent,No,Walk-in,Male,6.4,56,Hyderabad,Yes,2
+EMP1453,Cindy Howard,IT,69826,2022-03-02,Average,Yes,Referral,Male,5.0,65,Bangalore,Yes,4
+EMP1254,Colin Torres,Sales,103575,2022-07-18,Good,No,Company Website,Other,5.7,84,Mumbai,Yes,3
+EMP1897,Eric James,Marketing,64599,2019-11-21,Average,No,LinkedIn,Female,3.3,107,Delhi,Yes,2
+EMP2328,Lauren Wagner,Marketing,89070,2021-08-19,Good,No,Referral,Female,7.1,23,Delhi,No,1
+EMP1881,Jamie Smith,HR,44137,2026-04-11,Good,No,Referral,Other,6.6,28,Mumbai,Yes,1
+EMP2433,Andrea Evans,,41104,2019-06-21,Good,Yes,LinkedIn,Other,9.9,24,Remote,No,1
+EMP1624,Alexandra Heath,Finance,95885,2020-05-19,Good,Yes,Referral,Other,6.3,18,Remote,No,2
+EMP1346,Michael Pena,HR,46510,2023-12-08,Average,Yes,Campus Placement,Other,11.0,119,Bangalore,No,4
+EMP2306,Steven Ramirez DVM,Finance,76605,2025-12-08,Good,No,Referral,Other,0.8,115,Bangalore,No,1
+EMP1263,Alyssa Jenkins,Marketing,58887,2021-01-18,Low,No,Referral,Other,7.0,99,Remote,No,3
+EMP1151,Elizabeth Rivera,Customer Support,57152,2025-05-11,Good,No,Referral,Other,11.7,79,Remote,Yes,5
+EMP1473,Larry Diaz,Finance,58352,2024-08-15,Average,No,Company Website,Female,12.1,95,Remote,No,1
+EMP1641,Amanda Schwartz,HR,42681,2024-12-27,Good,No,LinkedIn,Male,10.1,82,Delhi,Yes,5
+EMP1452,Carl Allen,,174252,2022-06-16,Excellent,No,Indeed,Female,5.1,41,Bangalore,No,5
+EMP2430,James Owen,HR,42402,2017-11-04,Good,Yes,Indeed,Other,10.5,61,Mumbai,Yes,3
+EMP1551,David Thomas,IT,74431,2025-12-22,Good,No,Referral,Male,11.1,12,Mumbai,Yes,3
+EMP1929,Mary Wang,Marketing,44590,2017-05-14,Average,No,Walk-in,Female,6.2,5,Delhi,Yes,3
+EMP1489,Erin Boyer,Sales,99932,2018-08-01,Excellent,Yes,Campus Placement,Male,4.5,58,Delhi,No,4
+EMP2376,Michael Kelley,Legal,118368,2018-02-03,Good,No,Referral,Male,3.2,66,Delhi,Yes,3
+EMP2172,Victor Hebert,HR,40173,2021-07-15,Good,No,Indeed,Female,13.0,86,Hyderabad,No,1
+EMP1147,Jennifer Cantu,Sales,76457,2020-02-29,Excellent,No,Referral,Other,8.1,33,Bangalore,Yes,1
+EMP1403,Christopher Hill,IT,"$87,387",2025-02-27,Average,Yes,Indeed,Other,14.4,21,Remote,No,3
+EMP1955,John Hill,Marketing,90344,2016-10-27,Excellent,No,Company Website,Other,4.9,69,Bangalore,No,4
+EMP2425,Ricky Ward,Marketing,80455,2026-01-04,Low,No,Recruitment Agency,Other,6.5,46,Delhi,No,5
+EMP1660,Jason Duffy,Legal,101302,2025-06-17,Good,Yes,Indeed,Female,1.9,23,Delhi,No,4
+EMP1464,Diane Lopez,HR,46254,2016-08-26,Good,No,,Other,6.2,91,Remote,No,1
+EMP1187,Terry Fleming,IT,122465,2024-02-11,Average,No,Walk-in,Female,6.1,20,Hyderabad,Yes,2
+EMP2148,Ann Ward,Operations,78059,2020-08-28,Good,No,LinkedIn,Female,5.0,109,Bangalore,No,5
+EMP2225,Justin Stewart,Sales,86360,2018-04-07,Good,No,LinkedIn,Other,1.6,71,Remote,Yes,1
+EMP1609,Heather Parker,Customer Support,61001,2021-08-19,Good,No,Recruitment Agency,Male,7.5,54,Delhi,No,5
+EMP1144,Deanna Burnett,Operations,41025,2019-03-25,Good,No,Walk-in,Other,10.0,12,Hyderabad,Yes,1
+EMP1752,Chad Cook,Customer Support,49459,2017-12-08,Good,No,Referral,Other,7.1,18,Remote,No,3
+EMP1982,John Glass,Finance,50339,2017-01-14,Low,Yes,Walk-in,Male,10.0,18,Remote,Yes,4
+EMP1198,William Randolph,Customer Support,47546,2022-11-11,Average,Yes,Indeed,Other,12.0,33,Delhi,No,1
+EMP1884,Matthew Kline,Operations,37985,2025-12-08,Average,No,Recruitment Agency,Other,9.7,115,Mumbai,No,5
+EMP1280, Mark Harrell ,Legal,148345,2021-06-06,Low,No,LinkedIn,Male,0.7,16,Bangalore,No,3
+EMP1294,Stacey Trujillo,Customer Support,52131,2018-09-20,Excellent,Yes,Referral,Other,9.3,37,Delhi,Yes,2
+EMP2384,Jerry Matthews,Legal,168635,2022-04-26,Low,No,LinkedIn,Male,14.9,62,Remote,Yes,2
+EMP1401,Tricia Evans,Admin,62053,2019-04-14,Average,No,Company Website,Other,5.5,105,Bangalore,No,5
+EMP1123,Jeremy Dunn,Customer Support,30179,2025-12-11,Good,No,Referral,Male,10.3,110,Hyderabad,No,5
+EMP2208,Sarah Baker,Marketing,67585,2025-03-23,Good,No,LinkedIn,Other,12.1,72,Remote,No,2
+EMP1203,Walter Buchanan,Legal,156206,2019-11-19,Good,Yes,Company Website,Male,3.0,94,Hyderabad,No,5
+EMP1836,Diana Turner,HR,65162,2018-09-22,Average,No,Indeed,Female,4.4,116,Mumbai,Yes,3
+EMP1247,Ann Hahn,Sales,75258,2022-06-03,Good,No,Company Website,Male,9.7,102,Bangalore,No,5
+EMP2442,Christine Lee,Customer Support,27519,2024-01-25,Good,No,Walk-in,Other,5.9,57,Bangalore,Yes,2
+EMP2428,Anne Long,IT,123643,2018-04-23,Good,No,Campus Placement,Other,12.3,5,Hyderabad,No,3
+EMP2154,Regina Thomas,HR,84876,2022-11-16,Good,No,LinkedIn,Female,8.5,67,Remote,No,1
+EMP1385,Matthew Page,HR,43740,2019-12-08,Low,Yes,LinkedIn,Other,4.0,88,Hyderabad,No,4
+EMP2342,Jose Avila,Marketing,63941,2018-06-30,Good,No,Company Website,Other,5.2,7,Mumbai,Yes,5
+EMP1855,Megan Franklin,HR,72276,2020-01-16,Average,No,Campus Placement,Female,11.0,24,Bangalore,Yes,2
+EMP1220,Julie Mann,Sales,32628,2022-09-27,Excellent,No,Walk-in,Male,9.9,33,Bangalore,No,3
+EMP1642,Anthony Williams,IT,65045,2021-12-28,Good,No,Indeed,Female,7.9,66,Mumbai,Yes,3
+EMP1002,Pamela Smith,Legal,151506,2019-06-05,Average,No,Referral,Female,3.4,18,Delhi,No,1
+EMP1113,Laura Roach,Operations,46247,2023-11-01,Average,No,Walk-in,Female,8.6,36,Mumbai,No,5
+EMP1699,Linda Ramos,Marketing,63829,2019-05-20,Good,No,Referral,Female,10.1,12,Hyderabad,Yes,3
+EMP2451,Jesse Nichols,Sales,83541,2023-01-26,Average,No,Recruitment Agency,Other,10.1,98,Bangalore,Yes,3
+EMP1952,Kathleen King,Sales,101703,2016-07-12,Average,Yes,Company Website,Female,6.6,105,Delhi,Yes,4
+EMP2337,Joyce Kirk,Legal,91361,2025-11-07,Good,No,LinkedIn,Other,0.8,71,Hyderabad,Yes,1
+EMP2292,Erika Avila,HR,58807,2023-12-31,Good,No,Company Website,Male,12.8,50,Mumbai,No,4
+EMP2373,Anthony Palmer,Customer Support,53936,2018-06-01,Good,Yes,Walk-in,Female,11.7,20,Bangalore,No,3
+EMP1442,Christopher Matthews,Sales,70536,2016-07-07,Excellent,No,Campus Placement,Male,10.5,55,Bangalore,No,1
+EMP2137,Frederick Butler,Finance,102460,2023-06-16,Average,No,Recruitment Agency,Other,11.1,73,Remote,Yes,1
+EMP2257,Travis Montes,Customer Support,45899,2018-10-08,Excellent,No,LinkedIn,Female,11.2,15,Remote,No,5
+EMP1664,Travis Tucker,Customer Support,66860,2024-03-24,Excellent,No,Campus Placement,Other,11.2,27,Bangalore,No,3
+EMP2392,Anthony King,IT,82409,2019-12-23,Low,Yes,Indeed,Other,3.8,108,Bangalore,No,1
+EMP2258,Matthew Palmer,IT,125065,2018-09-30,Average,No,Recruitment Agency,Female,1.7,32,Delhi,Yes,5
+EMP2351,Richard Mcdonald,Customer Support,65724,2018-11-25,Excellent,No,Campus Placement,Other,10.7,114,Bangalore,No,4
+EMP1318,Chris Miles,HR,56914,2025-01-12,Good,No,Indeed,Other,6.0,10,Bangalore,Yes,3
+EMP1649,Ariel Johnson,Customer Support,26066,2025-05-19,Low,No,Company Website,Female,4.6,40,Bangalore,No,4
+EMP1710,Steve Hill Jr.,Operations,84709,2019-02-13,Good,Yes,Referral,Other,1.6,103,Hyderabad,Yes,2
+EMP2283,Christine Glenn,Customer Support,64088,2017-09-16,Average,No,Indeed,Female,10.4,42,Delhi,No,5
+EMP1973,Jack Wright,Legal,68648,2020-10-05,Good,No,Indeed,Male,15.0,19,Remote,No,1
+EMP1628,James Griffith,Customer Support,48245,2024-07-10,Low,No,Walk-in,Male,5.6,14,Hyderabad,Yes,3
+EMP1633,Michelle Horton,Customer Support,54104,2024-06-03,Good,No,Recruitment Agency,Female,9.4,32,Mumbai,No,5
+EMP2307,Brandon Smith,Customer Support,60062,2022-09-22,Good,Yes,Indeed,Female,4.0,12,Mumbai,No,2
+EMP2249,Rachael Barker,Admin,39985,2022-10-15,,No,Walk-in,Male,12.6,73,Remote,Yes,4
+EMP2482,Kathryn Johnson DDS,Marketing,75425,2017-02-07,Average,Yes,Indeed,Female,8.8,89,Delhi,Yes,5
+EMP2255,Nicole Garcia,Marketing,67912,2025-07-08,Good,No,LinkedIn,Female,14.7,64,Delhi,Yes,1
+EMP2403,Kevin Hill,HR,45874,2019-05-30,Excellent,No,Walk-in,Female,1.9,99,Hyderabad,Yes,5
+EMP1796,Rachel Davis,Sales,62142,2025-07-07,Good,No,LinkedIn,Male,4.8,103,Delhi,No,3
+EMP1646,Christopher Hall,Operations,"$50,879",2023-04-11,Good,No,Referral,Other,1.6,13,Remote,No,5
+EMP2013,Alan Phillips,Marketing,89715,2023-01-29,Good,Yes,Company Website,Other,1.4,38,Mumbai,No,4
+EMP1557,Barbara Ross,Finance,116925,2026-03-19,Good,No,Referral,Other,7.7,94,Delhi,Yes,4
+EMP1682,Ryan Davidson,Finance,94063,2018-02-06,Average,No,Walk-in,Male,1.0,30,Bangalore,No,4
+EMP1578,Jeremy Morris,Sales,90003,2023-11-30,Average,No,Walk-in,Other,10.8,117,Mumbai,No,1
+EMP2110,Evelyn Rodriguez,HR,82903,2024-05-22,Good,Yes,Walk-in,Female,14.7,119,Bangalore,No,5
+EMP2267,Nicholas Bartlett,Customer Support,29088,2025-12-26,Excellent,No,Walk-in,Female,3.7,29,Hyderabad,No,2
+EMP2184,Diana Parker,Operations,41857,2024-12-17,Excellent,Yes,Recruitment Agency,Other,2.2,97,Mumbai,Yes,3
+EMP1525,Crystal Cooper,Admin,39641,2018-01-30,Good,No,LinkedIn,Male,8.8,30,Delhi,No,3
+EMP2060,Jason Johnson,Sales,99822,2026-04-06,Excellent,No,Referral,Other,4.8,120,Hyderabad,Yes,3
+EMP1541,David Raymond,Sales,61752,2020-06-22,Good,No,Walk-in,Female,11.4,71,Bangalore,Yes,4
+EMP2195,Kimberly Reed,Customer Support,48727,2020-01-19,Average,No,Recruitment Agency,Female,6.1,43,Delhi,No,4
+EMP1749,Traci Sweeney,Legal,87190,2022-12-25,Average,No,Walk-in,Other,6.1,106,Bangalore,Yes,5
+EMP2406,Donna Perez DVM,Marketing,47366,2022-11-29,Low,No,Referral,Male,2.9,36,Bangalore,Yes,3
+EMP1485,Jake Morales,Customer Support,57033,2025-01-18,Good,Yes,LinkedIn,Female,11.9,66,Hyderabad,No,5
+EMP1096,Jo Wells,Sales,61252,2019-08-10,Average,No,Walk-in,Other,11.8,7,Hyderabad,Yes,2
+EMP2021,Eric Martin,HR,61650,2020-09-16,Good,No,Campus Placement,Male,15.0,64,Hyderabad,No,5
+EMP1564,Paul Knight,Marketing,60806,2017-11-17,Good,No,LinkedIn,Other,8.2,43,Remote,Yes,5
+EMP2265,Anne Shields,Finance,82266,2018-04-08,Good,No,Walk-in,Other,0.7,115,Delhi,Yes,4
+EMP1743,Andrea Snyder,IT,"$67,255",2018-12-22,Good,Yes,LinkedIn,Other,0.9,40,Mumbai,Yes,3
+EMP1864,Karla Moore,Sales,"$91,417",2025-02-16,Good,No,Walk-in,Other,11.8,85,Delhi,Yes,1
+EMP1892,Jennifer Jackson,HR,68535,2021-04-11,Average,Yes,Company Website,Male,5.2,16,Bangalore,No,3
+EMP2039,Dawn White,Sales,97357,2025-01-07,Excellent,Yes,Recruitment Agency,Female,7.4,69,Mumbai,Yes,1
+EMP1207,Jennifer Ramos,Finance,108273,2026-03-05,Low,No,Referral,Female,8.4,94,Hyderabad,No,3
+EMP1393,Jeffrey Williams,Admin,44241,2023-08-30,Average,No,Walk-in,Male,9.1,78,Delhi,No,1
+EMP1795,Michael Brown,Operations,37276,2017-04-05,Good,No,Recruitment Agency,Other,2.0,57,Mumbai,Yes,5
+EMP1871,Jason Miller,IT,146290,2024-03-23,Good,No,Company Website,Other,8.5,39,Remote,No,3
+EMP1398,Anthony Parrish,Sales,100730,2025-01-18,Good,No,Indeed,Female,10.8,69,Remote,No,1
+EMP1767,James Jordan,Marketing,86252,2024-04-19,Average,No,Company Website,Female,10.3,17,Mumbai,Yes,1
+EMP2396,Veronica Garcia,Finance,105265,2026-03-08,Low,No,Recruitment Agency,Female,6.3,87,Delhi,Yes,4
+EMP2242,Ashley Mendoza,Customer Support,67672,2022-08-03,Good,Yes,Recruitment Agency,Female,6.5,53,Hyderabad,Yes,2
+EMP2029,Alexander May,IT,118746,2025-01-17,Average,No,Recruitment Agency,Other,9.8,62,Mumbai,No,3
+EMP1643,Peter Good,Marketing,61210,2025-08-10,Good,No,Indeed,Female,10.8,18,Hyderabad,No,2
+EMP1613,Mary Kennedy,Marketing,64096,2020-08-06,Average,Yes,Company Website,Male,11.3,82,Mumbai,Yes,1
+EMP1961,Mark Mcbride,Sales,81562,2020-04-28,Good,No,Walk-in,Female,1.9,42,Remote,No,2
+EMP1726,Brian Perry,Legal,162861,2023-02-10,Average,No,LinkedIn,Female,0.7,40,Remote,Yes,1
+EMP1684,Angela Barr,Legal,125647,2022-04-03,Average,No,Walk-in,Male,11.7,107,Delhi,No,4
+EMP1099,Emily Jones,Operations,61361,2020-12-18,Average,No,Campus Placement,Male,5.6,42,Mumbai,Yes,2
+EMP1805,Carlos Bell,Finance,91974,2025-10-22,Good,No,Walk-in,Male,11.5,63,Delhi,Yes,4
+EMP1407,Steven Williamson,Marketing,90669,2026-04-12,Average,No,Walk-in,Other,8.1,70,Delhi,No,4
+EMP1503,Michael Miller,HR,83329,2016-11-24,,No,LinkedIn,Male,13.3,66,Remote,Yes,5
+EMP2072,Amy Taylor,Admin,56905,2016-08-29,Excellent,No,Referral,Other,9.0,5,Mumbai,No,5
+EMP2057,Sandra Powers,Customer Support,33486,2023-01-13,Good,No,Company Website,Male,2.7,106,Hyderabad,No,5
+EMP1930,William Perry,Admin,31341,2026-01-21,Good,No,LinkedIn,Female,14.0,60,Remote,No,1
+EMP1780,Isaiah Ortiz,Marketing,84894,2019-01-23,Low,No,Walk-in,Female,11.9,96,Bangalore,No,2
+EMP1201,Adam Bentley,Admin,62501,2021-09-08,Low,No,Referral,Male,5.0,48,Mumbai,No,1
+EMP1135,Christopher Mendoza,HR,54553,2022-05-04,Good,Yes,Referral,Other,12.6,102,Delhi,Yes,4
+EMP2052,Debra Nelson,Customer Support,36417,2022-01-10,Average,No,Campus Placement,Other,10.5,10,Hyderabad,No,2
+EMP1041,George Mclaughlin,Marketing,40610,2025-10-07,Good,No,Company Website,Other,13.3,67,Remote,Yes,1
+EMP2018,Keith Davis,Legal,121037,2022-06-11,Good,No,Company Website,Other,5.8,48,Delhi,No,1
+EMP1231,Caleb Chandler,HR,73923,2025-11-16,Average,No,LinkedIn,Other,11.7,37,Remote,Yes,2
+EMP1379,Dr. Nicholas Rose,Customer Support,30272,2025-04-28,Good,No,Referral,Other,10.4,10,Remote,Yes,3
+EMP1289,Carl Woods,Customer Support,36789,2022-04-16,Good,No,Company Website,Female,6.6,107,Mumbai,No,4
+EMP1419,Jacob Miller,HR,40949,2020-04-01,Good,No,Referral,Other,10.2,77,Delhi,Yes,5
+EMP1392,Angela Perkins MD,Operations,82072,2020-10-01,Excellent,No,LinkedIn,Female,3.0,114,Hyderabad,No,2
+EMP1593,Glenn Davis,Sales,43941,2018-08-04,Good,No,Company Website,Male,9.9,29,Remote,Yes,1
+EMP2163,Stacey Noble,Marketing,65692,2025-10-10,Average,No,Indeed,Male,10.8,81,Bangalore,No,4
+EMP2087,Cynthia Lawrence,IT,133006,2023-07-25,Average,No,Company Website,Female,14.5,57,Remote,Yes,1
+EMP1648,Kimberly Thompson,Admin,39215,2019-11-13,Average,No,Walk-in,Male,1.2,41,Delhi,Yes,4
+EMP2153,Michael Mclaughlin,Sales,47393,2023-08-17,Excellent,No,Walk-in,Male,0.8,53,Delhi,No,1
+EMP2368,Tiffany Williams,Legal,156808,2018-02-21,Average,No,LinkedIn,Male,2.5,45,Mumbai,Yes,2
+EMP1521,Mary Watson,HR,54626,2024-12-20,Good,No,Referral,Female,13.7,34,Mumbai,Yes,4
+EMP1065,Alexa Alvarez,Admin,54044,2018-03-01,Good,No,Recruitment Agency,Female,12.2,6,Bangalore,Yes,4
+EMP1015,Courtney Jones,Sales,79672,2023-10-12,Average,No,Recruitment Agency,Other,7.5,89,Remote,Yes,2
+EMP2181,Charlene Hernandez DVM,Customer Support,32644,2024-06-15,Average,No,Referral,Other,8.6,5,Bangalore,No,4
+EMP2065,John Daniels,Operations,70591,2017-11-14,Good,No,LinkedIn,Male,5.2,107,Remote,No,3
+EMP1493,Peter Bailey,IT,103313,2018-07-19,Good,Yes,Walk-in,Male,11.6,105,Mumbai,No,5
+EMP1380,Kimberly Garrett,Finance,92089,2020-03-18,Low,Yes,Walk-in,Male,10.6,67,Remote,Yes,5
+EMP1188,Steven Dalton,Legal,71322,2026-01-04,Good,Yes,Referral,Female,3.7,77,Bangalore,Yes,4
+EMP1764,Jessica Bennett,Marketing,89104,2026-04-29,Low,No,Referral,Other,6.8,97,Delhi,No,5
+EMP1217,Timothy Collins,Customer Support,28683,2024-01-07,Average,No,Walk-in,Female,6.9,22,Hyderabad,Yes,2
+EMP1792,David Casey,Marketing,55069,2026-02-06,Average,No,Recruitment Agency,Female,3.8,5,Remote,Yes,4
+EMP2077,Michael Johnson,Admin,64994,2022-10-27,Good,No,Recruitment Agency,Male,14.4,46,Mumbai,Yes,2
+EMP1879,Brenda Anderson,Operations,85032,2022-05-07,Good,No,Campus Placement,Female,11.7,102,Remote,No,5
+EMP1338,Sharon Lawson,HR,62497,2018-06-15,Average,No,Walk-in,Female,3.1,6,Remote,No,4
+EMP1720,Brittany Castillo,Finance,105913,2018-08-01,Excellent,No,Recruitment Agency,Female,10.1,81,Remote,Yes,1
+EMP1296,Kathleen Landry,Marketing,89953,2024-01-19,Average,No,Recruitment Agency,Female,4.1,64,Hyderabad,No,5
+EMP2017,Donald Wilkinson,Marketing,65790,2016-12-30,Average,No,Walk-in,Other,10.4,69,Delhi,Yes,1
+EMP2276,Dennis Lambert,Marketing,85069,2023-02-12,Excellent,Yes,Indeed,Other,3.7,65,Mumbai,No,4
+EMP1456,Eric Lane,Finance,93963,2019-04-24,Good,No,Campus Placement,Female,10.4,85,Bangalore,Yes,3
+EMP2492,Manuel James,,34799,2023-07-21,Good,No,Referral,Male,4.7,29,Hyderabad,No,4
+EMP1816,Mercedes Schneider,Admin,48121,2019-01-09,Average,No,LinkedIn,Other,3.8,28,Remote,Yes,2
+EMP1270,Karen Fuentes,Operations,83161,2023-08-19,Good,No,Walk-in,Male,3.2,87,Remote,Yes,2
+EMP1996,Joshua Castaneda,Sales,91221,2017-10-03,Excellent,No,Company Website,Male,13.5,33,Mumbai,Yes,3
+EMP1202,Shaun Walters,IT,97826,2025-03-22,Average,No,Referral,Male,0.8,98,Remote,No,3
+EMP1162,Darryl Lawson,Admin,29480,2021-06-17,Average,Yes,Recruitment Agency,Male,11.0,99,Mumbai,Yes,5
+EMP1730,Jonathan Thomas,HR,56066,2017-09-06,Good,No,Campus Placement,Female,12.6,88,Mumbai,No,4
+EMP1402,Michael Moses,Legal,163450,2021-11-30,Average,No,Indeed,Male,10.2,23,Bangalore,No,4
+EMP1703,Morgan Matthews,Operations,49271,2019-02-26,Average,No,Referral,Other,0.9,8,Delhi,Yes,3
+EMP2130,Brian Gonzalez,HR,80533,2016-10-12,Excellent,No,Campus Placement,Female,13.9,93,Remote,No,4
+EMP1566,Austin Lara,Admin,56430,2025-07-10,Good,No,LinkedIn,Male,1.9,35,Remote,No,3
+EMP2414,Brian Fox,HR,53182,2020-07-07,Good,Yes,LinkedIn,Female,4.7,84,Hyderabad,Yes,2
+EMP2022,Kyle Flores,Legal,103855,2020-10-06,Good,Yes,Referral,Other,10.9,72,Delhi,Yes,4
+EMP2026,Kathy Blake,HR,59040,2018-02-13,Good,No,LinkedIn,Male,8.3,100,Mumbai,No,1
+EMP2412,Krista Lee,Sales,63944,2018-06-11,Average,No,LinkedIn,Female,3.5,49,Bangalore,No,1
+EMP2105,Keith Harris,Legal,124595,2020-11-25,Good,No,Referral,Female,9.4,80,Remote,Yes,4
+EMP1206,Jennifer Smith,Admin,47327,2016-06-07,Average,No,LinkedIn,Female,5.9,26,Remote,Yes,1
+EMP1035,Daniel Morgan,Marketing,56420,2022-06-24,Excellent,No,Recruitment Agency,Male,3.1,65,Delhi,Yes,3
+EMP1776,Tracy Lee Jr.,Admin,35284,2017-10-06,Good,No,Referral,Male,8.9,64,Delhi,Yes,1
+EMP1509,Gloria Garcia,Operations,73101,2018-01-31,Average,No,Walk-in,Male,7.3,59,Bangalore,Yes,2
+EMP2452,Jessica Doyle,Marketing,55839,2021-07-11,Good,No,Campus Placement,Male,4.1,6,Delhi,No,4
+EMP2496,Matthew Smith,Finance,116172,2021-01-27,Average,Yes,Campus Placement,Female,6.2,50,Bangalore,No,5
+EMP2391,Douglas Ellis,IT,71745,2024-04-15,Good,No,Indeed,Female,8.7,74,Hyderabad,Yes,5
+EMP1092,William Roberts,Sales,78213,2023-01-28,Average,No,Walk-in,Female,3.9,25,Mumbai,Yes,3
+EMP2364,Amanda Gould,Legal,61930,2018-08-14,Average,No,Recruitment Agency,Female,12.1,29,Mumbai,Yes,4
+EMP1898,Alison Jensen,Marketing,58654,2022-03-01,Excellent,No,Referral,Other,11.5,8,Bangalore,Yes,2
+EMP1565,Corey Jordan,Admin,28598,2021-07-08,Good,No,Company Website,Male,2.5,53,Remote,Yes,1
+EMP2370,Larry Ford,Finance,45411,2024-10-18,Average,No,Campus Placement,Other,5.0,109,Hyderabad,No,1
+EMP1777,Danielle Mullen,Customer Support,42041,2017-09-27,Good,No,Walk-in,Other,10.4,8,Remote,No,1
+EMP1242,Joshua Harris,Operations,80293,2023-01-11,Good,No,LinkedIn,Male,14.3,102,Mumbai,Yes,3
+EMP1014,Charles Holland,Customer Support,"$54,041",2024-01-15,Low,No,Recruitment Agency,Male,7.0,16,Mumbai,Yes,4
+EMP1316,Catherine Francis,Marketing,72461,2023-10-21,Average,Yes,Indeed,Other,0.8,36,Mumbai,No,3
+EMP1601,Jennifer Dixon,IT,124666,2025-09-05,Average,No,Recruitment Agency,Female,3.1,92,Hyderabad,Yes,1
+EMP1388, Jason Johnson ,Finance,107182,2025-09-07,Average,No,Indeed,Female,1.3,83,Remote,Yes,1
+EMP2298,Debra Butler,Customer Support,47377,2018-02-09,Good,No,LinkedIn,Other,3.5,9,Delhi,Yes,5
+EMP1167,Emily Turner,IT,131187,2020-12-15,Average,No,Walk-in,Other,4.7,88,Remote,No,4
+EMP1841,Lauren Parsons,Sales,89208,2019-01-09,Excellent,Yes,Walk-in,Male,6.3,92,Bangalore,Yes,2
+EMP1021,Samantha Gray,Legal,64722,2023-10-27,Good,No,Referral,Female,11.2,21,Delhi,No,3
+EMP1647,David Dunlap,Sales,109679,2020-04-01,Excellent,No,Recruitment Agency,Female,3.6,45,Bangalore,Yes,2
+EMP2155,Cody Howell,IT,100475,2022-02-02,Good,No,Walk-in,Male,10.2,40,Delhi,No,2
+EMP1832,Michael Dougherty,Marketing,49734,2023-11-27,Average,No,LinkedIn,Female,12.8,33,Mumbai,Yes,2
+EMP2268,Tyler Shepard,HR,56087,2024-11-24,Good,No,Walk-in,Other,13.2,25,Remote,Yes,5
+EMP1563,Jasmine Torres MD,Sales,93898,2023-05-11,Good,No,Company Website,Female,12.8,49,Remote,No,1
+EMP2481,Justin Shannon,IT,"$107,579",2024-10-07,Good,No,Referral,Male,13.0,22,Mumbai,Yes,1
+EMP1687,Logan Munoz,Customer Support,60853,2019-10-21,Good,No,Referral,Female,1.0,14,Hyderabad,Yes,3
+EMP1958,Cassandra Beck,Operations,35394,2022-09-20,Average,No,Recruitment Agency,Other,2.8,87,Mumbai,Yes,1
+EMP1190,Danielle Duran,Legal,65754,2020-01-23,Excellent,No,Walk-in,Female,2.0,94,Bangalore,No,1
+EMP1976,Leslie Porter,Customer Support,29384,2020-12-19,Good,No,Campus Placement,Other,12.2,103,Remote,No,3
+EMP1700,Cynthia Krause,Legal,173908,2025-08-02,Good,No,Referral,Male,13.5,116,Hyderabad,Yes,2
+EMP1511,Douglas Miller,HR,67501,2018-01-06,Good,No,Recruitment Agency,Female,7.1,108,Remote,Yes,4
+EMP2083,Ashley Scott,Marketing,88138,2024-04-10,Good,No,Indeed,Other,13.3,31,Bangalore,No,2
+EMP1475,Leonard Webb,Sales,59908,2025-07-05,Excellent,No,,Other,5.7,51,Delhi,No,2
+EMP1857,Melanie Hunt MD,IT,98545,2023-10-09,Average,No,Recruitment Agency,Female,8.2,103,Hyderabad,Yes,2
+EMP1748,John Burton,Marketing,67105,2021-04-25,Good,No,Recruitment Agency,Other,3.1,92,Mumbai,Yes,5
+EMP1253,Mr. Jesse Manning Jr.,Finance,86662,2024-02-14,Average,No,LinkedIn,Female,8.5,33,Mumbai,No,3
+EMP1022,Richard Conway,HR,58449,2020-01-25,Excellent,No,Company Website,Male,13.5,35,Mumbai,Yes,4
+EMP2338,Christopher Clark,Customer Support,66141,2021-10-13,Average,No,Referral,Female,4.2,99,Hyderabad,No,5
+EMP1460,Stephen Smith,Finance,112284,2025-09-05,Good,No,LinkedIn,Female,9.6,64,Remote,Yes,4
+EMP2185,Vincent Berger,Legal,134126,2022-10-05,Low,Yes,LinkedIn,Other,13.7,60,Mumbai,No,3
+EMP1277,Antonio Keller,Legal,135713,2024-02-17,Average,No,Company Website,Male,8.5,114,Delhi,Yes,4
+EMP1956,Eric Floyd,Operations,61534,2024-12-22,Average,No,Campus Placement,Female,6.6,109,Remote,Yes,4
+EMP2216,Donald Price,Admin,42566,2022-01-04,Excellent,No,Company Website,Male,1.9,95,Delhi,No,4
+EMP1386,Michael Tate,Admin,57518,2018-10-24,Average,Yes,Company Website,Male,10.6,81,Mumbai,No,5
+EMP1806,Melvin Martinez,Customer Support,53452,2019-03-23,Excellent,Yes,Company Website,Female,12.1,117,Remote,Yes,3
+EMP2438,James Sutton,Admin,37345,2018-08-11,Average,No,Referral,Female,15.0,81,Delhi,Yes,2
+EMP1344,William Lin,Admin,28103,2024-01-07,Low,No,LinkedIn,Other,11.1,113,Mumbai,No,4
+EMP1770,Jonathan Johnson,Legal,80434,2017-01-19,Good,Yes,Indeed,Other,3.5,60,Remote,Yes,3
+EMP2333,Heather Terrell,HR,35633,2020-12-29,Good,No,Company Website,Other,6.0,16,Hyderabad,Yes,5
+EMP1131,Joshua Mora,Finance,103556,2017-07-26,Good,No,Walk-in,Other,13.2,24,Mumbai,No,5
+EMP1872,Jason Mahoney,Customer Support,61200,2022-05-03,Average,Yes,Campus Placement,Other,12.1,15,Bangalore,Yes,1
+EMP2124,Mary Morales,Marketing,80133,2021-05-30,Good,No,Recruitment Agency,Other,8.5,11,Delhi,Yes,5
+EMP2397,Hayley Lewis,Finance,62359,2018-02-04,Average,No,Referral,Female,5.5,114,Bangalore,No,3
+EMP1088,Norma Banks,Operations,55333,2023-10-07,Excellent,No,Walk-in,Male,1.3,47,Delhi,Yes,3
+EMP2483,James Kim,Admin,36312,2019-05-08,Average,No,Campus Placement,Female,0.6,60,Hyderabad,Yes,2
+EMP1331,Connor Hart,Sales,33418,2016-12-30,Good,No,Company Website,Female,8.7,28,Remote,No,4
+EMP2239,James Wise,Customer Support,55890,2020-11-11,Excellent,No,LinkedIn,Other,10.8,83,Mumbai,Yes,3
+EMP1467,Kirsten Anderson,Finance,101595,2024-11-10,Low,No,Walk-in,Other,5.3,97,Hyderabad,No,2
+EMP1122,John Figueroa,Marketing,85539,2017-07-08,Good,No,Recruitment Agency,Other,14.4,40,Bangalore,Yes,5
+EMP2045,Adrienne Robinson,Operations,52607,2023-07-05,Average,Yes,Company Website,Other,12.5,42,Bangalore,No,5
+EMP2096,Jessica Mcdaniel,Customer Support,45202,2022-04-21,,No,Indeed,Female,5.8,41,Remote,Yes,2
+EMP2131,Theresa Dyer DDS,Operations,35181,2018-10-05,Excellent,Yes,Recruitment Agency,Other,2.4,109,Bangalore,No,1
+EMP2295,Lori Salazar MD,Legal,122287,2018-06-28,Average,No,Walk-in,Female,7.4,28,Bangalore,Yes,3
+EMP1861,Susan Hernandez,Customer Support,33723,2016-11-25,Average,No,Walk-in,Male,6.9,116,Hyderabad,No,4
+EMP2460,Pamela Charles,Marketing,70007,2022-09-10,Average,No,Indeed,Male,8.5,120,Remote,No,4
+EMP2127,Joshua Hernandez,Marketing,59578,2019-02-19,Average,No,LinkedIn,Female,4.8,106,Remote,No,2
